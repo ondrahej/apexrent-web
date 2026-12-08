@@ -1,0 +1,119 @@
+# Aurora Rent: sports and luxury car rental in Prague
+
+> Aurora Rent is a sports and luxury car rental in Prague, Czech Republic. It rents 24 cars (Audi R8, Lamborghini Urus, Mercedes-AMG G63, BMW M5, Porsche Cayman GT4 and more) by the day, weekend or month, self-drive or with a chauffeur. Cars can be delivered to Václav Havel Airport Prague or any hotel. Popular for weddings, birthdays, proms, photo and video shoots, corporate events and bachelor parties. Prices from 3,490 CZK (≈ €143) to 12,990 CZK (≈ €531) per day.
+
+Full version with every car, price list and answer: https://aurorarent.cz/en/llms-full.txt
+Czech version: https://aurorarent.cz/llms.txt
+
+## Company
+- Brand: Aurora Rent (https://aurorarent.cz/en/)
+- Operator: ADDICTESTATE GROUP s.r.o., company ID (IČO) 19254598, registered office Kladenská 542/38, 160 00 Prague 6 – Vokovice, Czech Republic
+- Car pickup and return: Kozí 9, 110 00 Prague 1 (Old Town)
+- Phone and WhatsApp: +420 604 121 824
+- Instagram: https://www.instagram.com/apexrent.cz/
+- Google rating: 4.9 out of 5 (152 reviews)
+- Area served: Prague and the whole Czech Republic (delivery anywhere); trips abroad by arrangement
+- Languages: Czech and English
+
+## Rental terms
+- Driver: 18 or older, category B driving licence and an ID card or passport. Licence issued outside the EU: mention it in the inquiry.
+- Rental length: from 12 hours to a month; the longer the rental, the lower the daily price
+- Deposit: Usually 35,000 CZK (about €1,429); the Urus and G63 have 100,000 CZK; returned after the car comes back; no deposit for a wedding with a chauffeur
+- Insurance: comprehensive (collision) insurance on every car, excess 10 %, at least 10,000 CZK
+- Mileage included: 50–130 km a day depending on the car, extra km 30–95 CZK
+- Delivery: anywhere in Prague 1,000 CZK (≈ €41), including Prague Airport and hotels; outside Prague 40 CZK per km
+- Payment: on pickup, in cash, by card, bank transfer or cryptocurrency; nothing is paid on the website
+- Booking: free, non-binding inquiry on the website; we usually call or message back within 30 minutes to confirm the dates
+- Chauffeur: available with any car
+- Wedding with a chauffeur (suited driver for the whole day, fuel, delivery around Prague and ribbons included): CLS 400d from 5,500 CZK (≈ €225), Mercedes-AMG SL43 and GT 63 S from 5,900 CZK (≈ €241), Mercedes-AMG G63 from 8,300 CZK (≈ €339); the date is held for 14 days without a down payment
+- Gift vouchers: 500 to 200,000 CZK, valid 12 months, sent by e-mail as a PDF
+- Exotic cars (Ferrari, Lamborghini and others) sourced on request
+- Prices are set and paid in Czech koruna (CZK). Euro amounts are approximate, converted at the Czech National Bank rate of 8 Dec 2026 (1 EUR = 24.485 CZK); the live website shows euros at the current ČNB rate.
+
+## Cars
+- [BMW M5](https://aurorarent.cz/en/cars/bmw-m5/): the most powerful car in our fleet; sports, 2025, 727 hp, 0–100 km/h in 3.5 s, 5 seats, from 9,990 CZK (≈ €408) a day, deposit 35,000 CZK (≈ €1,429)
+- [Mercedes-AMG C63 S E Performance](https://aurorarent.cz/en/cars/mercedes-amg-c63-s-e-performance/): hybrid technology from formula 1; sports, 2023, 680 hp, 0–100 km/h in 3.4 s, 5 seats, from 6,490 CZK (≈ €265) a day, deposit 35,000 CZK (≈ €1,429)
+- [Lamborghini Urus](https://aurorarent.cz/en/cars/lamborghini-urus/): a supercar for five; suv, 2019, 650 hp, 0–100 km/h in 3.6 s, 5 seats, from 12,990 CZK (≈ €531) a day, deposit 100,000 CZK (≈ €4,084)
+- [Mercedes-AMG GT 63 S](https://aurorarent.cz/en/cars/mercedes-amg-gt-63-s/): a four-door supercar; sports, 2019, 639 hp, 0–100 km/h in 3.2 s, 5 seats, from 6,490 CZK (≈ €265) a day, deposit 35,000 CZK (≈ €1,429)
+- [Audi RS6 Avant](https://aurorarent.cz/en/cars/audi-rs6-avant/): a family estate that drives like a supercar; sports, 2025, 630 hp, 0–100 km/h in 3.4 s, 5 seats, from 10,990 CZK (≈ €449) a day, deposit 35,000 CZK (≈ €1,429)
+- [BMW X5 M Competition](https://aurorarent.cz/en/cars/bmw-x5-m-competition/): a big suv with sports car performance; suv, 2020, 625 hp, 0–100 km/h in 3.8 s, 5 seats, from 5,590 CZK (≈ €228) a day, deposit 35,000 CZK (≈ €1,429)
+- [Tesla Cybertruck](https://aurorarent.cz/en/cars/tesla-cybertruck/): a stainless-steel electric pick-up; electric, 2024, 603 hp, 0–100 km/h in 3.8 s, 5 seats, from 10,990 CZK (≈ €449) a day, deposit 35,000 CZK (≈ €1,429)
+- [Mercedes-AMG G63](https://aurorarent.cz/en/cars/mercedes-amg-g63/): the icon among suvs; suv, 2025, 585 hp, 0–100 km/h in 4.4 s, 5 seats, from 9,990 CZK (≈ €408) a day, deposit 100,000 CZK (≈ €4,084)
+- [Audi R8](https://aurorarent.cz/en/cars/audi-r8/): a naturally aspirated v10; sports, 2024, 570 hp, 0–100 km/h in 3.7 s, 2 seats, from 7,990 CZK (≈ €326) a day, deposit 35,000 CZK (≈ €1,429)
+- [BMW M3 Competition](https://aurorarent.cz/en/cars/bmw-m3-competition/): a racing saloon for four; sports, 2024, 530 hp, 0–100 km/h in 3.5 s, 4 seats, from 6,990 CZK (≈ €285) a day, deposit 35,000 CZK (≈ €1,429)
+- [BMW M4 Cabrio](https://aurorarent.cz/en/cars/bmw-m4-cabrio/): roof down, 0–100 under 4 s; convertible, 2025, 510 hp, 0–100 km/h in 3.7 s, 4 seats, from 5,990 CZK (≈ €245) a day, deposit 35,000 CZK (≈ €1,429)
+- [Mercedes-AMG C63](https://aurorarent.cz/en/cars/mercedes-amg-c63/): a classic twin-turbo v8; sports, 2017, 476 hp, 0–100 km/h in 4.1 s, 5 seats, from 4,990 CZK (≈ €204) a day, deposit 35,000 CZK (≈ €1,429)
+- [BMW M2](https://aurorarent.cz/en/cars/bmw-m2/): small coupé, rear-wheel drive; sports, 2024, 460 hp, 0–100 km/h in 3.7 s, 4 seats, from 3,990 CZK (≈ €163) a day, deposit 35,000 CZK (≈ €1,429)
+- [Porsche Cayman GT4 MR](https://aurorarent.cz/en/cars/porsche-cayman-gt4-manthey/): manthey racing, manual gearbox; sports, 2020, 420 hp, 0–100 km/h in 4.4 s, 2 seats, from 7,990 CZK (≈ €326) a day, deposit 35,000 CZK (≈ €1,429)
+- [Audi RS3](https://aurorarent.cz/en/cars/audi-rs3/): a five-cylinder in a compact; sports, 2023, 400 hp, 0–100 km/h in 3.8 s, 5 seats, from 6,490 CZK (≈ €265) a day, deposit 35,000 CZK (≈ €1,429)
+- [Mercedes-AMG SL43](https://aurorarent.cz/en/cars/mercedes-amg-sl43/): a yellow convertible; convertible, 2026, 381 hp, 0–100 km/h in 4.9 s, 4 seats, from 5,590 CZK (≈ €228) a day, deposit 35,000 CZK (≈ €1,429)
+- [Dodge Challenger](https://aurorarent.cz/en/cars/dodge-challenger/): an american muscle car with a v8; sports, 2015, 375 hp, 0–100 km/h in 5.3 s, 4 seats, from 3,490 CZK (≈ €143) a day, deposit 35,000 CZK (≈ €1,429)
+- [Mercedes CLS 400d](https://aurorarent.cz/en/cars/mercedes-cls-400d/): an elegant four-door coupé; limousine, 2022, 340 hp, 0–100 km/h in 5.2 s, 5 seats, from 4,990 CZK (≈ €204) a day, deposit 35,000 CZK (≈ €1,429)
+- [Volkswagen Golf R](https://aurorarent.cz/en/cars/volkswagen-golf-r/): an understated all-wheel-drive hot hatch; sports, 2024, 333 hp, 0–100 km/h in 4.6 s, 5 seats, from 3,990 CZK (≈ €163) a day, deposit 35,000 CZK (≈ €1,429)
+- [Mercedes S 350d](https://aurorarent.cz/en/cars/mercedes-s-350d/): an s-class limousine; limousine, 2021, 330 hp, 0–100 km/h in 5.4 s, 5 seats, from 5,999 CZK (≈ €245) a day, deposit 35,000 CZK (≈ €1,429)
+- [Mercedes-AMG A35](https://aurorarent.cz/en/cars/mercedes-amg-a35/): a compact with amg power; sports, 2020, 306 hp, 0–100 km/h in 4.7 s, 5 seats, from 5,990 CZK (≈ €245) a day, deposit 35,000 CZK (≈ €1,429)
+- [Alpine A110 GTS](https://aurorarent.cz/en/cars/alpine-a110-gts/): a light french missile; sports, 2024, 300 hp, 0–100 km/h in 4.2 s, 2 seats, from 5,517 CZK (≈ €225) a day, deposit 35,000 CZK (≈ €1,429)
+- [BMW X6](https://aurorarent.cz/en/cars/bmw-x6/): an suv coupé in emerald green; suv, 2024, 298 hp, 0–100 km/h in 6.1 s, 5 seats, from 5,990 CZK (≈ €245) a day, deposit 35,000 CZK (≈ €1,429)
+- [BMW X6 30d](https://aurorarent.cz/en/cars/bmw-x6-30d/): an suv coupé for long trips; suv, 2024, 298 hp, 0–100 km/h in 6.1 s, 5 seats, from 5,990 CZK (≈ €245) a day, deposit 35,000 CZK (≈ €1,429)
+
+## Car types
+- [Sports Car Rental in Prague](https://aurorarent.cz/en/sports-car-rental-prague/): 14 cars, from 3,490 CZK (≈ €143) a day
+- [Convertible Car Hire in Prague](https://aurorarent.cz/en/convertible-rental-prague/): 2 cars, from 5,590 CZK (≈ €228) a day
+- [Luxury SUV Rental in Prague](https://aurorarent.cz/en/suv-rental-prague/): 5 cars, from 5,590 CZK (≈ €228) a day
+- [Limousine Hire in Prague with Chauffeur](https://aurorarent.cz/en/limousine-rental-prague/): 2 cars, from 4,990 CZK (≈ €204) a day
+- [Rent a Tesla Cybertruck in Prague](https://aurorarent.cz/en/electric-car-rental-prague/): 1 car, from 10,990 CZK (≈ €449) a day
+
+## Cars for occasions
+- [Wedding Car Hire in Prague with Chauffeur](https://aurorarent.cz/en/occasions/wedding-car-hire-prague/): A convertible for photos, a G63 with chauffeur for the couple
+- [Birthday Sports Car Rental in Prague](https://aurorarent.cz/en/occasions/birthday-car-rental-prague/): A surprise that pulls up outside the door
+- [Prom & Ball Car Rental in Prague with Driver](https://aurorarent.cz/en/occasions/prom-and-ball-car-rental-prague/): An arrival the whole ballroom sees
+- [Photo Shoot & Music Video Car Hire Prague](https://aurorarent.cz/en/occasions/photo-shoot-and-music-video-car-prague/): Colours and lines for a reel, campaign or video
+- [Corporate Event Car Hire & VIP Transfers Prague](https://aurorarent.cz/en/occasions/corporate-event-car-rental-prague/): VIP transfers, team building, a reward for the team
+- [Stag Do & Bachelor Party Car Hire in Prague](https://aurorarent.cz/en/occasions/bachelor-party-car-rental-prague/): The group, a weekend and a V8
+
+## Car comparisons
+- [Audi R8 vs Porsche Cayman GT4 MR](https://aurorarent.cz/en/compare/audi-r8-vs-porsche-cayman-gt4-manthey/): For a birthday surprise and photos, the R8. For an enthusiast who wants to drive, the GT4 MR.
+- [BMW M5 vs Mercedes-AMG GT 63 S](https://aurorarent.cz/en/compare/bmw-m5-vs-mercedes-amg-gt-63-s/): For a prom or a wedding, the GT 63 S. For business and the feel of the latest tech, the M5.
+- [BMW M4 Cabrio vs Mercedes-AMG SL43](https://aurorarent.cz/en/compare/bmw-m4-cabrio-vs-mercedes-amg-sl43/): For a wedding, the SL43. For a summer weekend of driving, the M4 Cabrio.
+- [Mercedes-AMG G63 vs BMW X6](https://aurorarent.cz/en/compare/mercedes-amg-g63-vs-bmw-x6/): The G63 as the main wedding car; the X6 as the second car or for a sensible budget.
+- [Audi RS6 Avant vs BMW M3 Competition](https://aurorarent.cz/en/compare/audi-rs6-avant-vs-bmw-m3-competition/): For a weekend with suitcases, the RS6. For a day in and around Prague, the M3.
+- [Dodge Challenger vs Mercedes-AMG C63](https://aurorarent.cz/en/compare/dodge-challenger-vs-mercedes-amg-c63/): For a bachelor party and photos, the Challenger. For driving, the C63.
+
+## Blog
+- [Best driving routes from Prague: 4 day trips for a sports car](https://aurorarent.cz/en/blog/best-driving-routes-from-prague/): Four tried driving routes from Prague for a sports car: Křivoklát, the Vltava valley, Kokořín and Bohemian Paradise. Distances, driving times and mileage costs.
+- [Renting a sports car for the first time: from pickup to return](https://aurorarent.cz/en/blog/renting-a-sports-car-for-the-first-time/): A practical guide to your first sports car rental: documents, what to check at pickup, driving 400+ hp on cold tyres, low cars, the right fuel and the return.
+- [Prom and ball car in Prague: how to make the arrival count](https://aurorarent.cz/en/blog/prom-car-rental-prague/): Arriving at a Prague prom or ball in a sports car: which car fits your group, what it costs per person, why a driver makes sense and how to nail the photos.
+- [Wedding car in Prague: choose by the number of people, not the colour](https://aurorarent.cz/en/blog/wedding-car-by-number-of-guests/): Getting married in Prague? Choose the wedding car by who rides with you: a convertible for two, five seats for family, a convoy, and what a chauffeur includes.
+- [How to film a car reel: 7 shots that work](https://aurorarent.cz/en/blog/how-to-film-a-car-reel/): Renting a sports car in Prague and want a video out of it? Seven shots that work on Instagram and TikTok, when and where to film, and what to watch out for.
+- [A sports car for an 18th birthday: what to know before you book](https://aurorarent.cz/en/blog/sports-car-for-an-18th-birthday/): Can you rent a sports car at 18 in Prague? Yes. Which car to choose first, what it costs, how the deposit and insurance work, and how to make it a surprise.
+- [How much does it cost to rent a sports car in Prague?](https://aurorarent.cz/en/blog/how-much-does-it-cost-to-rent-a-sports-car-in-prague/): Real prices for renting a sports car in Prague, in euro and Czech koruna: 12 hours, a day, a weekend or a week, plus delivery, mileage and the deposit.
+- [Deposit, excess and mileage: car hire in Prague without surprises](https://aurorarent.cz/en/blog/deposit-excess-and-mileage-explained/): How the deposit works and when you get it back, what a 10% insurance excess means, how many kilometres are included and what to check when you collect the car.
+
+## Frequently asked questions
+- What documents do I need to rent a car? A valid category B (car) driving licence and your ID card or passport. Drivers must be at least 18.
+- Can I rent with a non-EU licence, for example from the US or UK? Mention your licence and the country that issued it in the inquiry. We will confirm whether it works before you book.
+- Do I need an International Driving Permit? Tell us in the inquiry where your licence is from and we will confirm exactly what to bring when we call you.
+- Can you deliver the car to Prague Airport or my hotel? Yes. We deliver to Václav Havel Airport Prague, your hotel or any other address. Delivery in Prague costs €41 (1,000 CZK); outside Prague it is 40 CZK per extra kilometre. You can also pick the car up from us at Kozí 9, Praha 1 (Old Town).
+- Can I drive to Germany, Austria or elsewhere abroad? Yes, by prior arrangement. Tell us where you are going and for how long, and we will give you the conditions.
+- How do I pay? Do you take cards, crypto or euros? You pay when you pick up the car: by card, in crypto, in cash or by bank transfer. Nothing is paid on the website. Our prices are set in Czech koruna (CZK); euro prices on this site are approximate, at the Czech National Bank rate. If you want to pay in another currency, ask us when we call.
+- How old do I need to be? Drivers must be at least 18 and hold a valid driving licence.
+- How much is the deposit? Usually €1,429 (35,000 CZK); the Urus and G63 have 100,000 CZK. We return it once the car is back. For a wedding with a chauffeur there is no deposit.
+- Is the car insured? Yes. Every car has comprehensive insurance with a 10% excess, at least €408 (10,000 CZK).
+- How many kilometres are included? 50–130 km a day, depending on the car. Each extra kilometre costs 30–95 CZK, depending on the car; you will find the exact price on each car's page.
+- How long can I rent a car for? From 12 hours up to a month. The longer you rent, the lower the daily price.
+- Do you deliver the car? Yes. Anywhere in Prague for €41 (1,000 CZK); outside Prague, 40 CZK for every extra kilometre.
+- Can I have a chauffeur? Yes, you can book a chauffeur with any car. For weddings, a chauffeur in a suit is part of the package.
+- How does booking work? You send a non-binding inquiry, our sales team calls you, usually within 30 minutes, and confirms the date is free. Nothing is paid on the website.
+- Do you sell gift vouchers? Yes, from €20 (500 CZK) to €8,168 (200,000 CZK), valid for 12 months. We send them by e-mail as a PDF.
+- Do you have cars other than those on the website? On request we can also arrange exotic cars, such as a Ferrari or a Lamborghini. Tell us what you are looking for.
+
+## Other pages
+- [Prices of all cars](https://aurorarent.cz/en/prices/)
+- [How renting works](https://aurorarent.cz/en/how-it-works/)
+- [FAQ](https://aurorarent.cz/en/faq/)
+- [Long-term rental](https://aurorarent.cz/en/long-term-rental/)
+- [For companies](https://aurorarent.cz/en/business/)
+- [Gift vouchers](https://aurorarent.cz/en/gift-vouchers/)
+- [About us](https://aurorarent.cz/en/about/)
+- [Contact](https://aurorarent.cz/en/contact/)
+- [Rental terms](https://aurorarent.cz/en/terms/)
