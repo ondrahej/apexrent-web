@@ -1,0 +1,111 @@
+# Aurora Rent
+
+> Aurora Rent je půjčovna sportovních a luxusních aut v Praze. Půjčuje 24 aut (Audi R8, Lamborghini Urus, Mercedes-AMG G63, BMW M5, Porsche Cayman GT4 a další) na den, víkend i měsíc, bez řidiče nebo s řidičem. Nejčastěji na svatby, narozeniny, maturitní plesy, focení a natáčení, firemní akce a rozlučky. Ceny od 3 490 Kč do 12 990 Kč za den.
+
+Podrobná verze se všemi auty, ceníky a odpověďmi: https://aurorarent.cz/llms-full.txt
+English version for foreign clients: https://aurorarent.cz/en/llms.txt
+
+## O firmě
+- Značka: Aurora Rent (https://aurorarent.cz/)
+- Provozovatel: ADDICTESTATE GROUP s.r.o., IČO 19254598, sídlo Kladenská 542/38, 160 00 Praha 6 – Vokovice
+- Výdej a vrácení aut: Kozí 9, 110 00 Praha 1
+- Telefon a WhatsApp: +420 604 121 824
+- Instagram: https://www.instagram.com/apexrent.cz/
+- Hodnocení na Googlu: 4,9 z 5 (152 recenzí)
+- Působnost: Praha a celé Česko (přistavení kamkoli)
+
+## Podmínky pronájmu
+- Řidič: od 18 let, řidičský průkaz skupiny B
+- Délka pronájmu: od 12 hodin do měsíce, čím delší pronájem, tím nižší cena za den
+- Kauce: obvykle 35 000 Kč, Urus a G63 mají 100 000 Kč; vrací se po vrácení auta, u svatby s řidičem se neplatí
+- Pojištění: havarijní pojištění u každého auta, spoluúčast 10 %
+- Kilometry v ceně: podle auta 50 až 130 km na den, kilometr navíc 30 až 95 Kč
+- Přistavení: po Praze 1 000 Kč, mimo Prahu 40 Kč za kilometr
+- Platba: při převzetí hotově, kartou, převodem nebo kryptoměnou; na webu se nic neplatí
+- Rezervace: nezávazná poptávka na webu, obchodník zavolá obvykle do 30 minut a potvrdí termín
+- Řidič na přání: k jakémukoli autu
+- Svatba s řidičem (řidič v obleku na celý den, palivo, přistavení po Praze a stuhy v ceně): CLS 400d od 5 500 Kč, Mercedes-AMG SL43 a GT 63 S od 5 900 Kč, Mercedes-AMG G63 od 8 300 Kč; termín drží 14 dní bez zálohy
+- Dárkové poukazy: 500 až 200 000 Kč, platnost 12 měsíců, e-mailem jako PDF
+- Exotická auta (Ferrari, Lamborghini a další) zajistí na vyžádání
+
+## Auta
+- [BMW M5](https://aurorarent.cz/auta/bmw-m5/): sportovní, 2025, 727 koní, 0–100 km/h za 3,5 s, 5 míst, od 9 990 Kč za den, kauce 35 000 Kč
+- [Mercedes-AMG C63 S E Performance](https://aurorarent.cz/auta/mercedes-amg-c63-s-e-performance/): sportovní, 2023, 680 koní, 0–100 km/h za 3,4 s, 5 míst, od 6 490 Kč za den, kauce 35 000 Kč
+- [Lamborghini Urus](https://aurorarent.cz/auta/lamborghini-urus/): SUV, 2019, 650 koní, 0–100 km/h za 3,6 s, 5 míst, od 12 990 Kč za den, kauce 100 000 Kč
+- [Mercedes-AMG GT 63 S](https://aurorarent.cz/auta/mercedes-amg-gt-63-s/): sportovní, 2019, 639 koní, 0–100 km/h za 3,2 s, 5 míst, od 6 490 Kč za den, kauce 35 000 Kč
+- [Audi RS6 Avant](https://aurorarent.cz/auta/audi-rs6-avant/): sportovní, 2025, 630 koní, 0–100 km/h za 3,4 s, 5 míst, od 10 990 Kč za den, kauce 35 000 Kč
+- [BMW X5 M Competition](https://aurorarent.cz/auta/bmw-x5-m-competition/): SUV, 2020, 625 koní, 0–100 km/h za 3,8 s, 5 míst, od 5 590 Kč za den, kauce 35 000 Kč
+- [Tesla Cybertruck](https://aurorarent.cz/auta/tesla-cybertruck/): elektromobil, 2024, 603 koní, 0–100 km/h za 3,8 s, 5 míst, od 10 990 Kč za den, kauce 35 000 Kč
+- [Mercedes-AMG G63](https://aurorarent.cz/auta/mercedes-amg-g63/): SUV, 2025, 585 koní, 0–100 km/h za 4,4 s, 5 míst, od 9 990 Kč za den, kauce 100 000 Kč
+- [Audi R8](https://aurorarent.cz/auta/audi-r8/): sportovní, 2024, 570 koní, 0–100 km/h za 3,7 s, 2 místa, od 7 990 Kč za den, kauce 35 000 Kč
+- [BMW M3 Competition](https://aurorarent.cz/auta/bmw-m3-competition/): sportovní, 2024, 530 koní, 0–100 km/h za 3,5 s, 4 místa, od 6 990 Kč za den, kauce 35 000 Kč
+- [BMW M4 Cabrio](https://aurorarent.cz/auta/bmw-m4-cabrio/): kabriolet, 2025, 510 koní, 0–100 km/h za 3,7 s, 4 místa, od 5 990 Kč za den, kauce 35 000 Kč
+- [Mercedes-AMG C63](https://aurorarent.cz/auta/mercedes-amg-c63/): sportovní, 2017, 476 koní, 0–100 km/h za 4,1 s, 5 míst, od 4 990 Kč za den, kauce 35 000 Kč
+- [BMW M2](https://aurorarent.cz/auta/bmw-m2/): sportovní, 2024, 460 koní, 0–100 km/h za 3,7 s, 4 místa, od 3 990 Kč za den, kauce 35 000 Kč
+- [Porsche Cayman GT4 MR](https://aurorarent.cz/auta/porsche-cayman-gt4-manthey/): sportovní, 2020, 420 koní, 0–100 km/h za 4,4 s, 2 místa, od 7 990 Kč za den, kauce 35 000 Kč
+- [Audi RS3](https://aurorarent.cz/auta/audi-rs3/): sportovní, 2023, 400 koní, 0–100 km/h za 3,8 s, 5 míst, od 6 490 Kč za den, kauce 35 000 Kč
+- [Mercedes-AMG SL43](https://aurorarent.cz/auta/mercedes-amg-sl43/): kabriolet, 2026, 381 koní, 0–100 km/h za 4,9 s, 4 místa, od 5 590 Kč za den, kauce 35 000 Kč
+- [Dodge Challenger](https://aurorarent.cz/auta/dodge-challenger/): sportovní, 2015, 375 koní, 0–100 km/h za 5,3 s, 4 místa, od 3 490 Kč za den, kauce 35 000 Kč
+- [Mercedes CLS 400d](https://aurorarent.cz/auta/mercedes-cls-400d/): limuzína, 2022, 340 koní, 0–100 km/h za 5,2 s, 5 míst, od 4 990 Kč za den, kauce 35 000 Kč
+- [Volkswagen Golf R](https://aurorarent.cz/auta/volkswagen-golf-r/): sportovní, 2024, 333 koní, 0–100 km/h za 4,6 s, 5 míst, od 3 990 Kč za den, kauce 35 000 Kč
+- [Mercedes S 350d](https://aurorarent.cz/auta/mercedes-s-350d/): limuzína, 2021, 330 koní, 0–100 km/h za 5,4 s, 5 míst, od 5 999 Kč za den, kauce 35 000 Kč
+- [Mercedes-AMG A35](https://aurorarent.cz/auta/mercedes-amg-a35/): sportovní, 2020, 306 koní, 0–100 km/h za 4,7 s, 5 míst, od 5 990 Kč za den, kauce 35 000 Kč
+- [Alpine A110 GTS](https://aurorarent.cz/auta/alpine-a110-gts/): sportovní, 2024, 300 koní, 0–100 km/h za 4,2 s, 2 místa, od 5 517 Kč za den, kauce 35 000 Kč
+- [BMW X6](https://aurorarent.cz/auta/bmw-x6/): SUV, 2024, 298 koní, 0–100 km/h za 6,1 s, 5 míst, od 5 990 Kč za den, kauce 35 000 Kč
+- [BMW X6 30d](https://aurorarent.cz/auta/bmw-x6-30d/): SUV, 2024, 298 koní, 0–100 km/h za 6,1 s, 5 míst, od 5 990 Kč za den, kauce 35 000 Kč
+
+## Typy aut
+- [Sportovní auta](https://aurorarent.cz/pronajem-sportovnich-aut/): Kupé a sedany od 300 koní, 14 aut, od 3 490 Kč za den
+- [Kabriolety](https://aurorarent.cz/pronajem-kabrioletu/): Střecha dolů na svatbu a focení, 2 auta, od 5 590 Kč za den
+- [SUV](https://aurorarent.cz/pronajem-suv/): Urus, G63 a BMW pro pět lidí, 5 aut, od 5 590 Kč za den
+- [Limuzíny](https://aurorarent.cz/pronajem-limuziny/): Klidný odvoz s řidičem, 2 auta, od 4 990 Kč za den
+- [Elektro](https://aurorarent.cz/pronajem-elektroauta/): Cybertruck, nerez a 603 koní, 1 auto, od 10 990 Kč za den
+
+## Auto na akci
+- [Auto na svatbu](https://aurorarent.cz/akce/auto-na-svatbu/): Kabriolet na focení, G63 s řidičem na odvoz
+- [Auto na narozeniny](https://aurorarent.cz/akce/auto-na-narozeniny/): Překvapení, které přijede před dům
+- [Auto na ples nebo maturák](https://aurorarent.cz/akce/auto-na-ples-a-maturak/): Příjezd, který vidí celý sál
+- [Auto na focení](https://aurorarent.cz/akce/auto-na-foceni-a-klip/): Barvy a linie pro reel, kampaň nebo klip
+- [Auto na firemní akci](https://aurorarent.cz/akce/auto-na-firemni-akci/): VIP odvoz, teambuilding, odměna pro tým
+- [Auto na rozlučku](https://aurorarent.cz/akce/auto-na-rozlucku-se-svobodou/): Parta, víkend a auto s V8
+
+## Porovnání aut
+- [Audi R8 vs Porsche Cayman GT4 MR](https://aurorarent.cz/porovnani/audi-r8-vs-porsche-cayman-gt4-manthey/): Na narozeninové překvapení a fotky R8. Pro nadšence, který chce řídit, GT4 MR.
+- [BMW M5 vs Mercedes-AMG GT 63 S](https://aurorarent.cz/porovnani/bmw-m5-vs-mercedes-amg-gt-63-s/): Na ples a svatbu GT 63 S, na byznys a pocit z nejnovější techniky M5.
+- [BMW M4 Cabrio vs Mercedes-AMG SL43](https://aurorarent.cz/porovnani/bmw-m4-cabrio-vs-mercedes-amg-sl43/): Na svatbu SL43, na letní víkend s jízdou M4 Cabrio.
+- [Mercedes-AMG G63 vs BMW X6](https://aurorarent.cz/porovnani/mercedes-amg-g63-vs-bmw-x6/): Hlavní auto svatby G63, druhé auto nebo rozumný rozpočet X6.
+- [Audi RS6 Avant vs BMW M3 Competition](https://aurorarent.cz/porovnani/audi-rs6-avant-vs-bmw-m3-competition/): Na víkend s kufry RS6, na den v Praze a okolí M3.
+- [Dodge Challenger vs Mercedes-AMG C63](https://aurorarent.cz/porovnani/dodge-challenger-vs-mercedes-amg-c63/): Na rozlučku a fotky Challenger, na jízdu C63.
+
+## Magazín
+- [Půjčuješ si sporťák poprvé? Co čekat od převzetí po vrácení](https://aurorarent.cz/blog/prvni-pujceni-sportovniho-auta/): Praktický návod pro první půjčení sporťáku: jaké doklady, co zkontrolovat při převzetí, jak jezdit se 400+ koňmi, studené pneumatiky, nízká auta, palivo a vrácení.
+- [Kam vyrazit sporťákem z Prahy: 4 trasy s kilometry a cenou](https://aurorarent.cz/blog/trasy-sportovnim-autem-z-prahy/): Čtyři vyzkoušené okruhy z Prahy pro sportovní auto: Křivoklátsko, Vltava, Kokořínsko a Český ráj. Kolik mají kilometrů, kolik stojí navíc a které auto vzít.
+- [Auto na maturitní ples: jak to zařídit, aby to stálo za to](https://aurorarent.cz/blog/auto-na-maturitni-ples/): Chceš na maturák přijet ve sporťáku? Které auto pro partu, kolik to vyjde na osobu, proč s řidičem a co domluvit s fotografem.
+- [Svatební auto: o výběru rozhoduje počet lidí, ne barva](https://aurorarent.cz/blog/svatebni-auto-podle-poctu-lidi/): Kabriolet, G63 nebo elegantní sedan? Jak vybrat svatební auto podle toho, kdo pojede, kolik aut potřebuješ a co je v ceně s řidičem.
+- [Jak natočit reel se sportovním autem: 7 záběrů, které fungují](https://aurorarent.cz/blog/jak-natocit-reel-s-autem/): Půjčil sis sporťák a chceš z toho video? Sedm záběrů, které fungují na Instagramu i TikToku, kdy točit a na co si dát pozor.
+- [Sportovní auto k osmnáctinám: co vědět, než ho půjčíš](https://aurorarent.cz/blog/sportovni-auto-k-osmnactinam/): Půjčit sporťák v 18 jde. Které auto vybrat jako první, kolik to stojí, jak funguje kauce a pojištění a jak z toho udělat překvapení.
+- [Kolik stojí půjčit si sporťák na den? Skutečné ceny v Praze](https://aurorarent.cz/blog/kolik-stoji-pujcit-sportak/): Konkrétní ceny pronájmu sportovních aut na 12 hodin, den, víkend i týden. Proč se 12 hodin skoro nevyplatí a kolik stojí přistavení a kilometry.
+- [Kauce, spoluúčast a kilometry: pronájem bez nepříjemných překvapení](https://aurorarent.cz/blog/kauce-spoluucast-kilometry/): Co je kauce a kdy se vrací, co znamená spoluúčast 10 %, kolik kilometrů je v ceně a co si zkontrolovat při převzetí auta.
+
+## Časté otázky
+- Kolik mi musí být let? Řidiči musí být aspoň 18 let a musí mít platný řidičský průkaz.
+- Jak vysoká je kauce? Obvykle 35 000 Kč, Urus a G63 mají 100 000 Kč. Po vrácení auta ji vracíme. U svatby s řidičem kauci neplatíš.
+- Je auto pojištěné? Ano, každé auto má havarijní pojištění se spoluúčastí 10 %.
+- Kolik kilometrů je v ceně? Podle auta 50 až 130 km na den. Kilometr navíc stojí podle auta 30 až 95 Kč, přesnou cenu najdeš u každého auta.
+- Na jak dlouho si můžu auto půjčit? Od 12 hodin do měsíce. Čím déle, tím nižší cena za den.
+- Přivezete auto? Ano. Po Praze za 1 000 Kč, mimo Prahu za 40 Kč za každý kilometr navíc.
+- Jde to i s řidičem? Ano, řidiče objednáš k jakémukoli autu. Na svatby je řidič v obleku součástí balíčku.
+- Jak probíhá rezervace? Pošleš nezávaznou poptávku, obchodník ti zavolá, obvykle do 30 minut, a potvrdí volný termín. Na webu se nic neplatí.
+- Máte dárkové poukazy? Ano, od 500 Kč do 200 000 Kč s platností 12 měsíců. Pošleme je e-mailem jako PDF.
+- Máte i jiná auta, než jsou na webu? Na vyžádání zajistíme i exotická auta, třeba Ferrari nebo Lamborghini. Napiš, co hledáš.
+
+## Další stránky
+- [Ceník všech aut](https://aurorarent.cz/cenik/)
+- [Jak pronájem funguje](https://aurorarent.cz/jak-to-funguje/)
+- [Časté otázky](https://aurorarent.cz/caste-otazky/)
+- [Dlouhodobý pronájem](https://aurorarent.cz/dlouhodoby-pronajem/)
+- [Pro firmy](https://aurorarent.cz/pro-firmy/)
+- [Dárkové poukazy](https://aurorarent.cz/darkove-poukazy/)
+- [O nás](https://aurorarent.cz/o-nas/)
+- [Kontakt](https://aurorarent.cz/kontakt/)
+- [Obchodní podmínky](https://aurorarent.cz/obchodni-podminky/)
