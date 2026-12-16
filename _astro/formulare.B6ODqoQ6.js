@@ -1,0 +1,1 @@
+var e=`https://aurorarent-formulare.bodyshift-web.workers.dev`;export{e as t};
