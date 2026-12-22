@@ -7,7 +7,7 @@ Czech version: https://aurorarent.cz/llms.txt
 
 ## Company
 - Brand: Aurora Rent (https://aurorarent.cz/en/)
-- Operator: ADDICTESTATE GROUP s.r.o., company ID (IČO) 19254598, registered office Kladenská 542/38, 160 00 Prague 6 – Vokovice, Czech Republic
+- Operator: AURORASALE s.r.o., company ID (IČO) 29653002, registered office Ortenovo náměstí 1488/13, 170 00 Prague 7 – Holešovice, Czech Republic
 - Car pickup and return: Kozí 9, 110 00 Prague 1 (Old Town)
 - Phone and WhatsApp: +420 604 121 824
 - Email: info@aurorarent.cz
