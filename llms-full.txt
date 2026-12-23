@@ -18,7 +18,7 @@ Ceny jsou v Kč za den včetně havarijního pojištění. Stav ke dni sestaven�
 - Řidič: od 18 let, řidičský průkaz skupiny B
 - Délka pronájmu: od 12 hodin do měsíce, čím delší pronájem, tím nižší cena za den
 - Kauce: obvykle 35 000 Kč, Urus a G63 mají 100 000 Kč; vrací se po vrácení auta, u svatby s řidičem se neplatí
-- Pojištění: havarijní pojištění u každého auta, spoluúčast 10 %
+- Pojištění: havarijní pojištění u každého auta, spoluúčast 10 % (nejméně 10 000 Kč)
 - Kilometry v ceně: podle auta 50 až 130 km na den, kilometr navíc 30 až 95 Kč
 - Přistavení: po Praze 1 000 Kč, mimo Prahu 40 Kč za kilometr
 - Platba: při převzetí hotově, kartou, převodem nebo kryptoměnou; na webu se nic neplatí
@@ -544,6 +544,32 @@ Odpověď: Ano. Napiš nám místo, den a jak dlouho ho budete potřebovat. Při
 Otázka: Máte i jiná elektroauta?
 Odpověď: Čistě elektrický je zatím jen Cybertruck. Mezi sporťáky ale najdeš hybridy, třeba BMW M5.
 
+### Půjčovna supersportů v Praze
+URL: https://aurorarent.cz/pujcovna-supersportu-praha/
+Audi R8 V10, okruhové Porsche Cayman GT4 MR a rychlá auta pro pět lidí. Půjčíš si je na 12 hodin, den i víkend.
+Auta: Audi R8 (od 7 990 Kč), Porsche Cayman GT4 MR (od 7 990 Kč), Lamborghini Urus (od 12 990 Kč), BMW M5 (od 9 990 Kč), Mercedes-AMG GT 63 S (od 6 490 Kč), Audi RS6 Avant (od 10 990 Kč)
+
+Opravdový supersport: Audi R8 má desetiválec za sedadly, 570 koní a dvě místa. Stojí 7 990 Kč na den a 15 980 Kč na víkend.
+
+Porsche na zatáčky: Cayman GT4 s úpravou Manthey má atmosférický šestiválec, 420 koní a manuál. Chce řidiče, který rád řadí. Na den vyjde na 7 990 Kč.
+
+Stejně rychle v pěti: BMW M5 má 727 koní a Lamborghini Urus je na stovce za 3,6 s. Papírově to nejsou supersporty, ale svezeš v nich celou partu.
+
+Otázka: Kolik stojí půjčení supersportu na den?
+Odpověď: Audi R8 7 990 Kč, Porsche Cayman GT4 MR 7 990 Kč, BMW M5 9 990 Kč a Lamborghini Urus 12 990 Kč. Víkend počítáme jako dva dny.
+
+Otázka: Půjčíte Ferrari nebo Lamborghini Huracán?
+Odpověď: Ve flotile je nemáme. Z Lamborghini u nás stojí Urus. Exotická auta sháníme na vyžádání: napiš termín a model a řekneme ti, jestli a za kolik to jde.
+
+Otázka: Máte Porsche 911?
+Odpověď: Nemáme. Z Porsche půjčujeme Cayman GT4 MR se dvěma místy a manuální převodovkou.
+
+Otázka: Kdo si může supersport půjčit?
+Odpověď: Kdokoli od 18 let s řidičákem skupiny B a občankou nebo pasem. Při převzetí skládáš kauci, kterou po vrácení a kontrole auta vracíme.
+
+Otázka: Je supersport pojištěný?
+Odpověď: Ano, povinné ručení i havarijní pojištění jsou v ceně. Při škodě platíš spoluúčast 10 %, nejméně 10 000 Kč.
+
 ### Pronájem luxusních aut v Praze
 URL: https://aurorarent.cz/pronajem-luxusnich-aut/
 Lamborghini Urus, Mercedes-AMG G63, třída S, Audi R8 a další. Řídíš sám, nebo pošleme řidiče.
@@ -563,6 +589,29 @@ Odpověď: Ano. Přistavení po Praze stojí 1 000 Kč, mimo Prahu 40 Kč za kil
 
 Otázka: Máte i jiná luxusní auta, než jsou na webu?
 Odpověď: Exotická auta, třeba Ferrari nebo další Lamborghini, zajistíme na vyžádání. Napiš nám termín a co hledáš.
+
+### Pronájem amerických aut v Praze
+URL: https://aurorarent.cz/pronajem-americkych-aut/
+Dodge Challenger s osmiválcem HEMI a Tesla Cybertruck. Dvě americká auta, která v Praze na každém rohu nepotkáš.
+Auta: Dodge Challenger (od 3 490 Kč), Tesla Cybertruck (od 10 990 Kč)
+
+Challenger: klasický muscle car: Osmiválec HEMI, červený lak, automat a čtyři místa. Je to zároveň nejlevnější auto u nás: 3 490 Kč na den, 6 980 Kč na víkend.
+
+Cybertruck: pickup z budoucnosti: Elektrický, 603 koní, stovka za 3,8 s a pět míst. Na den stojí 10 990 Kč. Hodí se do klipu, na firemní akci nebo jen na zkoušku.
+
+Na oslavu nebo na focení: Americké auto na fotkách udělá půlku práce. Napiš nám, co chystáš, a poradíme, které z nich se hodí víc.
+
+Otázka: Půjčíte Ford Mustang?
+Odpověď: Mustang nemáme. Nejblíž je mu Dodge Challenger: dvoudveřové kupé s osmiválcem, 375 koní, od 3 490 Kč na den.
+
+Otázka: Kolik stojí půjčit Teslu Cybertruck?
+Odpověď: 10 990 Kč na den a 21 980 Kč na víkend. Jiný model Tesly v nabídce nemáme.
+
+Otázka: Zvládnu americké auto řídit?
+Odpověď: Ano, Challenger má automat a stačí ti řidičák skupiny B. U předání ti auto ukážeme.
+
+Otázka: Dá se americké auto půjčit na svatbu?
+Odpověď: Ano. Řidiče pošleme k jakémukoli autu, cenu ti řekneme předem podle času a trasy. Nebo si auto půjčíš a řídíš sám.
 
 ### Pronájem BMW v Praze
 URL: https://aurorarent.cz/pronajem-bmw/
@@ -643,6 +692,9 @@ Odpověď: Věk aspoň 18 let, platný řidičák skupiny B a občanku nebo pas.
 
 Otázka: Přistavíte auto domů, k hotelu nebo na letiště?
 Odpověď: Ano. Po Praze včetně letiště za 1 000 Kč, mimo Prahu navíc 40 Kč za kilometr. Vyzvednutí v Kozí 9 je bez příplatku.
+
+Otázka: Kde si auto v centru Prahy vyzvednu?
+Odpověď: V Kozí 9 na Praze 1, výdej je bez příplatku. Když přijedeš vlakem, přistavíme ho i na hlavní nádraží, stejně jako kamkoli jinam po Praze za 1 000 Kč.
 
 Otázka: Můžu si auto půjčit i s řidičem?
 Odpověď: Ano, řidiče pošleme k jakémukoli autu. Domluvíme se po telefonu podle času a trasy.
@@ -903,7 +955,7 @@ Otázka: Kdy se vrací kauce?
 Odpověď: Po vrácení auta a jeho kontrole. Když je auto v pořádku, vracíme ji celou.
 
 Otázka: Co znamená spoluúčast 10 %?
-Odpověď: Při škodě kryje havarijní pojištění 90 % a 10 % platí řidič.
+Odpověď: Při škodě platí řidič 10 %, nejméně 10 000 Kč. Zbytek kryje havarijní pojištění.
 
 ## Časté otázky
 Otázka: Kolik mi musí být let?
@@ -913,7 +965,7 @@ Otázka: Jak vysoká je kauce?
 Odpověď: Obvykle 35 000 Kč, Urus a G63 mají 100 000 Kč. Po vrácení auta ji vracíme. U svatby s řidičem kauci neplatíš.
 
 Otázka: Je auto pojištěné?
-Odpověď: Ano, každé auto má havarijní pojištění se spoluúčastí 10 %.
+Odpověď: Ano, každé auto má havarijní pojištění se spoluúčastí 10 %, nejméně 10 000 Kč.
 
 Otázka: Kolik kilometrů je v ceně?
 Odpověď: Podle auta 50 až 130 km na den. Kilometr navíc stojí podle auta 30 až 95 Kč, přesnou cenu najdeš u každého auta.

@@ -63,7 +63,9 @@ Czech version: https://aurorarent.cz/llms.txt
 - [Luxury SUV Rental in Prague](https://aurorarent.cz/en/suv-rental-prague/): 5 cars, from 5,590 CZK (≈ €229) a day
 - [Limousine Hire in Prague with Chauffeur](https://aurorarent.cz/en/limousine-rental-prague/): 2 cars, from 4,990 CZK (≈ €204) a day
 - [Rent a Tesla Cybertruck in Prague](https://aurorarent.cz/en/electric-car-rental-prague/): 1 car, from 10,990 CZK (≈ €450) a day
+- [Supercar Rental in Prague](https://aurorarent.cz/en/supercar-rental-prague/): 6 cars, from 6,490 CZK (≈ €266) a day
 - [Luxury Car Rental in Prague](https://aurorarent.cz/en/luxury-car-rental-prague/): 9 cars, from 4,990 CZK (≈ €204) a day
+- [American Car Rental in Prague](https://aurorarent.cz/en/american-car-rental-prague/): 2 cars, from 3,490 CZK (≈ €143) a day
 - [BMW M Rental in Prague](https://aurorarent.cz/en/bmw-rental-prague/): 7 cars, from 3,990 CZK (≈ €163) a day
 - [Mercedes & AMG Rental in Prague](https://aurorarent.cz/en/mercedes-rental-prague/): 8 cars, from 4,990 CZK (≈ €204) a day
 - [Audi R8, RS3 & RS6 Rental in Prague](https://aurorarent.cz/en/audi-rental-prague/): 3 cars, from 6,490 CZK (≈ €266) a day
@@ -118,6 +120,9 @@ Czech version: https://aurorarent.cz/llms.txt
 - [Prices of all cars](https://aurorarent.cz/en/prices/)
 - [How renting works](https://aurorarent.cz/en/how-it-works/)
 - [Chauffeur car hire in Prague](https://aurorarent.cz/en/chauffeur-car-hire-prague/): a chauffeur with any car, for weddings, airport transfers and business trips
+- [Weekend car rental](https://aurorarent.cz/en/weekend-car-rental-prague/): day, weekend and weekly prices of every car
+- [Driving abroad](https://aurorarent.cz/en/car-rental-prague-driving-abroad/): only by prior agreement, with an estimate of extra mileage costs
+- [Deposit](https://aurorarent.cz/en/car-rental-prague-no-deposit/): self-drive cars are not available without a deposit; how much it is and when it is returned
 - [Prague Airport delivery](https://aurorarent.cz/en/prague-airport-car-rental/)
 - [FAQ](https://aurorarent.cz/en/faq/)
 - [Long-term rental](https://aurorarent.cz/en/long-term-rental/)
