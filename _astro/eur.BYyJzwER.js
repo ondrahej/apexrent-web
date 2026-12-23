@@ -1,1 +1,0 @@
-var e=(e,t)=>{let n=e/t;return n<10?Math.round(n*100)/100:Math.round(n)},t=(t,n)=>{let r=e(t,n);return`€`+r.toLocaleString(`en-US`,{minimumFractionDigits:r<10&&r%1?2:0,maximumFractionDigits:2})};export{t};

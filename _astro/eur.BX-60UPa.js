@@ -1,0 +1,1 @@
+const r=(n,o)=>{const t=n/o;return t<10?Math.round(t*100)/100:Math.round(t)},i=(n,o)=>{const t=r(n,o);return"€"+t.toLocaleString("en-US",{minimumFractionDigits:t<10&&t%1?2:0,maximumFractionDigits:2})};export{i as e};
