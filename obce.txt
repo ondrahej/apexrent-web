@@ -1,0 +1,6256 @@
+Brno|Brno-město|211
+Ostrava|Ostrava-město|377
+Plzeň|Plzeň-město|93
+Liberec|Liberec|107
+Olomouc|Olomouc|246
+České Budějovice|České Budějovice|151
+Hradec Králové|Hradec Králové|114
+Pardubice|Pardubice|120
+Ústí nad Labem|Ústí nad Labem|89
+Zlín|Zlín|300
+Kladno|Kladno|30
+Havířov|Karviná|384
+Most|Most|86
+Opava|Opava|373
+Jihlava|Jihlava|130
+Frýdek-Místek|Frýdek-Místek|372
+Teplice|Teplice|92
+Karlovy Vary|Karlovy Vary|127
+Karviná|Karviná|400
+Mladá Boleslav|Mladá Boleslav|61
+Chomutov|Chomutov|93
+Děčín|Děčín|112
+Jablonec nad Nisou|Jablonec nad Nisou|106
+Prostějov|Prostějov|267
+Přerov|Přerov|291
+Česká Lípa|Česká Lípa|93
+Třebíč|Třebíč|165
+Tábor|Tábor|92
+Znojmo|Znojmo|206
+Třinec|Frýdek-Místek|400
+Kolín|Kolín|70
+Cheb|Cheb|170
+Příbram|Příbram|60
+Písek|Písek|108
+Trutnov|Trutnov|157
+Kroměříž|Kroměříž|271
+Orlová|Karviná|384
+Vsetín|Vsetín|324
+Uherské Hradiště|Uherské Hradiště|279
+Šumperk|Šumperk|237
+Břeclav|Břeclav|263
+Havlíčkův Brod|Havlíčkův Brod|123
+Chrudim|Chrudim|129
+Hodonín|Hodonín|277
+Český Těšín|Karviná|397
+Nový Jičín|Nový Jičín|344
+Litoměřice|Litoměřice|69
+Klatovy|Klatovy|132
+Valašské Meziříčí|Vsetín|345
+Krnov|Bruntál|296
+Litvínov|Most|103
+Strakonice|Strakonice|113
+Sokolov|Sokolov|146
+Kutná Hora|Kutná Hora|82
+Beroun|Beroun|36
+Kopřivnice|Nový Jičín|356
+Vyškov|Vyškov|244
+Jindřichův Hradec|Jindřichův Hradec|138
+Žďár nad Sázavou|Žďár nad Sázavou|159
+Bohumín|Karviná|384
+Brandýs nad Labem-Stará Boleslav|Praha-východ|26
+Mělník|Mělník|48
+Blansko|Blansko|224
+Náchod|Náchod|151
+Jirkov|Chomutov|98
+Kralupy nad Vltavou|Mělník|31
+Žatec|Louny|85
+Kadaň|Chomutov|105
+Louny|Louny|61
+Hranice||323
+Otrokovice|Zlín|292
+Říčany|Praha-východ|27
+Benešov|Benešov|49
+Slaný|Kladno|34
+Uherský Brod|Uherské Hradiště|295
+Neratovice|Mělník|27
+Pelhřimov|Pelhřimov|117
+Jičín|Jičín|91
+Svitavy|Svitavy|181
+Rožnov pod Radhoštěm|Vsetín|357
+Rakovník|Rakovník|64
+Ostrov|Karlovy Vary|135
+Nymburk|Nymburk|56
+Dvůr Králové nad Labem|Trutnov|143
+Poděbrady|Nymburk|57
+Bruntál|Bruntál|273
+Česká Třebová|Ústí nad Orlicí|171
+Varnsdorf|Děčín|124
+Turnov|Semily|88
+Bílina|Teplice|88
+Rokycany|Rokycany|81
+Milovice|Nymburk|51
+Tachov|Tachov|157
+Klášterec nad Ohří|Chomutov|112
+Mariánské Lázně|Cheb|174
+Ústí nad Orlicí|Ústí nad Orlicí|168
+Hlučín|Opava|373
+Zábřeh|Šumperk|226
+Šternberk|Olomouc|249
+Český Krumlov|Český Krumlov|175
+Krupka|Teplice|95
+Aš|Cheb|192
+Roudnice nad Labem|Litoměřice|49
+Chodov|Sokolov|137
+Vysoké Mýto|Ústí nad Orlicí|144
+Boskovice|Blansko|236
+Jaroměř|Náchod|130
+Čelákovice|Praha-východ|32
+Vrchlabí|Trutnov|129
+Kuřim|Brno-venkov|209
+Holešov|Kroměříž|286
+Velké Meziříčí|Žďár nad Sázavou|155
+Humpolec|Pelhřimov|104
+Vlašim|Benešov|70
+Rychnov nad Kněžnou|Rychnov nad Kněžnou|153
+Nový Bor|Česká Lípa|100
+Uničov|Olomouc|230
+Domažlice|Domažlice|152
+Prachatice|Prachatice|146
+Rumburk|Děčín|127
+Sušice|Klatovy|133
+Kyjov|Hodonín|258
+Veselí nad Moravou|Hodonín|279
+Králův Dvůr|Beroun|38
+Frenštát pod Radhoštěm|Nový Jičín|368
+Jesenice|Praha-západ|21
+Jeseník|Jeseník|240
+Litomyšl|Svitavy|161
+Čáslav|Kutná Hora|89
+Přelouč|Pardubice|103
+Lysá nad Labem|Nymburk|40
+Ivančice|Brno-venkov|204
+Frýdlant nad Ostravicí|Frýdek-Místek|379
+Nové Město na Moravě|Žďár nad Sázavou|168
+Mohelnice|Šumperk|212
+Lanškroun|Ústí nad Orlicí|187
+Hlinsko|Chrudim|158
+Moravská Třebová|Svitavy|192
+Litovel|Olomouc|230
+Studénka|Nový Jičín|358
+Tišnov|Brno-venkov|196
+Nové Město nad Metují|Náchod|148
+Hostivice|Praha-západ|14
+Chotěboř|Havlíčkův Brod|124
+Roztoky|Praha-západ|10
+Polička|Svitavy|178
+Mnichovo Hradiště|Mladá Boleslav|74
+Nová Paka|Jičín|108
+Dobříš|Příbram|44
+Lovosice|Litoměřice|66
+Duchcov|Teplice|91
+Choceň|Ústí nad Orlicí|152
+Štětí|Litoměřice|60
+Hořice|Jičín|132
+Příbor|Nový Jičín|355
+Třeboň|Jindřichův Hradec|143
+Červený Kostelec|Náchod|155
+Dubí|Teplice|97
+Stříbro|Tachov|131
+Hořovice|Beroun|55
+Semily|Semily|110
+Bystřice pod Hostýnem|Kroměříž|300
+Hrádek nad Nisou|Liberec|126
+Lipník nad Bečvou|Přerov|308
+Milevsko|Písek|100
+Šlapanice|Brno-venkov|217
+Benátky nad Jizerou|Mladá Boleslav|44
+Bystřice nad Pernštejnem|Žďár nad Sázavou|189
+Rychvald|Karviná|385
+Týn nad Vltavou|České Budějovice|135
+Rýmařov|Bruntál|255
+Nejdek|Karlovy Vary|144
+Černošice|Praha-západ|20
+Mikulov|Břeclav|251
+Kaplice|Český Krumlov|179
+Úvaly|Praha-východ|24
+Český Brod|Kolín|44
+Vratimov|Ostrava-město|376
+Bílovec|Nový Jičín|351
+Petřvald|Karviná|381
+Vodňany|Strakonice|128
+Frýdlant|Liberec|131
+Odry|Nový Jičín|337
+Vimperk|Prachatice|143
+Slavkov u Brna|Vyškov|228
+Nový Bydžov|Hradec Králové|93
+Dačice|Jindřichův Hradec|173
+Letovice|Blansko|205
+Broumov|Náchod|182
+Moravské Budějovice|Třebíč|177
+Sezimovo Ústí|Tábor|97
+Soběslav|Tábor|111
+Napajedla|Zlín|298
+Nýřany|Plzeň-sever|112
+Bučovice|Vyškov|238
+Přeštice|Plzeň-jih|111
+Rosice|Brno-venkov|195
+Sedlčany|Příbram|62
+Holice|Pardubice|125
+Kravaře|Opava|384
+Blatná|Strakonice|97
+Šenov|Ostrava-město|380
+Staré Město|Uherské Hradiště|276
+Odolena Voda|Praha-východ|24
+Dobruška|Rychnov nad Kněžnou|152
+Veselí nad Lužnicí|Tábor|120
+Dobřany|Plzeň-jih|104
+Kraslice|Sokolov|163
+Mníšek pod Brdy|Praha-západ|31
+Hulín|Kroměříž|276
+Letohrad|Ústí nad Orlicí|176
+Světlá nad Sázavou|Havlíčkův Brod|103
+Hustopeče|Břeclav|236
+Mimoň|Česká Lípa|98
+Chrastava|Liberec|115
+Podbořany|Louny|86
+Kostelec nad Orlicí|Rychnov nad Kněžnou|145
+Dubňany|Hodonín|283
+Slavičín|Zlín|331
+Týniště nad Orlicí|Rychnov nad Kněžnou|138
+Pohořelice|Brno-venkov|227
+Hronov|Náchod|160
+Železný Brod|Jablonec nad Nisou|100
+Tanvald|Jablonec nad Nisou|115
+Rousínov|Vyškov|228
+Třebechovice pod Orebem|Hradec Králové|131
+Žamberk|Ústí nad Orlicí|167
+Třešť|Jihlava|146
+Modřice|Brno-venkov|209
+Týnec nad Sázavou|Benešov|45
+Kojetín|Přerov|268
+Nové Strašecí|Rakovník|45
+Moravský Krumlov|Znojmo|215
+Holýšov|Plzeň-jih|127
+Šluknov|Děčín|137
+Hluboká nad Vltavou|České Budějovice|148
+Lomnice nad Popelkou|Semily|107
+Chlumec nad Cidlinou|Hradec Králové|83
+Františkovy Lázně|Cheb|174
+Kunovice|Uherské Hradiště|280
+Zubří|Vsetín|354
+Vítkov|Opava|354
+Rudná|Praha-západ|18
+Horoměřice|Praha-západ|10
+Planá|Tachov|160
+Velká Bíteš|Žďár nad Sázavou|175
+Fulnek|Nový Jičín|347
+Hradec nad Moravicí|Opava|365
+Úpice|Trutnov|153
+Starý Plzenec|Plzeň-město|93
+Brumov-Bylnice|Zlín|344
+Jilemnice|Semily|122
+Bakov nad Jizerou|Mladá Boleslav|70
+Stochov|Kladno|40
+Dolní Lutyně|Karviná|390
+Strážnice|Hodonín|293
+Horní Slavkov|Sokolov|136
+Unhošť|Kladno|26
+Polná|Jihlava|134
+Trhové Sviny|České Budějovice|169
+Jílové u Prahy|Praha-západ|34
+Bystřice|Frýdek-Místek|403
+Jablunkov|Frýdek-Místek|410
+Kosmonosy|Mladá Boleslav|63
+Kamenice|Praha-východ|35
+Kdyně|Domažlice|151
+Telč|Jihlava|161
+Doksy|Česká Lípa|89
+Horažďovice|Klatovy|114
+Třemošná|Plzeň-sever|100
+Horšovský Týn|Domažlice|141
+Česká Kamenice|Děčín|102
+Luhačovice|Zlín|320
+Česká Skalice|Náchod|141
+Skuteč|Chrudim|153
+Nýrsko|Klatovy|149
+Ludgeřovice|Opava|377
+Petrovice u Karviné|Karviná|401
+Chýně|Praha-západ|19
+Heřmanův Městec|Chrudim|115
+Jílové|Děčín|106
+Bor|Tachov|145
+Těrlicko|Karviná|389
+Pečky|Kolín|57
+Oslavany|Brno-venkov|205
+Valašské Klobouky|Zlín|335
+Vizovice|Zlín|313
+Bechyně|Tábor|120
+Bělá pod Bezdězem|Mladá Boleslav|75
+Náměšť nad Oslavou|Třebíč|184
+Protivín|Písek|120
+Votice|Benešov|66
+Zruč nad Sázavou|Kutná Hora|73
+Ledeč nad Sázavou|Havlíčkův Brod|91
+Pacov|Pelhřimov|107
+Dolní Břežany|Praha-západ|21
+Vrbno pod Pradědem|Bruntál|282
+Bystřice|Benešov|54
+Habartov|Sokolov|159
+Lišov|České Budějovice|152
+Postoloprty|Louny|68
+Chropyně|Kroměříž|273
+Vejprnice|Plzeň-sever|109
+Adamov|Blansko|228
+Planá nad Lužnicí|Tábor|100
+Meziboří|Most|106
+Vamberk|Rychnov nad Kněžnou|151
+Bzenec|Hodonín|270
+Cvikov|Česká Lípa|107
+Bolatice|Opava|385
+Kynšperk nad Ohří|Sokolov|159
+Osek|Teplice|104
+Dětmarovice|Karviná|392
+Vendryně|Frýdek-Místek|403
+Vracov|Hodonín|266
+Kostelec nad Labem|Mělník|27
+Klimkovice|Ostrava-město|358
+Sezemice|Pardubice|118
+Bojkovice|Uherské Hradiště|309
+Nehvizdy|Praha-východ|26
+Horní Suchá|Karviná|388
+Nová Role|Karlovy Vary|137
+Chlumec|Ústí nad Labem|92
+Hluk|Uherské Hradiště|288
+Psáry|Praha-západ|28
+Rožmitál pod Třemšínem|Příbram|76
+Uherský Ostroh|Uherské Hradiště|289
+Blovice|Plzeň-jih|108
+Hlubočky|Olomouc|267
+Šestajovice|Praha-východ|24
+Borovany|České Budějovice|164
+Brušperk|Frýdek-Místek|367
+Slatiňany|Chrudim|135
+Mnichovice|Praha-východ|32
+Kostelec nad Černými lesy|Praha-východ|41
+Hostinné|Trutnov|127
+Rajhrad|Brno-venkov|213
+Police nad Metují|Náchod|169
+Zdice|Beroun|46
+Zdiby|Praha-východ|16
+Králíky|Ústí nad Orlicí|192
+Jaroměřice nad Rokytnou|Třebíč|179
+Přibyslav|Havlíčkův Brod|138
+Horní Bříza|Plzeň-sever|104
+Baška|Frýdek-Místek|374
+Buštěhrad|Kladno|24
+Jemnice|Třebíč|181
+Ratíškovice|Hodonín|284
+Klecany|Praha-východ|19
+Smržovka|Jablonec nad Nisou|111
+Paskov|Frýdek-Místek|379
+Návsí|Frýdek-Místek|409
+Dolní Benešov|Opava|380
+Sázava|Benešov|54
+Velešín|Český Krumlov|167
+Velké Bílovice|Břeclav|254
+Stráž pod Ralskem|Česká Lípa|108
+Fryšták|Zlín|295
+Brtnice|Jihlava|145
+Kamenický Šenov|Česká Lípa|102
+Albrechtice|Karviná|394
+Velká Bystřice|Olomouc|263
+Řevnice|Praha-západ|28
+Dobřichovice|Praha-západ|25
+Lom|Most|100
+Větřní|Český Krumlov|181
+Rájec-Jestřebí|Blansko|227
+Mutěnice|Hodonín|262
+Bílovice nad Svitavou|Brno-venkov|231
+Nové Město pod Smrkem|Liberec|138
+Jablonné v Podještědí|Liberec|111
+Zlaté Hory|Jeseník|261
+Volary|Prachatice|164
+Židlochovice|Brno-venkov|219
+Lázně Bělohrad|Jičín|109
+Zbýšov|Brno-venkov|194
+Dobrovice|Mladá Boleslav|60
+Kamenice nad Lipou|Pelhřimov|136
+Mosty u Jablunkova|Frýdek-Místek|416
+Nový Malín|Šumperk|242
+Stod|Plzeň-jih|119
+Lanžhot|Břeclav|270
+České Velenice|Jindřichův Hradec|177
+Libčice nad Vltavou|Praha-západ|23
+Velké Přílepy|Praha-západ|15
+Suchdol nad Lužnicí|Jindřichův Hradec|160
+Valtice|Břeclav|263
+Březnice|Příbram|76
+Nepomuk|Plzeň-jih|119
+Libušín|Kladno|36
+Štěpánov|Olomouc|243
+Moravany|Brno-venkov|208
+Svatobořice-Mistřín|Hodonín|260
+Palkovice|Frýdek-Místek|373
+Benešov nad Ploučnicí|Děčín|94
+Hrušovany u Brna|Brno-venkov|219
+Veverská Bítýška|Brno-venkov|198
+Jiříkov|Děčín|158
+Zruč-Senec|Plzeň-sever|98
+Rohatec|Hodonín|282
+Štramberk|Nový Jičín|353
+Toužim|Karlovy Vary|120
+Velké Opatovice|Blansko|208
+Zliv|České Budějovice|146
+Kralovice|Plzeň-sever|95
+Staňkov|Domažlice|132
+Ostrožská Nová Ves|Uherské Hradiště|285
+Tlučná|Plzeň-sever|112
+Libochovice|Litoměřice|62
+Trmice|Ústí nad Labem|87
+Nivnice|Uherské Hradiště|301
+Hrušovany nad Jevišovkou|Znojmo|250
+Újezd u Brna|Brno-venkov|221
+Město Albrechtice|Bruntál|306
+Lázně Bohdaneč|Pardubice|99
+Strání|Uherské Hradiště|306
+Krásná Lípa|Děčín|127
+Velké Popovice|Praha-východ|30
+Rapotín|Šumperk|243
+Třemošnice|Chrudim|106
+Sadská|Nymburk|48
+Líbeznice|Praha-východ|16
+Střelice|Brno-venkov|201
+Dobrá|Frýdek-Místek|379
+Libina|Šumperk|241
+Jirny|Praha-východ|25
+Košťany|Teplice|99
+Háj ve Slezsku|Opava|376
+Velký Týnec|Olomouc|256
+Nová Bystřice|Jindřichův Hradec|155
+Kobeřice|Opava|391
+Vestec|Praha-západ|18
+Zeleneč|Praha-východ|22
+Žirovnice|Pelhřimov|143
+Luka nad Jihlavou|Jihlava|137
+Štěpánkovice|Opava|387
+Chrast|Chrudim|148
+Opočno|Rychnov nad Kněžnou|145
+Smiřice|Hradec Králové|123
+Kozlovice|Frýdek-Místek|369
+Čerčany|Benešov|40
+Lutín|Olomouc|279
+Uhlířské Janovice|Kutná Hora|72
+Vrdy|Kutná Hora|96
+Velké Pavlovice|Břeclav|245
+Kaznějov|Plzeň-sever|108
+Zašová|Vsetín|350
+Ždírec nad Doubravou|Havlíčkův Brod|145
+Zbůch|Plzeň-sever|113
+Velvary|Kladno|41
+Jablonné nad Orlicí|Ústí nad Orlicí|187
+Dolní Bojanovice|Hodonín|276
+Žacléř|Trutnov|170
+Bašť|Praha-východ|18
+Miroslav|Znojmo|246
+Loštice|Šumperk|216
+Loket|Sokolov|140
+Chotěšov|Plzeň-jih|111
+Volyně|Strakonice|125
+Mukařov|Praha-východ|33
+Dolní Bousov|Mladá Boleslav|74
+Spálené Poříčí|Plzeň-jih|97
+Desná|Jablonec nad Nisou|118
+Jedovnice|Blansko|236
+Srubec|České Budějovice|153
+Bludov|Šumperk|219
+Hodkovice nad Mohelkou|Liberec|94
+Stará Ves nad Ondřejnicí|Ostrava-město|364
+Křemže|Český Krumlov|171
+Starý Jičín|Nový Jičín|340
+Sedlec-Prčice|Příbram|78
+Ivanovice na Hané|Vyškov|249
+Morkovice-Slížany|Kroměříž|258
+Postřelmov|Šumperk|228
+Dolany|Olomouc|255
+Vlčnov|Uherské Hradiště|290
+Zákupy|Česká Lípa|105
+Červená Voda|Ústí nad Orlicí|205
+Slušovice|Zlín|305
+Podivín|Břeclav|253
+Čeladná|Frýdek-Místek|384
+Chvaletice|Pardubice|87
+Plasy|Plzeň-sever|106
+Ořechov|Brno-venkov|208
+Vnorovy|Hodonín|298
+Opatovice nad Labem|Pardubice|106
+Mokrá-Horákov|Brno-venkov|223
+Teplá|Cheb|134
+Šťáhlavy|Plzeň-město|90
+Strančice|Praha-východ|29
+Lužice|Hodonín|271
+Kunštát|Blansko|212
+Hanušovice|Šumperk|209
+Líně|Plzeň-sever|108
+Český Dub|Liberec|96
+Městec Králové|Nymburk|76
+Břidličná|Bruntál|261
+Dolní Němčí|Uherské Hradiště|293
+Rtyně v Podkrkonoší|Trutnov|157
+Rychnov u Jablonce nad Nisou|Jablonec nad Nisou|100
+Suchdol nad Odrou|Nový Jičín|337
+Terezín||62
+Průhonice|Praha-západ|18
+Úštěk|Litoměřice|73
+Raspenava|Liberec|127
+Kostelec na Hané|Prostějov|274
+Jevíčko|Svitavy|206
+Golčův Jeníkov|Havlíčkův Brod|104
+Vřesina|Ostrava-město|366
+Strašice|Rokycany|73
+Moravský Beroun|Olomouc|265
+Budišov nad Budišovkou|Opava|281
+Litvínovice|České Budějovice|153
+Tuchlovice|Kladno|41
+Velká nad Veličkou|Hodonín|295
+Rotava|Sokolov|157
+Vejprty|Chomutov|126
+Neveklov|Benešov|62
+Trojanovice|Nový Jičín|368
+Hejnice|Liberec|133
+Koryčany|Kroměříž|254
+Velké Hamry|Jablonec nad Nisou|113
+Hrádek|Rokycany|87
+Mladá Vožice|Tábor|84
+Vrané nad Vltavou|Praha-západ|21
+Proboštov|Teplice|96
+Kamenný Újezd|České Budějovice|165
+Dašice|Pardubice|124
+Horka nad Moravou|Olomouc|242
+Kelč|Vsetín|318
+Konice|Prostějov|220
+Březová|Sokolov|149
+Moravská Nová Ves|Břeclav|266
+Dobrá Voda u Českých Budějovic|České Budějovice|152
+Sulice|Praha-východ|30
+Velký Osek|Kolín|63
+Luže|Chrudim|145
+Vyšší Brod|Český Krumlov|201
+Dolní Dobrouč|Ústí nad Orlicí|180
+Rudolfov|České Budějovice|150
+Javorník|Jeseník|224
+Tišice|Mělník|34
+Dolní Kounice|Brno-venkov|209
+Hovorčovice|Praha-východ|15
+Chýnov|Tábor|101
+Horní Bludovice|Karviná|388
+Hať|Opava|380
+Ostravice|Frýdek-Místek|386
+Ruda nad Moravou|Šumperk|218
+Chabařovice|Ústí nad Labem|91
+Ledenice|České Budějovice|159
+Ždánice|Hodonín|248
+Zbiroh|Rokycany|64
+Bohuňovice|Olomouc|257
+Nové Sedlo|Sokolov|139
+Jince|Příbram|61
+Velké Losiny|Šumperk|247
+Nechanice|Hradec Králové|106
+Všetaty|Mělník|33
+Počátky|Pelhřimov|139
+Hradištko|Praha-západ|34
+Zastávka|Brno-venkov|189
+Sokolnice|Brno-venkov|218
+Mikulovice|Jeseník|252
+Nový Hrozenkov|Vsetín|346
+Rokytnice nad Jizerou|Semily|129
+Klobouky u Brna|Břeclav|237
+Nové Hrady|České Budějovice|170
+Černilov|Hradec Králové|125
+Tovačov|Přerov|274
+Netolice|Prachatice|140
+Janovice nad Úhlavou|Klatovy|141
+Kunčice pod Ondřejníkem|Frýdek-Místek|370
+Vranovice|Brno-venkov|237
+Město Touškov|Plzeň-sever|105
+Chlumčany|Plzeň-jih|105
+Libiš|Mělník|28
+Tlumačov|Zlín|285
+Horní Bečva|Vsetín|369
+Batelov|Jihlava|138
+Velké Březno|Ústí nad Labem|97
+Stráž nad Nisou|Liberec|111
+Komárov|Beroun|60
+Fryčovice|Frýdek-Místek|364
+Nučice|Praha-západ|25
+Přezletice|Praha-východ|16
+Bohušovice nad Ohří|Litoměřice|59
+Pozořice|Brno-venkov|222
+Drnovice|Vyškov|242
+Velká Hleďsebe|Cheb|172
+Sobotka|Jičín|77
+Buchlovice|Uherské Hradiště|269
+Troubsko|Brno-venkov|199
+Mořkov|Nový Jičín|354
+Solnice|Rychnov nad Kněžnou|153
+Velké Karlovice|Vsetín|376
+Karolinka|Vsetín|350
+Kryry|Louny|82
+Čejkovice|Hodonín|263
+Krmelín|Frýdek-Místek|369
+Hovězí|Vsetín|335
+Jinočany|Praha-západ|22
+Halenkov|Vsetín|341
+Peruc|Louny|53
+Štěnovice|Plzeň-jih|96
+Kněžmost|Mladá Boleslav|73
+Velké Poříčí|Náchod|158
+Meziměstí|Náchod|182
+Luštěnice|Mladá Boleslav|51
+Břasy|Rokycany|79
+Veltrusy|Mělník|30
+Hrochův Týnec|Chrudim|135
+Jáchymov|Karlovy Vary|142
+Česká Ves|Jeseník|244
+Bělkovice-Lašťany|Olomouc|256
+Pyšely|Benešov|38
+Brandýsek|Kladno|26
+Zlonice|Kladno|41
+Vikýřovice|Šumperk|241
+Mladé Buky|Trutnov|163
+Hošťálková|Vsetín|315
+Blučina|Brno-venkov|223
+Povrly|Ústí nad Labem|99
+Včelná|České Budějovice|159
+Dobšice|Znojmo|209
+Rakvice|Břeclav|248
+Lány|Kladno|42
+Hýskov|Beroun|37
+Škvorec|Praha-východ|27
+Plumlov|Prostějov|273
+Mirošov|Rokycany|89
+Žebrák|Beroun|52
+Staříč|Frýdek-Místek|368
+Slavonice|Jindřichův Hradec|175
+Sviadnov|Frýdek-Místek|372
+Velim|Kolín|65
+Kardašova Řečice|Jindřichův Hradec|125
+Ralsko|Česká Lípa|88
+Valašská Bystřice|Vsetín|360
+Nelahozeves|Mělník|35
+Štěchovice|Praha-západ|32
+Týnec nad Labem|Kolín|80
+Markvartovice|Opava|378
+Náměšť na Hané|Olomouc|239
+Milín|Příbram|63
+Horní Benešov|Bruntál|285
+Boršice|Uherské Hradiště|273
+Velká Polom|Ostrava-město|374
+Luby|Cheb|175
+Studená|Jindřichův Hradec|149
+Kvasice|Kroměříž|280
+Žlutice|Karlovy Vary|107
+Hukvaldy|Frýdek-Místek|362
+Prušánky|Hodonín|261
+Měšice|Praha-východ|21
+Bánov|Uherské Hradiště|301
+Horní Jiřetín|Most|96
+Nová Včelnice|Jindřichův Hradec|144
+Holubice|Praha-západ|20
+Huslenky|Vsetín|337
+Stěžery|Hradec Králové|111
+Lednice|Břeclav|259
+Hroznětín|Karlovy Vary|135
+Vacenovice|Hodonín|267
+Krhová|Vsetín|347
+Staré Hradiště|Pardubice|114
+Budyně nad Ohří|Litoměřice|55
+Hřebeč|Kladno|24
+Kopidlno|Jičín|86
+Zásmuky|Kolín|55
+Stará Paka|Jičín|111
+Nový Knín|Příbram|42
+Slavkov|Opava|375
+Hovorany|Hodonín|257
+Šardice|Hodonín|260
+Říčany|Brno-venkov|191
+Vinařice|Kladno|36
+Václavovice|Ostrava-město|382
+Nižbor|Beroun|41
+Novosedlice|Teplice|94
+Jistebnice|Tábor|96
+Šitbořice|Břeclav|232
+Rokytnice v Orlických horách|Rychnov nad Kněžnou|170
+Proseč|Chrudim|161
+Dolní Roveň|Pardubice|127
+Nupaky|Praha-východ|21
+Horní Jelení|Pardubice|133
+Dýšina|Plzeň-město|90
+Černá Hora|Blansko|213
+Boršov nad Vltavou|České Budějovice|161
+Štítná nad Vláří-Popov|Zlín|339
+Drásov|Brno-venkov|206
+Píšť|Opava|382
+Lešná|Vsetín|340
+Syrovice|Brno-venkov|211
+Pěnčín|Jablonec nad Nisou|104
+Mikulášovice|Děčín|134
+Horoušany|Praha-východ|29
+Šenov u Nového Jičína|Nový Jičín|344
+Květnice|Praha-východ|22
+Zdounky|Kroměříž|270
+Hranice|Cheb|201
+Velké Němčice|Břeclav|226
+Křenovice|Vyškov|226
+Tvrdonice|Břeclav|265
+Jablůnka|Vsetín|323
+Bohutín|Příbram|67
+Borohrádek|Rychnov nad Kněžnou|135
+Raškovice|Frýdek-Místek|385
+Nýdek|Frýdek-Místek|407
+Lhenice|Prachatice|148
+Obrnice|Most|82
+Lipová-lázně|Jeseník|235
+Loděnice|Beroun|27
+Veleň|Praha-východ|16
+Polešovice|Uherské Hradiště|282
+Halenkovice|Zlín|302
+Moravský Písek|Hodonín|285
+České Meziříčí|Rychnov nad Kněžnou|137
+Okříšky|Třebíč|156
+Červené Pečky|Kolín|75
+Lelekovice|Brno-venkov|217
+Pchery|Kladno|33
+Velký Šenov|Děčín|155
+Tichá|Nový Jičín|366
+Měřín|Žďár nad Sázavou|145
+Janovice|Frýdek-Místek|379
+Troubky|Přerov|279
+Křelov-Břuchotín|Olomouc|241
+Postřižín|Mělník|24
+Vysoký Újezd|Beroun|27
+Kamenice|Jihlava|144
+Hrob|Teplice|102
+Chodová Planá|Tachov|162
+Rudník|Trutnov|132
+Kouřim|Kolín|57
+Lužná|Rakovník|56
+Kobylí|Břeclav|252
+Smečno|Kladno|44
+Čebín|Brno-venkov|204
+Veřovice|Nový Jičín|356
+Štoky|Havlíčkův Brod|121
+Hutisko-Solanec|Vsetín|363
+Dlouhá Loučka|Olomouc|237
+Mikulčice|Hodonín|270
+Předměřice nad Labem|Hradec Králové|118
+Kájov|Český Krumlov|179
+Lysice|Blansko|216
+Dalovice|Karlovy Vary|127
+Zvole|Praha-západ|24
+Rudoltice|Ústí nad Orlicí|185
+Želešice|Brno-venkov|211
+Dolní Újezd|Svitavy|162
+Svoboda nad Úpou|Trutnov|166
+Bystřany|Teplice|88
+Plaňany|Kolín|57
+Horní Planá|Český Krumlov|202
+Lučany nad Nisou|Jablonec nad Nisou|110
+Bílovice|Uherské Hradiště|307
+Hostomice|Beroun|56
+Heřmanova Huť|Plzeň-sever|119
+Dolní Bečva|Vsetín|361
+Pustiměř|Vyškov|251
+Chrást|Plzeň-město|92
+Svitávka|Blansko|211
+Cerhenice|Kolín|59
+Žandov|Česká Lípa|91
+Jeseník nad Odrou|Nový Jičín|337
+Němčice nad Hanou|Prostějov|258
+Hrádek|Frýdek-Místek|405
+Kunice|Praha-východ|30
+Řepiště|Frýdek-Místek|378
+Kostomlaty nad Labem|Nymburk|49
+Chotoviny|Tábor|86
+Kozmice|Opava|375
+Milotice|Hodonín|265
+Libouchec|Ústí nad Labem|101
+Štíty|Šumperk|204
+Žiželice|Kolín|78
+Hněvotín|Olomouc|247
+Blatnice pod Svatým Antonínkem|Hodonín|286
+Chyňava|Beroun|36
+Měnín|Brno-venkov|225
+Malšice|Tábor|101
+Skalná|Cheb|181
+Davle|Praha-západ|26
+Třebenice|Litoměřice|70
+Plesná|Cheb|189
+Mšené-lázně|Litoměřice|56
+Tršice|Olomouc|267
+Písek|Frýdek-Místek|413
+Dobronín|Jihlava|129
+Ondřejov|Praha-východ|43
+Bochov|Karlovy Vary|108
+Moravany|Pardubice|129
+Kostice|Břeclav|267
+Horní Cerekev|Pelhřimov|133
+Libáň|Jičín|78
+Olšany u Prostějova|Prostějov|275
+Popůvky|Brno-venkov|197
+Nový Šaldorf-Sedlešovice|Znojmo|209
+Babice|Uherské Hradiště|304
+Želechovice nad Dřevnicí|Zlín|305
+Bělotín|Přerov|326
+Vroutek|Louny|86
+Horní Branná|Semily|127
+Vochov|Plzeň-sever|102
+Seč|Chrudim|114
+Radnice|Rokycany|76
+Sloupnice|Svitavy|166
+Brodek u Přerova|Přerov|281
+Troubelice|Olomouc|228
+Holubice|Vyškov|222
+Sedlnice|Nový Jičín|357
+Divišov|Benešov|55
+Ratiboř|Vsetín|319
+Velké Hoštice|Opava|386
+Křižanov|Žďár nad Sázavou|164
+Studenec|Semily|118
+Drnholec|Břeclav|243
+Březí|Břeclav|253
+Vysoká nad Labem|Hradec Králové|110
+Lidečko|Vsetín|334
+Jalubí|Uherské Hradiště|281
+Chlum u Třeboně|Jindřichův Hradec|160
+Kunín|Nový Jičín|348
+Drahanovice|Olomouc|241
+Libchavy|Ústí nad Orlicí|167
+Prostřední Bečva|Vsetín|366
+Mníšek|Liberec|117
+Lukov|Zlín|299
+Velká Dobrá|Kladno|29
+Metylovice|Frýdek-Místek|380
+Lánov|Trutnov|133
+Doudleby nad Orlicí|Rychnov nad Kněžnou|149
+Bohuslavice|Opava|383
+Hrotovice|Třebíč|201
+Všestary|Hradec Králové|116
+Lomnice nad Lužnicí|Jindřichův Hradec|132
+Kly|Mělník|33
+Černovice|Pelhřimov|114
+Poličná|Vsetín|324
+Srch|Pardubice|113
+Hoštka|Litoměřice|61
+Jistebník|Nový Jičín|357
+Vidče|Vsetín|355
+Hodonice|Znojmo|262
+Senice na Hané|Olomouc|236
+Libhošť|Nový Jičín|350
+Bělá nad Radbuzou|Domažlice|167
+Mírová pod Kozákovem|Semily|91
+Ropice|Frýdek-Místek|396
+Ostopovice|Brno-venkov|202
+Hustopeče nad Bečvou|Přerov|337
+Vlachovo Březí|Prachatice|137
+Petřvald|Nový Jičín|362
+Stonava|Karviná|394
+Dubné|České Budějovice|151
+Všenory|Praha-západ|28
+Kounice|Nymburk|39
+Doksy|Kladno|31
+Vrbátky|Prostějov|278
+Bartošovice|Nový Jičín|354
+Tuchoměřice|Praha-západ|17
+Sedliště|Frýdek-Místek|376
+Zdíkov|Prachatice|144
+Obříství|Mělník|30
+Všeruby|Plzeň-sever|109
+Šanov|Znojmo|255
+Březolupy|Uherské Hradiště|311
+Dolní Dunajovice|Břeclav|245
+Dolní Bukovsko|České Budějovice|130
+Dříteň|České Budějovice|134
+Medlov|Olomouc|225
+Bělá pod Pradědem|Jeseník|280
+Kralice na Hané|Prostějov|269
+Rožďalovice|Nymburk|72
+Lety|Praha-západ|27
+Starý Kolín|Kolín|80
+Velemín|Litoměřice|70
+Nasavrky|Chrudim|143
+Hodslavice|Nový Jičín|351
+Stařeč|Třebíč|164
+Častolovice|Rychnov nad Kněžnou|143
+Homole|České Budějovice|156
+Bavorov|Strakonice|130
+Kladruby|Tachov|130
+Vřesina|Opava|379
+Staré Město|Šumperk|217
+Hostěradice|Znojmo|219
+Horní Moštěnice|Přerov|288
+Držovice|Prostějov|269
+Telnice|Brno-venkov|218
+Hradec nad Svitavou|Svitavy|185
+Býšť|Pardubice|119
+Dolní Poustevna|Děčín|149
+Ronov nad Doubravou|Chrudim|102
+Šumvald|Olomouc|232
+Švihov|Klatovy|122
+Žabčice|Brno-venkov|230
+Kvasiny|Rychnov nad Kněžnou|155
+Košťálov|Semily|110
+Hrušky|Břeclav|262
+Smržice|Prostějov|272
+Červený Újezd|Praha-západ|24
+Oloví|Sokolov|157
+Poříčí nad Sázavou|Benešov|41
+Stará Huť|Příbram|43
+Mochov|Praha-východ|41
+Mostkovice|Prostějov|269
+Žitenice|Litoměřice|72
+Spytihněv|Zlín|301
+Nedakonice|Uherské Hradiště|280
+Jesenice|Rakovník|80
+Dub nad Moravou|Olomouc|277
+Libeř|Praha-západ|26
+Plánice|Klatovy|133
+Drahelčice|Praha-západ|23
+Zlechov|Uherské Hradiště|273
+Mirovice|Písek|80
+Přimda|Tachov|157
+Velké Heraltice|Opava|299
+Skalice u České Lípy|Česká Lípa|99
+Olešnice|Blansko|201
+Svatava|Sokolov|148
+Hostouň|Kladno|20
+Lučina|Frýdek-Místek|383
+Kamenné Žehrovice|Kladno|33
+Teplice nad Metují|Náchod|178
+Božice|Znojmo|256
+Šumice|Uherské Hradiště|301
+Chvalčov|Kroměříž|303
+Jablonec nad Jizerou|Semily|126
+Mýto|Rokycany|68
+Železná Ruda|Klatovy|171
+Blížejov|Domažlice|141
+Kamenný Přívoz|Praha-západ|38
+Malé Svatoňovice|Trutnov|158
+Lichnov|Nový Jičín|365
+Hamry nad Sázavou|Žďár nad Sázavou|154
+Borek|České Budějovice|143
+Statenice|Praha-západ|13
+Otnice|Vyškov|226
+Smidary|Hradec Králové|99
+Topolná|Uherské Hradiště|305
+Šilheřovice|Opava|383
+Rajhradice|Brno-venkov|215
+Slatinice|Olomouc|243
+Šakvice|Břeclav|242
+Dolní Beřkovice|Mělník|50
+Husinec|Praha-východ|23
+Poříčany|Kolín|46
+Ohrobec|Praha-západ|23
+Krucemburk|Havlíčkův Brod|148
+Březová nad Svitavou|Svitavy|193
+Zaječí|Břeclav|246
+Bystré|Svitavy|190
+Nová Ves pod Pleší|Příbram|36
+Ochoz u Brna|Brno-venkov|224
+Liptál|Vsetín|316
+Čkyně|Prachatice|133
+Stříbrná Skalice|Praha-východ|52
+Poběžovice|Domažlice|154
+Grygov|Olomouc|256
+Nová Ves|Praha-východ|23
+Zádveřice-Raková|Zlín|309
+Dambořice|Hodonín|249
+Šimonovice|Liberec|102
+Brumovice|Opava|305
+Spořice|Chomutov|92
+Dolní Lhota|Ostrava-město|365
+Jenštejn|Praha-východ|17
+Rokytnice|Přerov|295
+Janov nad Nisou|Jablonec nad Nisou|111
+Bouzov|Olomouc|216
+Liběšice|Litoměřice|68
+Hazlov|Cheb|181
+Lipůvka|Blansko|212
+Lužec nad Vltavou|Mělník|42
+Staré Město|Frýdek-Místek|373
+Třebotov|Praha-západ|21
+Komorní Lhotka|Frýdek-Místek|390
+Roudné|České Budějovice|156
+Žďár|Mladá Boleslav|80
+Kožlany|Plzeň-sever|87
+Čížkovice|Litoměřice|68
+Újezd|Olomouc|235
+Mirošovice|Praha-východ|33
+Hrdějovice|České Budějovice|146
+Trhový Štěpánov|Benešov|66
+Zaječov|Beroun|64
+Lázně Toušeň|Praha-východ|28
+Otice|Opava|372
+Vítězná|Trutnov|148
+Moravský Žižkov|Břeclav|258
+Náklo|Olomouc|234
+Hnojník|Frýdek-Místek|387
+Horní Stropnice|České Budějovice|183
+Nezamyslice|Prostějov|258
+Želetava|Třebíč|162
+Semice|Nymburk|40
+Řevničov|Rakovník|51
+Rybitví|Pardubice|102
+Březnice|Zlín|306
+Křešice|Litoměřice|63
+Lomnice|Brno-venkov|204
+Valašská Polanka|Vsetín|328
+Ostrožská Lhota|Uherské Hradiště|289
+Bukovany|Sokolov|155
+Loučovice|Český Krumlov|207
+Brodek u Prostějova|Prostějov|255
+Tečovice|Zlín|298
+Kovářov|Písek|93
+Dolní Domaslavice|Frýdek-Místek|390
+Veltruby|Kolín|67
+Předklášteří|Brno-venkov|197
+Oldřišov|Opava|393
+Vacov|Prachatice|136
+Babice|Praha-východ|33
+Francova Lhota|Vsetín|339
+Postupice|Benešov|59
+Nezvěstice|Plzeň-město|95
+Babice nad Svitavou|Brno-venkov|230
+Malonty|Český Krumlov|190
+Dřevohostice|Přerov|297
+Vlachovice|Zlín|329
+Světice|Praha-východ|30
+Březová-Oleško|Praha-západ|24
+Holoubkov|Rokycany|70
+Přáslavice|Olomouc|262
+Hevlín|Znojmo|259
+Byšice|Mělník|39
+Řehlovice|Ústí nad Labem|82
+Červenka|Olomouc|230
+Chotětov|Mladá Boleslav|49
+Březno|Chomutov|90
+Prachovice|Chrudim|111
+Kasejovice|Plzeň-jih|98
+Kunžak|Jindřichův Hradec|164
+Kolinec|Klatovy|151
+Stěbořice|Opava|301
+Loučná nad Desnou|Šumperk|253
+Opařany|Tábor|108
+Zbuzany|Praha-západ|18
+Osek|Rokycany|82
+Klenčí pod Čerchovem|Domažlice|157
+Čechtice|Benešov|84
+Žleby|Kutná Hora|99
+Zborovice|Kroměříž|267
+Doubravčice|Kolín|38
+Březová|Opava|356
+Předboj|Praha-východ|23
+Bradlec|Mladá Boleslav|65
+Dolní Studénky|Šumperk|235
+Losiná|Plzeň-město|95
+Tasovice|Znojmo|262
+Suchohrdly|Znojmo|209
+Ráječko|Blansko|228
+Podolí|Brno-venkov|221
+Mšeno|Mělník|53
+Velký Újezd|Olomouc|269
+Zbraslavice|Kutná Hora|84
+Zlatníky-Hodkovice|Praha-západ|23
+Řečany nad Labem|Pardubice|96
+Lipov|Hodonín|305
+Loučeň|Nymburk|57
+Chotěbuz|Karviná|401
+Dobroměřice|Louny|65
+Kněžice|Jihlava|150
+Husinec|Prachatice|143
+Bernartice|Písek|111
+Železnice|Jičín|96
+Mratín|Praha-východ|23
+Strmilov|Jindřichův Hradec|160
+Lázně Kynžvart|Cheb|180
+Brantice|Bruntál|289
+Lenešice|Louny|66
+Městečko Trnávka|Svitavy|200
+Holasice|Brno-venkov|214
+Řitka|Praha-západ|28
+Kunčina|Svitavy|190
+Věrovany|Olomouc|277
+Určice|Prostějov|262
+Olbramovice|Benešov|62
+Krouna|Chrudim|161
+Dobratice|Frýdek-Místek|384
+Bečov|Most|77
+Harrachov|Jablonec nad Nisou|130
+Letonice|Vyškov|238
+Dolní Dvořiště|Český Krumlov|188
+Bořetice|Břeclav|248
+Mohelno|Třebíč|195
+Chocerady|Benešov|43
+Moravičany|Šumperk|216
+Nosislav|Brno-venkov|223
+Senohraby|Praha-východ|35
+Drnovice|Blansko|230
+Zlonín|Praha-východ|21
+Benešov nad Černou|Český Krumlov|192
+Stráž|Tachov|150
+Bukovec|Frýdek-Místek|416
+Nová Ves I|Kolín|64
+Holasovice|Opava|307
+Kosova Hora|Příbram|74
+Viničné Šumice|Brno-venkov|227
+Lomnice|Sokolov|150
+Novosedly|Břeclav|246
+Rovensko pod Troskami|Semily|99
+Staré Sedliště|Tachov|152
+Tvarožná|Brno-venkov|219
+Křinec|Nymburk|74
+Rosice|Chrudim|142
+Kašperské Hory|Klatovy|150
+Ševětín|České Budějovice|133
+Svratka|Žďár nad Sázavou|169
+Bílá Třemešná|Trutnov|141
+Lochovice|Beroun|52
+Čížová|Písek|99
+Radomyšl|Strakonice|112
+Višňová|Liberec|136
+Pozlovice|Zlín|319
+Darkovice|Opava|379
+Okrouhlice|Havlíčkův Brod|120
+Světlá Hora|Bruntál|274
+Strážov|Klatovy|148
+Osek nad Bečvou|Přerov|302
+Nedašov|Zlín|349
+Třebestovice|Nymburk|47
+Sepekov|Písek|106
+Nové Veselí|Žďár nad Sázavou|152
+Frymburk|Český Krumlov|199
+Háj u Duchcova|Teplice|102
+Dolní Čermná|Ústí nad Orlicí|186
+Dobřív|Rokycany|78
+Račice-Pístovice|Vyškov|240
+Těšetice|Olomouc|242
+Dolní Třebonín|Český Krumlov|167
+Hrádek|Klatovy|135
+Bechlín|Litoměřice|55
+Staré Hodějovice|České Budějovice|153
+Příšovice|Liberec|82
+Mikulovice|Pardubice|124
+Svojetice|Praha-východ|37
+Pustá Polom|Opava|364
+Dobřejovice|Praha-východ|21
+Doloplazy|Olomouc|264
+Hromnice|Plzeň-sever|101
+Hlohovec|Břeclav|263
+Černčice|Louny|62
+Křepice|Břeclav|229
+Doubravice nad Svitavou|Blansko|230
+Chřibská|Děčín|114
+Katovice|Strakonice|119
+Herálec|Žďár nad Sázavou|171
+Čelechovice na Hané|Prostějov|274
+Brozany nad Ohří|Litoměřice|55
+Milíkov|Frýdek-Místek|409
+Petrovice|Příbram|86
+Ostroměř|Jičín|109
+Samotišky|Olomouc|253
+Dolní Loučky|Brno-venkov|193
+Polepy|Litoměřice|60
+Strunkovice nad Blanicí|Prachatice|136
+Příkazy|Olomouc|236
+Velký Beranov|Jihlava|133
+Morávka|Frýdek-Místek|390
+Petrov|Hodonín|289
+Jeneč|Praha-západ|20
+Horní Lideč|Vsetín|336
+Miřetice|Chrudim|148
+Církvice|Kutná Hora|84
+Pecka|Jičín|114
+Pomezí|Svitavy|181
+Dlouhá Třebová|Ústí nad Orlicí|175
+Habry|Havlíčkův Brod|110
+Oskava|Šumperk|239
+Hvozdná|Zlín|302
+Údlice|Chomutov|88
+Sadov|Karlovy Vary|130
+Vrbovec|Znojmo|213
+Brniště|Česká Lípa|107
+Bořitov|Blansko|223
+Otaslavice|Prostějov|257
+Lubenec|Louny|89
+Brandýs nad Orlicí|Ústí nad Orlicí|158
+Těšany|Brno-venkov|227
+Jenišovice|Jablonec nad Nisou|90
+Cítov|Mělník|43
+Únanov|Znojmo|208
+Středokluky|Praha-západ|19
+Chotíkov|Plzeň-sever|100
+Zbraslav|Brno-venkov|182
+Žihle|Plzeň-sever|91
+Štítina|Opava|381
+Dolní Rychnov|Sokolov|147
+Valdice|Jičín|94
+Úhonice|Praha-západ|24
+Senomaty|Rakovník|69
+Krumvíř|Břeclav|240
+Vysoké nad Jizerou|Semily|120
+Louňovice|Praha-východ|35
+Nedvědice|Brno-venkov|194
+Paseka|Olomouc|238
+Sedlice|Strakonice|101
+Chuchelná|Opava|391
+Tmaň|Beroun|44
+Chroustovice|Chrudim|136
+Ladná|Břeclav|255
+Obecnice|Příbram|66
+Rybí|Nový Jičín|349
+Liteň|Beroun|46
+Volduchy|Rokycany|76
+Kobylnice|Brno-venkov|224
+Bohdíkov|Šumperk|223
+Sudoměřice|Hodonín|288
+Vráž|Beroun|29
+Dolní Újezd|Přerov|306
+Bošovice|Vyškov|230
+Malá Skála|Jablonec nad Nisou|95
+Hudlice|Beroun|42
+Čejč|Hodonín|254
+Blažovice|Brno-venkov|222
+Přerov nad Labem|Nymburk|40
+Leština|Šumperk|224
+Choltice|Pardubice|109
+Velké Svatoňovice|Trutnov|158
+Hlásná Třebaň|Beroun|31
+Dvorce|Bruntál|275
+Jaroslavice|Znojmo|267
+Potštát|Přerov|283
+Meclov|Domažlice|147
+Petrov nad Desnou|Šumperk|245
+Vintířov|Sokolov|139
+Dolní Cerekev|Jihlava|141
+Chvalšiny|Český Krumlov|165
+Mirotice|Písek|89
+Příchovice|Plzeň-jih|113
+Staré Křečany|Děčín|127
+Kačice|Kladno|39
+Velešovice|Vyškov|226
+Radiměř|Svitavy|190
+Lukavice|Ústí nad Orlicí|176
+Horní Počaply|Mělník|60
+Pilníkov|Trutnov|156
+Přemyslovice|Prostějov|227
+Velká Losenice|Žďár nad Sázavou|147
+Brněnec|Svitavy|195
+Libice nad Cidlinou|Nymburk|62
+Blížkovice|Znojmo|185
+Hostouň|Domažlice|164
+Rouchovany|Třebíč|206
+Hostomice|Teplice|86
+Radim|Kolín|56
+Velký Borek|Mělník|38
+Braňany|Most|93
+Budišov|Třebíč|176
+Bohdalov|Žďár nad Sázavou|148
+Černošín|Tachov|143
+Lipovec|Blansko|244
+Traplice|Uherské Hradiště|309
+Provodov-Šonov|Náchod|147
+Čeperka|Pardubice|108
+Netvořice|Benešov|52
+Vidnava|Jeseník|238
+Vojkovice|Brno-venkov|217
+Všemyslice|České Budějovice|129
+Majetín|Olomouc|261
+Mostek|Trutnov|122
+Chlebičov|Opava|389
+Merklín|Plzeň-jih|122
+Újezd|Zlín|322
+Vitice|Kolín|51
+Osečná|Liberec|97
+Čisovice|Praha-západ|32
+Jaroměřice|Svitavy|210
+Sudkov|Šumperk|232
+Prusinovice|Kroměříž|291
+Vápenná|Jeseník|240
+Chrášťany|Praha-západ|16
+Mistřice|Uherské Hradiště|309
+Lípa|Havlíčkův Brod|124
+Trnava|Zlín|310
+Strupčice|Chomutov|92
+Nová Cerekev|Pelhřimov|125
+Velké Albrechtice|Nový Jičín|353
+Jimramov|Žďár nad Sázavou|189
+Suchá Loz|Uherské Hradiště|303
+Malá Hraštice|Příbram|39
+Cerhovice|Beroun|59
+Raduň|Opava|369
+Dolní Žandov|Cheb|183
+Vysoká Pec|Chomutov|102
+Opatovice|Brno-venkov|218
+Žlutava|Zlín|287
+Chuderov|Ústí nad Labem|93
+Vladislav|Třebíč|181
+Verneřice|Děčín|80
+Tehov|Praha-východ|32
+Radonice|Chomutov|101
+Želiv|Pelhřimov|100
+Mokré Lazce|Opava|379
+Studnice|Náchod|148
+Herink|Praha-východ|23
+Bílá Lhota|Olomouc|222
+Úsov|Šumperk|221
+Olbramovice|Znojmo|240
+Ženklava|Nový Jičín|357
+Závišice|Nový Jičín|352
+Jevišovice|Znojmo|196
+Mochtín|Klatovy|139
+Moutnice|Brno-venkov|225
+Perštejn|Chomutov|117
+Dolní Podluží|Děčín|119
+Bedihošť|Prostějov|265
+Modlany|Teplice|88
+Moravské Knínice|Brno-venkov|205
+Skřivany|Hradec Králové|96
+Nalžovské Hory|Klatovy|145
+Herálec|Havlíčkův Brod|113
+Dobev|Písek|107
+Mrákov|Domažlice|158
+Praskačka|Hradec Králové|106
+Radonice|Praha-východ|20
+Zátor|Bruntál|287
+Všemina|Zlín|312
+Hroznová Lhota|Hodonín|301
+Zabrušany|Teplice|97
+Doubrava|Karviná|388
+Záryby|Praha-východ|32
+Stehelčeves|Kladno|23
+Miskovice|Kutná Hora|80
+Březina|Brno-venkov|228
+Úžice|Mělník|26
+Česká Bělá|Havlíčkův Brod|132
+Krásná Hora nad Vltavou|Příbram|77
+Rataje|Kroměříž|270
+Skrbeň|Olomouc|239
+Sobotín|Šumperk|249
+Malý Újezd|Mělník|39
+Špindlerův Mlýn|Trutnov|143
+Manětín|Plzeň-sever|107
+Krhanice|Benešov|43
+Šatov|Znojmo|216
+Břehy|Pardubice|100
+Deblín|Brno-venkov|189
+Velehrad|Uherské Hradiště|276
+Bystřec|Ústí nad Orlicí|190
+Benecko|Semily|132
+Čechy pod Kosířem|Prostějov|233
+Radslavice|Přerov|295
+Žulová|Jeseník|236
+Opatov|Svitavy|180
+Skuhrov nad Bělou|Rychnov nad Kněžnou|158
+Ostřešany|Pardubice|126
+Podlesí|Příbram|62
+Braškov|Kladno|31
+Sokoleč|Nymburk|60
+Jenišov|Karlovy Vary|134
+Tetčice|Brno-venkov|195
+Měčín|Klatovy|127
+Kyšice|Plzeň-město|87
+Dubicko|Šumperk|221
+Nesovice|Vyškov|245
+Kanice|Brno-venkov|226
+Uherčice|Břeclav|230
+Ohrazenice|Semily|86
+Lubná|Rakovník|68
+Suchdol|Kutná Hora|80
+Písková Lhota|Mladá Boleslav|53
+Jindřichov|Bruntál|276
+Načeradec|Benešov|81
+Javornice|Rychnov nad Kněžnou|158
+Staňkovice|Louny|77
+Žarošice|Hodonín|243
+Klučov|Kolín|48
+Stachy|Prachatice|144
+Brodce|Mladá Boleslav|48
+Velké Přítočno|Kladno|25
+Jílovice|České Budějovice|170
+Hrobčice|Teplice|85
+Tupesy|Uherské Hradiště|273
+Dřísy|Praha-východ|36
+Straškov-Vodochody|Litoměřice|42
+Poniklá|Semily|128
+Rynholec|Rakovník|43
+Sivice|Brno-venkov|221
+Třanovice|Frýdek-Místek|390
+Týnec|Břeclav|266
+Přibice|Brno-venkov|233
+Hrabyně|Opava|377
+Ptení|Prostějov|231
+Černožice|Hradec Králové|124
+Roztoky u Jilemnice|Semily|123
+Bílý Kostel nad Nisou|Liberec|118
+Tuklaty|Kolín|28
+Tlustice|Beroun|53
+Rebešovice|Brno-venkov|216
+Ostrov u Macochy|Blansko|234
+Jindřichov|Šumperk|214
+Dolní Lukavice|Plzeň-jih|109
+Protivanov|Prostějov|245
+Hlušovice|Olomouc|253
+Holubov|Český Krumlov|173
+Vigantice|Vsetín|360
+Jarošov nad Nežárkou|Jindřichův Hradec|149
+Kokory|Přerov|262
+Postřekov|Domažlice|157
+Stonařov|Jihlava|144
+Čermná nad Orlicí|Rychnov nad Kněžnou|139
+Halže|Tachov|163
+Kateřinice|Vsetín|322
+Chrustenice|Beroun|29
+Jedlová|Svitavy|185
+Hajnice|Trutnov|149
+Pržno|Frýdek-Místek|377
+Březno|Mladá Boleslav|63
+Rozdrojovice|Brno-venkov|211
+Liběchov|Mělník|52
+Kozolupy|Plzeň-sever|103
+Olomučany|Blansko|224
+Sibřina|Praha-východ|21
+Chotyně|Liberec|124
+Cítoliby|Louny|60
+Vrchotovy Janovice|Benešov|66
+Branka u Opavy|Opava|367
+Vrbice|Břeclav|252
+Kout na Šumavě|Domažlice|151
+Střítež|Frýdek-Místek|389
+Višňové|Znojmo|216
+Tymákov|Plzeň-město|87
+Družec|Kladno|32
+Hodějice|Vyškov|232
+Horní Domaslavice|Frýdek-Místek|382
+Písečná|Frýdek-Místek|412
+Pavlíkov|Rakovník|70
+Tři Sekery|Cheb|174
+Horní Ředice|Pardubice|123
+Dolní Ředice|Pardubice|121
+Dublovice|Příbram|75
+Bečváry|Kolín|59
+Šaratice|Vyškov|228
+Brloh|Český Krumlov|160
+Kramolna|Náchod|150
+Chyšky|Písek|89
+Lichnov|Bruntál|290
+Pstruží|Frýdek-Místek|384
+Křenice|Praha-východ|28
+Kněžpole|Uherské Hradiště|309
+Čistá|Svitavy|165
+Malešov|Kutná Hora|85
+Jakartovice|Opava|292
+Osík|Svitavy|163
+Přepeře|Semily|84
+Machov|Náchod|170
+Zahořany|Domažlice|147
+Blšany|Louny|82
+Borová|Svitavy|169
+Dolní Životice|Opava|298
+Otovice|Karlovy Vary|128
+Zaječice|Chrudim|138
+Adamov|České Budějovice|148
+Vojkovice|Mělník|32
+Hladké Životice|Nový Jičín|342
+Kněždub|Hodonín|300
+Švábenice|Vyškov|250
+Bystřička|Vsetín|329
+Želeč|Tábor|106
+Staré Město|Svitavy|196
+Chotěvice|Trutnov|154
+Nová Ves|Mělník|35
+Záhorovice|Uherské Hradiště|305
+Malšovice|Děčín|108
+Roztoky|Rakovník|59
+Písečná|Jeseník|253
+Strachotice|Znojmo|218
+Dolní Branná|Trutnov|124
+Němčice|Svitavy|163
+Kašava|Zlín|304
+Lhota pod Libčany|Hradec Králové|102
+Koloveč|Domažlice|134
+Bravantice|Nový Jičín|355
+Malhostovice|Brno-venkov|208
+Plavy|Jablonec nad Nisou|112
+Branky|Vsetín|320
+Bohuslavice|Náchod|146
+Kojetice|Mělník|24
+Vlkoš|Hodonín|262
+Albrechtice nad Vltavou|Písek|122
+Olšany|Šumperk|216
+Římov|České Budějovice|167
+Kostelec|Jihlava|137
+Červená Řečice|Pelhřimov|99
+Bělčice|Strakonice|85
+Rádlo|Jablonec nad Nisou|101
+Živanice|Pardubice|102
+Domanín|Hodonín|272
+Stružnice|Česká Lípa|92
+Klášter Hradiště nad Jizerou|Mladá Boleslav|75
+Předměřice nad Jizerou|Mladá Boleslav|37
+Nošovice|Frýdek-Místek|379
+Klobuky|Kladno|47
+Čimelice|Písek|83
+Trhová Kamenice|Chrudim|150
+Osoblaha|Bruntál|291
+Mělnické Vtelno|Mělník|58
+Struhařov|Benešov|54
+Drmoul|Cheb|170
+Albrechtice nad Orlicí|Rychnov nad Kněžnou|131
+Ptice|Praha-západ|26
+Skřipov|Opava|362
+Černuc|Kladno|44
+Havlovice|Trutnov|150
+Sobětuchy|Chrudim|132
+Kralice nad Oslavou|Třebíč|183
+Česká|Brno-venkov|217
+Struhařov|Praha-východ|40
+Hradčovice|Uherské Hradiště|289
+Všestary|Praha-východ|31
+Popice|Břeclav|243
+Chudčice|Brno-venkov|201
+Ostrov nad Oslavou|Žďár nad Sázavou|162
+Koberovy|Jablonec nad Nisou|98
+Dlouhý Most|Liberec|100
+Pňovice|Olomouc|237
+Janov|Svitavy|166
+Brumovice|Břeclav|244
+Tisá|Ústí nad Labem|104
+Prakšice|Uherské Hradiště|318
+Kozojedy|Praha-východ|39
+Kněževes|Rakovník|65
+Hněvošice|Opava|395
+Málkov|Chomutov|98
+Přílepy|Kroměříž|290
+Veverské Knínice|Brno-venkov|193
+Neslovice|Brno-venkov|199
+Prace|Brno-venkov|224
+Huštěnovice|Uherské Hradiště|306
+Bruzovice|Frýdek-Místek|379
+Vraňany|Mělník|37
+Štěpánovice|České Budějovice|156
+Prštice|Brno-venkov|205
+Nepolisy|Hradec Králové|87
+Bystrovany|Olomouc|259
+Bochoř|Přerov|291
+Moravské Bránice|Brno-venkov|207
+Vendolí|Svitavy|182
+Česká Kubice|Domažlice|163
+Pustějov|Nový Jičín|345
+Tursko|Praha-západ|18
+Lukavec|Pelhřimov|85
+Chuchelna|Semily|104
+Broumy|Beroun|53
+Bernartice nad Odrou|Nový Jičín|340
+Kamýk nad Vltavou|Příbram|71
+Žeravice|Hodonín|268
+Horní Beřkovice|Litoměřice|42
+Žichlínek|Ústí nad Orlicí|190
+Břest|Kroměříž|278
+Bratronice|Kladno|37
+Starovice|Břeclav|238
+Tři Dvory|Kolín|76
+Bezno|Mladá Boleslav|52
+Měcholupy|Louny|78
+Trnová|Plzeň-sever|108
+Potštejn|Rychnov nad Kněžnou|155
+Horní Čermná|Ústí nad Orlicí|195
+Popovice|Uherské Hradiště|285
+Světlá pod Ještědem|Liberec|106
+Kamenný Újezd|Rokycany|84
+Úvalno|Bruntál|308
+Svatý Mikuláš|Kutná Hora|85
+Luleč|Vyškov|242
+Nový Rychnov|Pelhřimov|134
+Jiříkovice|Brno-venkov|220
+Světec|Teplice|84
+Nekoř|Ústí nad Orlicí|182
+Kostelec u Holešova|Kroměříž|284
+Rudice|Blansko|238
+Dolany|Klatovy|127
+Sloup|Blansko|236
+Knínice|Blansko|219
+Hosín|České Budějovice|144
+Kudlovice|Uherské Hradiště|305
+Žabeň|Frýdek-Místek|374
+Zadní Třebaň|Beroun|31
+Havlíčkova Borová|Havlíčkův Brod|146
+Tísek|Nový Jičín|355
+Oleška|Praha-východ|46
+Svinaře|Beroun|34
+Vilémov|Havlíčkův Brod|109
+Konárovice|Kolín|81
+Sebranice|Svitavy|173
+Bohdalice-Pavlovice|Vyškov|249
+Vyskytná nad Jihlavou|Jihlava|125
+Bořanovice|Praha-východ|14
+Nové Bránice|Brno-venkov|209
+Březová|Uherské Hradiště|315
+Kostelní Lhota|Nymburk|50
+Slapy|Praha-západ|37
+Nížkov|Žďár nad Sázavou|144
+Bezděkov|Klatovy|137
+Soběšovice|Frýdek-Místek|392
+Ořech|Praha-západ|17
+Osová Bítýška|Žďár nad Sázavou|169
+Kovářská|Chomutov|123
+Karlovice|Bruntál|286
+Výprachtice|Ústí nad Orlicí|198
+Miletín|Jičín|138
+Vědomice|Litoměřice|51
+Boleradice|Břeclav|246
+Starovičky|Břeclav|240
+Bílá|Liberec|100
+Žatčany|Brno-venkov|222
+Dolní Město|Havlíčkův Brod|116
+Rokytno|Pardubice|115
+Vlasatice|Brno-venkov|234
+Kovanice|Nymburk|60
+Krabčice|Litoměřice|52
+Radvanice|Trutnov|168
+Tachlovice|Praha-západ|23
+Dražovice|Vyškov|235
+Jasenná|Zlín|318
+Zápy|Praha-východ|24
+Starý Mateřov|Pardubice|113
+Radostín nad Oslavou|Žďár nad Sázavou|158
+Nová Ves|Liberec|119
+Kropáčova Vrutice|Mladá Boleslav|47
+Lubná|Svitavy|174
+Jiřice|Pelhřimov|99
+Libčeves|Louny|81
+Mořina|Beroun|29
+Neplachovice|Opava|306
+Hořín|Mělník|45
+Dolany nad Vltavou|Mělník|25
+Sopotnice|Ústí nad Orlicí|168
+Kunvald|Ústí nad Orlicí|173
+Kořenov|Jablonec nad Nisou|123
+Čejetice|Strakonice|111
+Starý Poddvorov|Hodonín|267
+Opolany|Nymburk|64
+Ludvíkovice|Děčín|117
+Charváty|Olomouc|253
+Krakovany|Kolín|88
+Lukavice|Chrudim|138
+Loukov|Kroměříž|305
+Řenče|Plzeň-jih|111
+Bezdružice|Tachov|134
+Libčany|Hradec Králové|103
+Vrhaveč|Klatovy|139
+Lhota|Zlín|301
+Habrovany|Vyškov|232
+Hrádek|Znojmo|263
+Hrusice|Praha-východ|40
+Horní Maršov|Trutnov|169
+Louka|Hodonín|290
+Kolová|Karlovy Vary|124
+Litultovice|Opava|295
+Heršpice|Vyškov|233
+Svratouch|Chrudim|168
+Břežany II|Kolín|44
+Klášterec nad Orlicí|Ústí nad Orlicí|174
+Hartmanice|Klatovy|143
+Veselíčko|Přerov|309
+Tvarožná Lhota|Hodonín|298
+Nové Syrovice|Třebíč|180
+Vranov|Brno-venkov|222
+Dolní Hbity|Příbram|64
+Dyjákovice|Znojmo|265
+Bžany|Teplice|81
+Těmice|Hodonín|271
+Vysoká|Mělník|46
+Bulovka|Liberec|135
+Třebařov|Svitavy|201
+Zásada|Jablonec nad Nisou|108
+Jankov|Benešov|72
+Únětice|Praha-západ|12
+Vedrovice|Znojmo|236
+Libštát|Semily|112
+Kotvrdovice|Blansko|239
+Krajková|Sokolov|155
+Dolní Lomná|Frýdek-Místek|415
+Zvoleněves|Kladno|35
+Pohořelice|Zlín|298
+Holohlavy|Hradec Králové|123
+Hořice na Šumavě|Český Krumlov|188
+Konstantinovy Lázně|Tachov|150
+Staré Město|Bruntál|274
+Brankovice|Vyškov|249
+Dymokury|Nymburk|75
+Ledce|Plzeň-sever|104
+Čestice|Strakonice|128
+Josefův Důl|Jablonec nad Nisou|118
+Dolní Kralovice|Benešov|82
+Petrovice|Ústí nad Labem|106
+Pitín|Uherské Hradiště|312
+Sazovice|Zlín|293
+Nové Dvory|Kutná Hora|82
+Nová Ves nad Nisou|Jablonec nad Nisou|107
+Kostomlaty pod Milešovkou|Teplice|79
+Střelské Hoštice|Strakonice|125
+Lešany|Benešov|46
+Kuchařovice|Znojmo|207
+Blatnice|Plzeň-sever|118
+Temelín|České Budějovice|131
+Ovčáry|Kolín|71
+Tatenice|Ústí nad Orlicí|196
+Bečov nad Teplou|Karlovy Vary|128
+Praskolesy|Beroun|50
+Korytná|Uherské Hradiště|305
+Čistá|Rakovník|81
+Medlov|Brno-venkov|222
+Vavřinec|Blansko|232
+Žehušice|Kutná Hora|88
+Pražmo|Frýdek-Místek|387
+Bernartice|Trutnov|169
+Všechovice|Přerov|310
+Střítež nad Bečvou|Vsetín|351
+Dnešice|Plzeň-jih|112
+Olešnice|České Budějovice|173
+Spálov|Nový Jičín|294
+Rosovice|Příbram|52
+Puklice|Jihlava|140
+Hradištko|Nymburk|45
+Ostřetín|Pardubice|129
+Vyšní Lhoty|Frýdek-Místek|383
+Karlovice|Semily|93
+Přišimasy|Kolín|29
+Horní Štěpánov|Prostějov|221
+Růžďka|Vsetín|332
+Strahovice|Opava|397
+Rabštejnská Lhota|Chrudim|134
+Štěkeň|Strakonice|109
+Kostelany nad Moravou|Uherské Hradiště|278
+Luká|Olomouc|233
+Bobrová|Žďár nad Sázavou|172
+Čistá|Mladá Boleslav|71
+Podolí|Uherské Hradiště|284
+Nový Hrádek|Náchod|157
+Miličín|Benešov|73
+Osvětimany|Uherské Hradiště|266
+Vysoké Veselí|Jičín|97
+Cerekvice nad Loučnou|Svitavy|152
+Čachovice|Mladá Boleslav|51
+Hrabětice|Znojmo|254
+Mšec|Rakovník|50
+Letkov|Plzeň-město|89
+Břestek|Uherské Hradiště|271
+Jimlín|Louny|66
+Velké Chvojno|Ústí nad Labem|100
+Stráž nad Nežárkou|Jindřichův Hradec|149
+Bobnice|Nymburk|61
+Skotnice|Nový Jičín|358
+Přísnotice|Brno-venkov|231
+Lukavice|Šumperk|218
+Dobré|Rychnov nad Kněžnou|163
+Nemojany|Vyškov|235
+Újezdeček|Teplice|95
+Dlouhá Ves|Klatovy|137
+Kosoř|Praha-západ|20
+Měchenice|Praha-západ|24
+Horní Libchava|Česká Lípa|97
+Nová Říše|Jihlava|162
+Běrunice|Nymburk|77
+Český Rudolec|Jindřichův Hradec|166
+Třemešná|Bruntál|294
+Merklín|Karlovy Vary|137
+Nebovidy|Brno-venkov|205
+Kožušany-Tážaly|Olomouc|251
+Kyjovice|Opava|364
+Mrač|Benešov|43
+Prosiměřice|Znojmo|226
+Vrábče|České Budějovice|165
+Mrákotín|Jihlava|151
+Smilovice|Frýdek-Místek|391
+Štarnov|Olomouc|251
+Tetín|Beroun|38
+Martinice|Kroměříž|288
+Střítež nad Ludinou|Přerov|323
+Slatina nad Zdobnicí|Rychnov nad Kněžnou|163
+Benešov u Semil|Semily|112
+Bystřice pod Lopeníkem|Uherské Hradiště|306
+Kožlí|Havlíčkův Brod|89
+Bystročice|Olomouc|275
+Hrabišín|Šumperk|235
+Chornice|Svitavy|204
+Doubravník|Brno-venkov|204
+Rynoltice|Liberec|126
+Archlebov|Hodonín|246
+Kostelec|Hodonín|261
+Vilémov|Děčín|152
+Horní Lhota|Ostrava-město|377
+Libice nad Doubravou|Havlíčkův Brod|125
+Sedlec|Břeclav|256
+Jeníkov|Teplice|99
+Osek|Beroun|59
+Droužkovice|Chomutov|89
+Dolní Hořice|Tábor|107
+Rybník|Ústí nad Orlicí|175
+Černá v Pošumaví|Český Krumlov|194
+Výčapy|Třebíč|173
+Vysoké Pole|Zlín|325
+Tuhaň|Mělník|32
+Hrubčice|Prostějov|267
+Týn nad Bečvou|Přerov|311
+Malečov|Ústí nad Labem|83
+Dukovany|Třebíč|199
+Senožaty|Pelhřimov|91
+Němčice|Pardubice|115
+Silůvky|Brno-venkov|207
+Žinkovy|Plzeň-jih|118
+Křižanovice|Vyškov|233
+Citice|Sokolov|152
+Veselá|Zlín|303
+Frýdštejn|Jablonec nad Nisou|94
+Chvojenec|Pardubice|119
+Zvole|Šumperk|219
+Pačlavice|Kroměříž|254
+Služovice|Opava|394
+Radějov|Hodonín|297
+Lípa|Zlín|306
+Jarcová|Vsetín|348
+Valeč|Třebíč|199
+Žilina|Kladno|35
+Stará Lysá|Nymburk|40
+Bernartice|Jeseník|229
+Mutějovice|Rakovník|59
+Dražice|Tábor|98
+Strážek|Žďár nad Sázavou|175
+Šebrov-Kateřina|Blansko|216
+Borkovany|Břeclav|231
+Velhartice|Klatovy|153
+Jevany|Praha-východ|48
+Násedlovice|Hodonín|246
+Káraný|Praha-východ|34
+Hostěrádky-Rešov|Vyškov|230
+Víchová nad Jizerou|Semily|124
+Křižany|Liberec|103
+Nová Ves|Brno-venkov|208
+Katusice|Mladá Boleslav|69
+Hluboké Mašůvky|Znojmo|203
+Kyselka|Karlovy Vary|127
+Všechlapy|Nymburk|59
+Oldřichov v Hájích|Liberec|120
+Jestřebí|Česká Lípa|81
+Strachotín|Břeclav|244
+Malešovice|Brno-venkov|229
+Sobůlky|Hodonín|253
+Vražné|Nový Jičín|334
+Rtyně nad Bílinou|Teplice|86
+Vodochody|Praha-východ|22
+Třebívlice|Litoměřice|77
+Rokytnice nad Rokytnou|Třebíč|162
+Nemojov|Trutnov|149
+Lačnov|Vsetín|340
+Kolešovice|Rakovník|67
+Lovčice|Hodonín|250
+Hostěnice|Brno-venkov|226
+Besednice|Český Krumlov|182
+Šebetov|Blansko|217
+Abertamy|Karlovy Vary|147
+Racková|Zlín|293
+Ostrovačice|Brno-venkov|190
+Omice|Brno-venkov|203
+Ejpovice|Rokycany|85
+Řícmanice|Brno-venkov|228
+Mikulůvka|Vsetín|354
+Předslav|Klatovy|128
+Klínec|Praha-západ|25
+Horní Podluží|Děčín|121
+Záboří nad Labem|Kutná Hora|83
+Chotusice|Kutná Hora|88
+Karlštejn|Beroun|32
+Dolní Lánov|Trutnov|130
+Bukovany|Benešov|53
+Věž|Havlíčkův Brod|111
+Dlouhoňovice|Ústí nad Orlicí|174
+Vyžlovka|Praha-východ|37
+Rovensko|Šumperk|216
+Klenovice na Hané|Prostějov|267
+Třebovice|Ústí nad Orlicí|177
+Olešník|České Budějovice|145
+Těškovice|Opava|360
+Petrov|Praha-západ|31
+Rožná|Žďár nad Sázavou|182
+Křtiny|Blansko|230
+Rozvadov|Tachov|164
+Libuň|Jičín|90
+Úholičky|Praha-západ|16
+Běšiny|Klatovy|145
+Smilovice|Mladá Boleslav|54
+Černíkovice|Rychnov nad Kněžnou|151
+Lažánky|Brno-venkov|193
+Morašice|Chrudim|119
+Nový Oldřichov|Česká Lípa|100
+Ratibořské Hory|Tábor|93
+Křečovice|Benešov|68
+Huntířov|Děčín|120
+Krchleby|Nymburk|56
+Horní Město|Bruntál|245
+Drozdov|Beroun|57
+Hnátnice|Ústí nad Orlicí|172
+Tučapy|Tábor|115
+Žďárná|Blansko|239
+Bdeněves|Plzeň-sever|118
+Chodský Újezd|Tachov|166
+Němčany|Vyškov|233
+Všeruby|Domažlice|158
+Horní Němčí|Uherské Hradiště|299
+Chvalkovice|Náchod|139
+Nespeky|Benešov|43
+Roudnice|Hradec Králové|99
+Martiněves|Litoměřice|53
+Břežany|Znojmo|254
+Prosenice|Přerov|299
+Boršice u Blatnice|Uherské Hradiště|296
+Zakřany|Brno-venkov|192
+Jinačovice|Brno-venkov|211
+Libá|Cheb|182
+Okrouhlo|Praha-západ|27
+Práče|Znojmo|256
+Bukovno|Mladá Boleslav|65
+Opatovice|Přerov|312
+Mokrovraty|Příbram|48
+Budišovice|Opava|380
+Vysoký Chlumec|Příbram|70
+Vraný|Kladno|52
+Orel|Chrudim|135
+Vojnův Městec|Žďár nad Sázavou|150
+Polerady|Praha-východ|22
+Líšnice|Praha-západ|27
+Záhoří|Písek|108
+Ruda|Rakovník|47
+Nikolčice|Břeclav|232
+Polnička|Žďár nad Sázavou|154
+Žeranovice|Kroměříž|290
+Holetín|Chrudim|153
+Čtyřkoly|Benešov|38
+Prosetín|Chrudim|156
+Otvovice|Kladno|21
+Vojkovice|Frýdek-Místek|381
+Hořátev|Nymburk|53
+Korouhev|Svitavy|185
+Babice u Rosic|Brno-venkov|191
+Brodek u Konice|Prostějov|228
+Ořechov|Uherské Hradiště|279
+Dobromilice|Prostějov|257
+Nížkovice|Vyškov|233
+Přibyslavice|Třebíč|158
+Černotín|Přerov|324
+Bílý Újezd|Rychnov nad Kněžnou|160
+Hostašovice|Nový Jičín|346
+Hvožďany|Příbram|88
+Staré Sedlo|Sokolov|142
+Obrataň|Pelhřimov|112
+Dobroslavice|Opava|371
+Jezeřany-Maršovice|Znojmo|230
+Verměřovice|Ústí nad Orlicí|183
+Chanovice|Klatovy|105
+Perná|Břeclav|245
+Bolešiny|Klatovy|136
+Srnojedy|Pardubice|112
+Kácov|Kutná Hora|66
+Vranov nad Dyjí|Znojmo|202
+Liběšice|Louny|75
+Druztová|Plzeň-sever|96
+Batňovice|Trutnov|156
+Ločenice|České Budějovice|174
+Malenovice|Frýdek-Místek|385
+Řepov|Mladá Boleslav|60
+Pouzdřany|Břeclav|240
+Zlatá Koruna|Český Krumlov|171
+Radostice|Brno-venkov|203
+Cerekvice nad Bystřicí|Jičín|126
+Maršovice|Benešov|63
+Líšťany|Plzeň-sever|112
+Vysočany|Blansko|242
+Záchlumí|Ústí nad Orlicí|160
+Starý Hrozenkov|Uherské Hradiště|316
+Šlapanov|Havlíčkův Brod|130
+Hrušky|Vyškov|228
+Líšnice|Ústí nad Orlicí|170
+Nedachlebice|Uherské Hradiště|310
+Kravaře|Česká Lípa|80
+Kameničky|Chrudim|164
+Chválenice|Plzeň-město|98
+Bratřejov|Zlín|318
+Provodov|Zlín|313
+Cheznovice|Rokycany|67
+Lhota u Vsetína|Vsetín|319
+Snědovice|Litoměřice|67
+Nečín|Příbram|56
+Větřkovice|Opava|356
+Pátek|Nymburk|65
+Dobřichov|Kolín|56
+Vysoké Popovice|Brno-venkov|189
+Sudoměřice u Bechyně|Tábor|110
+Nebovidy|Kolín|75
+Cetkovice|Blansko|214
+Bohutín|Šumperk|215
+Velichovky|Náchod|130
+Košice|Tábor|105
+Přítluky|Břeclav|249
+Chlístovice|Kutná Hora|84
+Cvrčovice|Kladno|28
+Trnávka|Nový Jičín|363
+Slatina|Nový Jičín|356
+Pasohlávky|Brno-venkov|237
+Nová Ves|České Budějovice|157
+Rudíkov|Třebíč|165
+Loučka|Vsetín|315
+Kostelec u Křížků|Praha-východ|36
+Chodov|Domažlice|160
+Velatice|Brno-venkov|220
+Březůvky|Zlín|310
+Komořany|Vyškov|231
+Královské Poříčí|Sokolov|143
+Vážany nad Litavou|Vyškov|232
+Bory|Žďár nad Sázavou|164
+Janová|Vsetín|332
+Chrášťany|Kolín|52
+Uhřice|Hodonín|242
+Sněžné|Žďár nad Sázavou|179
+Dolní Přím|Hradec Králové|115
+Trnov|Rychnov nad Kněžnou|148
+Mošnov|Nový Jičín|359
+Opatov|Třebíč|155
+Trnava|Třebíč|169
+Čestlice|Praha-východ|19
+Poteč|Zlín|338
+Chudenice|Klatovy|132
+Dolní Radechová|Náchod|155
+Luková|Ústí nad Orlicí|185
+Pivín|Prostějov|262
+Dřevčice|Praha-východ|19
+Oslavice|Žďár nad Sázavou|157
+Němčičky|Břeclav|244
+Ivaň|Brno-venkov|237
+Zámrsk|Ústí nad Orlicí|145
+Choryně|Vsetín|342
+Deštná|Jindřichův Hradec|128
+Semčice|Mladá Boleslav|63
+Hrdlořezy|Mladá Boleslav|67
+Košetice|Pelhřimov|94
+Pěnčín|Prostějov|230
+Lovčičky|Vyškov|229
+Nová Hradečná|Olomouc|229
+Staré Ždánice|Pardubice|103
+Stratov|Nymburk|47
+Žižice|Kladno|37
+Troskotovice|Brno-venkov|241
+Nový Jáchymov|Beroun|47
+Vraclav|Ústí nad Orlicí|140
+Dětenice|Jičín|75
+Lipová|Cheb|175
+Sluštice|Praha-východ|23
+Záříčí|Kroměříž|276
+Rychnovek|Náchod|134
+Kařez|Rokycany|60
+Děhylov|Opava|369
+Volfířov|Jindřichův Hradec|164
+Čakovičky|Mělník|24
+Heřmaničky|Benešov|73
+Sluhy|Praha-východ|19
+Slavče|České Budějovice|175
+Markvartice|Děčín|102
+Bohuslavice u Zlína|Zlín|303
+Křesetice|Kutná Hora|87
+Hlušice|Hradec Králové|88
+Dětřichov|Liberec|126
+Úžice|Kutná Hora|63
+Velká Jesenice|Náchod|139
+Kočí|Chrudim|134
+Volfartice|Česká Lípa|97
+Budíškovice|Jindřichův Hradec|176
+Opatovec|Svitavy|179
+Dolany|Náchod|136
+Morašice|Svitavy|156
+Olbramice|Ostrava-město|358
+Svinařov|Kladno|38
+Slabce|Rakovník|78
+Holčovice|Bruntál|296
+Louka u Litvínova|Most|101
+Horní Police|Česká Lípa|89
+Jasenná|Náchod|136
+Mladějovice|Olomouc|239
+Malé Žernoseky|Litoměřice|68
+Horní Bezděkov|Kladno|32
+Lovčice|Hradec Králové|78
+Vyskytná|Pelhřimov|129
+Malenice|Strakonice|131
+Tuřany|Kladno|38
+Nadějkov|Tábor|90
+Hrobce|Litoměřice|54
+Zbýšov|Vyškov|226
+Útušice|Plzeň-jih|97
+Chodouny|Litoměřice|55
+Pernarec|Plzeň-sever|119
+Trhové Dušníky|Příbram|61
+Kestřany|Písek|111
+Koclířov|Svitavy|181
+Velký Ořechov|Zlín|311
+Škrdlovice|Žďár nad Sázavou|156
+Borotín|Tábor|84
+Voděrady|Rychnov nad Kněžnou|149
+Obořiště|Příbram|48
+Jamné nad Orlicí|Ústí nad Orlicí|190
+Bulhary|Břeclav|255
+Pavlovice u Přerova|Přerov|298
+Mysločovice|Zlín|291
+Velká Kraš|Jeseník|236
+Sobíňov|Havlíčkův Brod|147
+Mladeč|Olomouc|224
+Chrášťany|České Budějovice|120
+Rybniště|Děčín|123
+Provodín|Česká Lípa|82
+Kobeřice u Brna|Vyškov|236
+Žádovice|Hodonín|264
+Cholina|Olomouc|231
+Řepín|Mělník|47
+Březová|Karlovy Vary|128
+Otvice|Chomutov|95
+Dešenice|Klatovy|152
+Lnáře|Strakonice|94
+Neurazy|Plzeň-jih|125
+Ostrov|Ústí nad Orlicí|181
+Štěpánov nad Svratkou|Žďár nad Sázavou|195
+Míškovice|Kroměříž|289
+Ludkovice|Zlín|315
+Milešovice|Vyškov|234
+Skorkov|Mladá Boleslav|33
+Lipová|Prostějov|230
+Chodouň|Beroun|49
+Voznice|Příbram|38
+Pohled|Havlíčkův Brod|128
+Všejany|Mladá Boleslav|52
+Pěnčín|Liberec|84
+Hajany|Brno-venkov|213
+Unkovice|Brno-venkov|222
+Štáblovice|Opava|376
+Hořiněves|Hradec Králové|125
+Lodhéřov|Jindřichův Hradec|134
+Jíloviště|Praha-západ|22
+Větrušice|Praha-východ|21
+Višňová|Příbram|59
+Brázdim|Praha-východ|19
+Písařov|Šumperk|211
+Hodice|Jihlava|149
+Sloup v Čechách|Česká Lípa|101
+Svor|Česká Lípa|108
+Prusy-Boškůvky|Vyškov|247
+Černá u Bohdanče|Pardubice|102
+Pašovice|Uherské Hradiště|316
+Domašov|Brno-venkov|183
+Kolšov|Šumperk|233
+Dolní Lhota|Zlín|319
+Horní Tošanovice|Frýdek-Místek|387
+Lavičky|Žďár nad Sázavou|154
+Hrabová|Šumperk|222
+Ježov|Hodonín|266
+Věcov|Žďár nad Sázavou|179
+Lobodice|Přerov|277
+Nezdenice|Uherské Hradiště|304
+Zahrádky|Česká Lípa|86
+Lužany|Plzeň-jih|114
+Přídolí|Český Krumlov|179
+Pravčice|Kroměříž|280
+Úsobí|Havlíčkův Brod|118
+Ohníč|Teplice|84
+Machová|Zlín|291
+Rasošky|Náchod|127
+Krásno|Sokolov|133
+Ledčice|Mělník|39
+Čečelice|Mělník|36
+Vysočina|Chrudim|153
+Sulejovice|Litoměřice|66
+Pec pod Sněžkou|Trutnov|178
+Slavkov|Uherské Hradiště|297
+Pletený Újezd|Kladno|32
+Klenovice|Tábor|113
+Damníkov|Ústí nad Orlicí|182
+Hluboš|Příbram|66
+Krásná|Frýdek-Místek|390
+Telnice|Ústí nad Labem|97
+Mrsklesy|Olomouc|264
+Modrá|Uherské Hradiště|278
+Malovice|Prachatice|135
+Moravany|Hodonín|263
+Tuchořice|Louny|76
+Bílý Potok|Liberec|136
+Kateřinice|Nový Jičín|361
+Bukovany|Olomouc|261
+Pravlov|Brno-venkov|224
+Počenice-Tetětice|Kroměříž|260
+Roštín|Kroměříž|263
+Vyšehořovice|Praha-východ|30
+Měrovice nad Hanou|Přerov|261
+Biskupice|Zlín|314
+Sebranice|Blansko|213
+Býchory|Kolín|77
+Řetová|Ústí nad Orlicí|171
+Lahošť|Teplice|100
+Chvalovice|Znojmo|214
+Albrechtičky|Nový Jičín|354
+Rašovice|Vyškov|236
+Moravec|Žďár nad Sázavou|171
+Bratčice|Brno-venkov|221
+Vémyslice|Znojmo|209
+Zdechovice|Pardubice|95
+Stružinec|Semily|105
+Sosnová|Česká Lípa|88
+Bukovany|Hodonín|258
+Dolní Kalná|Trutnov|120
+Letiny|Plzeň-jih|114
+Novosedly nad Nežárkou|Jindřichův Hradec|141
+Chrášťany|Rakovník|67
+Šošůvka|Blansko|237
+Libišany|Pardubice|112
+Březník|Třebíč|187
+Jevišovka|Břeclav|246
+Tupadly|Kutná Hora|96
+Orlické Podhůří|Ústí nad Orlicí|166
+Pačejov|Klatovy|118
+Ratenice|Kolín|56
+Chvalíkovice|Opava|369
+Dubenec|Trutnov|135
+Lipno nad Vltavou|Český Krumlov|212
+Osvračín|Domažlice|136
+Návojná|Zlín|347
+Lišany|Rakovník|58
+Myslibořice|Třebíč|187
+Věšín|Příbram|79
+Rohovládova Bělá|Pardubice|92
+Černovice|Chomutov|96
+Újezd|Beroun|61
+Jestřebí|Šumperk|223
+Tuchoraz|Kolín|47
+Tatce|Kolín|51
+Nová Ves nad Popelkou|Semily|111
+Bohutice|Znojmo|224
+Hlavnice|Opava|295
+Nemile|Šumperk|215
+Jakubov u Moravských Budějovic|Třebíč|171
+Předín|Třebíč|160
+Benešov|Blansko|226
+Číměř|Jindřichův Hradec|149
+Liberk|Rychnov nad Kněžnou|160
+Podluhy|Beroun|58
+Jeřmanice|Liberec|98
+Vlkoš|Přerov|285
+Lukovany|Brno-venkov|194
+Kublov|Beroun|50
+Hradčany|Brno-venkov|197
+Lomnička|Brno-venkov|199
+Lipí|České Budějovice|155
+Nová Ves u Nového Města na Moravě|Žďár nad Sázavou|170
+Pohoří|Rychnov nad Kněžnou|148
+Nedašova Lhota|Zlín|350
+Slaná|Semily|104
+Sázava|Žďár nad Sázavou|149
+Křivoklát|Rakovník|58
+Skalička|Přerov|326
+Cvrčovice|Brno-venkov|229
+Leskovec|Vsetín|330
+Podsedice|Litoměřice|73
+Tasov|Žďár nad Sázavou|167
+Skalice nad Svitavou|Blansko|230
+Černý Důl|Trutnov|138
+Dalečín|Žďár nad Sázavou|191
+Rozsochy|Žďár nad Sázavou|185
+Kovalovice|Brno-venkov|226
+Načešice|Chrudim|117
+Sentice|Brno-venkov|204
+Tehovec|Praha-východ|32
+Mladý Smolivec|Plzeň-jih|91
+Chotýšany|Benešov|59
+Myslejovice|Prostějov|265
+Roštění|Kroměříž|286
+Librantice|Hradec Králové|127
+Bordovice|Nový Jičín|359
+Pavlov|Šumperk|216
+Hněvkovice|Havlíčkův Brod|85
+Čížkov|Plzeň-jih|94
+Sušice|Uherské Hradiště|308
+Hlízov|Kutná Hora|79
+Staré Buky|Trutnov|154
+Háje nad Jizerou|Semily|119
+Pištín|České Budějovice|142
+Drhovle|Písek|100
+Skalice|Hradec Králové|127
+Oldřiš|Svitavy|172
+Zdemyslice|Plzeň-jih|104
+Sehradice|Zlín|320
+Chudenín|Klatovy|152
+Beňov|Přerov|289
+Panenské Břežany|Praha-východ|21
+Slavkov pod Hostýnem|Kroměříž|298
+Štítary|Znojmo|193
+Zbyslavice|Ostrava-město|360
+Spešov|Blansko|228
+Životice u Nového Jičína|Nový Jičín|350
+Ostrá|Nymburk|44
+Šemnice|Karlovy Vary|122
+Melč|Opava|295
+Oleksovice|Znojmo|252
+Slavětín|Louny|59
+Jezernice|Přerov|313
+Javorník|Hodonín|297
+Bezvěrov|Plzeň-sever|125
+Jičíněves|Jičín|93
+Lhota|Kladno|37
+Osek|Strakonice|109
+Louňovice pod Blaníkem|Benešov|80
+Rostoklaty|Kolín|29
+Bušovice|Rokycany|86
+Nechvalice|Příbram|73
+Jámy|Žďár nad Sázavou|164
+Jiřetín pod Jedlovou|Děčín|119
+Vír|Žďár nad Sázavou|196
+Skorošice|Jeseník|237
+Jedlí|Šumperk|212
+Janské Lázně|Trutnov|168
+Tučapy|Vyškov|233
+Pičín|Příbram|56
+České Libchavy|Ústí nad Orlicí|165
+Horní Bojanovice|Břeclav|243
+Rynárec|Pelhřimov|121
+Mšecké Žehrovice|Rakovník|47
+Budiměřice|Nymburk|64
+Březí|Praha-východ|31
+Blatec|Olomouc|253
+Dříteč|Pardubice|116
+Hvozd|Prostějov|221
+Bělá|Opava|389
+Žďár nad Metují|Náchod|170
+Tochovice|Příbram|70
+Sobotovice|Brno-venkov|217
+Kostelany|Kroměříž|281
+Petrovice|Blansko|233
+Tovéř|Olomouc|253
+Větrný Jeníkov|Jihlava|117
+Záměl|Rychnov nad Kněžnou|153
+Lično|Rychnov nad Kněžnou|147
+Lenora|Prachatice|161
+Horní Dunajovice|Znojmo|221
+Červené Janovice|Kutná Hora|91
+Stanovice|Karlovy Vary|125
+Zvole|Žďár nad Sázavou|182
+Bukovinka|Blansko|233
+Svatý Jan|Příbram|75
+Libomyšl|Beroun|49
+Měník|Hradec Králové|94
+Mikulovice|Znojmo|221
+Bolehošť|Rychnov nad Kněžnou|140
+Všelibice|Liberec|91
+Lipnice nad Sázavou|Havlíčkův Brod|116
+Holedeč|Louny|79
+Kunovice|Vsetín|313
+Lukavice|Rychnov nad Kněžnou|158
+Kněževes|Praha-západ|16
+Příbram na Moravě|Brno-venkov|186
+Václavice|Benešov|53
+Lučice|Havlíčkův Brod|111
+Dobkovice|Děčín|105
+Olšany|Vyškov|234
+Chbany|Chomutov|93
+Hnojice|Olomouc|243
+Branišovice|Brno-venkov|235
+Křoví|Žďár nad Sázavou|183
+Petrovice u Sušice|Klatovy|159
+Polepy|Kolín|72
+Bojanov|Chrudim|119
+Semanín|Ústí nad Orlicí|171
+Hájek|Karlovy Vary|135
+Horní Třešňovec|Ústí nad Orlicí|191
+Mistrovice|Ústí nad Orlicí|183
+Kunratice u Cvikova|Česká Lípa|117
+Svatý Jan nad Malší|České Budějovice|172
+Dubnice|Česká Lípa|111
+Ruprechtov|Vyškov|252
+Zdětín|Mladá Boleslav|46
+Prackovice nad Labem|Litoměřice|73
+Račiněves|Litoměřice|48
+Sudice|Opava|396
+Petříkov|Praha-východ|31
+Ketkovice|Brno-venkov|191
+Kladruby nad Labem|Pardubice|93
+Rybnice|Plzeň-sever|110
+Holín|Jičín|89
+Hošťálkovy|Bruntál|302
+Nečtiny|Plzeň-sever|113
+Vojkovice|Karlovy Vary|133
+Choustníkovo Hradiště|Trutnov|138
+Podhorní Újezd a Vojice|Jičín|107
+Slatina|Kladno|30
+Malý Beranov|Jihlava|136
+Potěhy|Kutná Hora|96
+Stružná|Karlovy Vary|113
+Čejov|Pelhřimov|108
+Vilémov|Chomutov|99
+Lípa nad Orlicí|Rychnov nad Kněžnou|141
+Havraň|Most|86
+Těšetice|Znojmo|230
+Chocenice|Plzeň-jih|109
+Přepychy|Rychnov nad Kněžnou|144
+Kytín|Praha-západ|37
+Krahulčí|Jihlava|162
+Stárkov|Náchod|165
+Přestanov|Ústí nad Labem|94
+Jívová|Olomouc|264
+Malá Morávka|Bruntál|266
+Radošovice|Strakonice|117
+Domoušice|Louny|65
+Vlkaneč|Kutná Hora|104
+Studenec|Třebíč|182
+Blíževedly|Česká Lípa|79
+Krhovice|Znojmo|265
+Železné|Brno-venkov|198
+Stará Říše|Jihlava|157
+Zákolany|Kladno|22
+Rodvínov|Jindřichův Hradec|152
+Hřivice|Louny|70
+Olešná|Rakovník|70
+Krásný Dvůr|Louny|91
+Bratrušov|Šumperk|242
+Láz|Příbram|69
+Nebahovy|Prachatice|150
+Semín|Pardubice|96
+Skuhrov|Jablonec nad Nisou|100
+Lesnice|Šumperk|226
+Žimutice|České Budějovice|137
+Častrov|Pelhřimov|133
+Úněšov|Plzeň-sever|117
+Nová Lhota|Hodonín|302
+Maršovice|Jablonec nad Nisou|105
+Tisová|Ústí nad Orlicí|153
+Jakubčovice nad Odrou|Nový Jičín|342
+Chvaleč|Trutnov|169
+Hořepník|Pelhřimov|103
+Brníčko|Šumperk|228
+Bujanov|Český Krumlov|187
+Bezděkov nad Metují|Náchod|165
+Klíčany|Praha-východ|19
+Štěnovický Borek|Plzeň-město|100
+Dívčice|České Budějovice|141
+Klopina|Šumperk|224
+Prasek|Hradec Králové|97
+Krásná|Cheb|194
+Šumná|Znojmo|196
+Rohozná|Svitavy|196
+Božejov|Pelhřimov|127
+Rozstání|Prostějov|246
+Horky nad Jizerou|Mladá Boleslav|48
+Daskabát|Olomouc|264
+Kozojedy|Plzeň-sever|89
+Supíkovice|Jeseník|249
+Linhartice|Svitavy|194
+Nalžovice|Příbram|56
+Rostěnice-Zvonovice|Vyškov|242
+Liboš|Olomouc|243
+Drysice|Vyškov|249
+Hrubá Vrbka|Hodonín|309
+Pavlov|Břeclav|250
+Hoštice-Heroltice|Vyškov|245
+Martinice v Krkonoších|Semily|121
+Hradec|Plzeň-jih|123
+Závada|Opava|386
+Petrohrad|Louny|80
+Kratonohy|Hradec Králové|97
+Loket|Benešov|77
+Krušovice|Rakovník|54
+Soběkury|Plzeň-jih|116
+Maleč|Havlíčkův Brod|122
+Kostelec|Tachov|129
+Stará Ves|Přerov|284
+Lužany|Jičín|101
+Nahořany|Náchod|142
+Jindřichovice pod Smrkem|Liberec|143
+Horní Krupá|Havlíčkův Brod|130
+Podolanka|Praha-východ|17
+Hrubá Skála|Semily|96
+Všeň|Semily|83
+Pňov-Předhradí|Kolín|60
+Vranovice-Kelčice|Prostějov|258
+Svárov|Kladno|28
+Okrouhlá|Blansko|245
+Loděnice|Brno-venkov|231
+Zbečno|Rakovník|46
+Rymice|Kroměříž|284
+Loučany|Olomouc|239
+Ústí|Vsetín|331
+Svatá Maří|Prachatice|140
+Tatobity|Semily|98
+Kluky|Písek|119
+Radešínská Svratka|Žďár nad Sázavou|174
+Citonice|Znojmo|201
+Dolní Habartice|Děčín|95
+Koleč|Kladno|24
+Žichovice|Klatovy|125
+Blatno|Chomutov|100
+Trnová|Praha-západ|24
+Kořenice|Kolín|76
+Senetářov|Blansko|240
+Lužná|Vsetín|328
+Čtveřín|Liberec|87
+České Heřmanice|Ústí nad Orlicí|157
+Kyšice|Kladno|28
+Koštice|Louny|70
+Rohle|Šumperk|229
+Hůry|České Budějovice|148
+Dobrá Voda u Hořic|Jičín|133
+Hrubý Jeseník|Nymburk|71
+Lovečkovice|Litoměřice|76
+Pržno|Vsetín|324
+Travčice|Litoměřice|60
+Střeň|Olomouc|239
+Zlončice|Mělník|28
+Horní Lhota|Zlín|317
+Pšov|Karlovy Vary|105
+Tuněchody|Chrudim|134
+Střílky|Kroměříž|256
+Jívka|Trutnov|163
+Rychnov na Moravě|Svitavy|192
+Veselý Žďár|Havlíčkův Brod|124
+Třebušín|Litoměřice|80
+Vrchoslavice|Prostějov|258
+Bílov|Nový Jičín|349
+Sojovice|Mladá Boleslav|34
+Police|Vsetín|318
+Doubravy|Zlín|307
+Výšovice|Prostějov|261
+Strážovice|Hodonín|252
+Chotilsko|Příbram|47
+Chroboly|Prachatice|153
+Rapšach|Jindřichův Hradec|165
+Lhotka|Frýdek-Místek|372
+Soběchleby|Přerov|308
+Rohov|Opava|395
+Neumětely|Beroun|54
+Zbýšov|Kutná Hora|100
+Stránecká Zhoř|Žďár nad Sázavou|149
+Zvánovice|Praha-východ|43
+Háje|Příbram|61
+Těchonín|Ústí nad Orlicí|190
+Boharyně|Hradec Králové|102
+Předotice|Písek|96
+Lochenice|Hradec Králové|119
+Dvory|Nymburk|56
+Obora|Plzeň-sever|108
+Kamenec u Poličky|Svitavy|183
+Svémyslice|Praha-východ|22
+Sruby|Ústí nad Orlicí|142
+Chomutice|Jičín|109
+Kleneč|Litoměřice|50
+Chlumčany|Louny|59
+Modletice|Praha-východ|24
+Zlobice|Kroměříž|266
+Bílé Podolí|Kutná Hora|98
+Lutopecny|Kroměříž|269
+Vavřinec|Kutná Hora|69
+Vidov|České Budějovice|155
+Sány|Nymburk|71
+Pozděchov|Vsetín|322
+Horní Bělá|Plzeň-sever|116
+Čistá u Horek|Semily|117
+Pluhův Žďár|Jindřichův Hradec|130
+Podbřezí|Rychnov nad Kněžnou|158
+Krnsko|Mladá Boleslav|57
+Rovečné|Žďár nad Sázavou|201
+Moravské Málkovice|Vyškov|249
+Milavče|Domažlice|146
+Sedlec|Praha-východ|17
+Mezouň|Beroun|25
+Moravskoslezský Kočov|Bruntál|282
+Zábrodí|Náchod|154
+Stará Červená Voda|Jeseník|246
+Knovíz|Kladno|31
+Třebichovice|Kladno|36
+Slatinky|Prostějov|277
+Kravsko|Znojmo|199
+Prosečné|Trutnov|127
+Ráby|Pardubice|114
+Svinčany|Pardubice|111
+Skuhrov|Beroun|37
+Kunčice nad Labem|Trutnov|126
+Mnetěš|Litoměřice|42
+Žalkovice|Kroměříž|281
+Božičany|Karlovy Vary|139
+Růžová|Děčín|124
+Hvozdnice|Praha-západ|29
+Pocinovice|Domažlice|146
+Stádlec|Tábor|110
+Nové Sedlo|Louny|92
+Hospozín|Kladno|46
+Libníč|České Budějovice|148
+Dyjákovičky|Znojmo|215
+Tismice|Kolín|32
+Býkev|Mělník|42
+Chvatěruby|Mělník|29
+Písečná|Ústí nad Orlicí|172
+Bozkov|Semily|110
+Žalhostice|Litoměřice|69
+Dešná|Jindřichův Hradec|189
+Dolní Heřmanice|Žďár nad Sázavou|165
+Spomyšl|Mělník|38
+Sýkořice|Rakovník|44
+Žďárky|Náchod|161
+Krumsín|Prostějov|270
+Trubín|Beroun|41
+Želeč|Prostějov|253
+Hradešín|Kolín|29
+Vřesovice|Hodonín|264
+Chyše|Karlovy Vary|95
+Dolní Rožínka|Žďár nad Sázavou|179
+Pernink|Karlovy Vary|145
+Jamné|Jihlava|133
+Volenice|Strakonice|126
+Chožov|Louny|67
+Mříčná|Semily|118
+Hejtmánkovice|Náchod|183
+Omlenice|Český Krumlov|184
+Horní Pěna|Jindřichův Hradec|144
+Ryžoviště|Bruntál|261
+Hořičky|Náchod|143
+Libochovany|Litoměřice|77
+Bubovice|Beroun|31
+Útvina|Karlovy Vary|123
+Dobříkov|Ústí nad Orlicí|139
+Držkov|Jablonec nad Nisou|109
+Kostěnice|Pardubice|127
+Okrouhlá|Česká Lípa|103
+Rokytnice|Zlín|335
+Olovnice|Mělník|28
+Vřesovice|Prostějov|260
+Rusava|Kroměříž|301
+Hvězdlice|Vyškov|255
+Dobrovíz|Praha-západ|21
+Pila|Karlovy Vary|122
+Černolice|Praha-západ|30
+Česká Bříza|Plzeň-sever|100
+Studánka|Tachov|159
+Vstiš|Plzeň-jih|108
+Vanovice|Blansko|213
+Suchdol|Prostějov|228
+Lipno|Louny|71
+Dolní Řasnice|Liberec|134
+Hředle|Rakovník|58
+Vrbice|Litoměřice|57
+Huzová|Olomouc|246
+Vrbová Lhota|Nymburk|54
+Víceměřice|Prostějov|257
+Čestice|Rychnov nad Kněžnou|140
+Hlubočec|Opava|362
+Šanov|Rakovník|72
+Hartvíkovice|Třebíč|193
+Drahlín|Příbram|67
+Křečhoř|Kolín|70
+Pravonín|Benešov|75
+Ročov|Louny|67
+Kujavy|Nový Jičín|343
+Hostišová|Zlín|294
+Běstvina|Chrudim|110
+Vlčice|Trutnov|158
+Dalešice|Třebíč|199
+Stráž nad Ohří|Karlovy Vary|124
+Helvíkovice|Ústí nad Orlicí|164
+Dobřenice|Hradec Králové|95
+Rájec|Šumperk|221
+Roudná|Tábor|107
+Velký Bor|Klatovy|110
+Lužice|Most|89
+Mečeříž|Mladá Boleslav|40
+Přehýšov|Plzeň-sever|121
+Vícov|Prostějov|277
+Včelákov|Chrudim|151
+Mašťov|Chomutov|98
+Lechovice|Znojmo|255
+Laškov|Prostějov|229
+Vonoklasy|Praha-západ|24
+Žihobce|Klatovy|138
+Holany|Česká Lípa|84
+Sádek|Svitavy|185
+Osice|Hradec Králové|99
+Holovousy|Jičín|135
+Srbsko|Beroun|37
+Čáslavice|Třebíč|166
+Oskořínek|Nymburk|70
+Kněžice|Nymburk|83
+Rozseč nad Kunštátem|Blansko|206
+Lipová|Děčín|155
+Dlouhá Loučka|Svitavy|197
+Litohlavy|Rokycany|80
+Přibyslavice|Brno-venkov|178
+Střížovice|Jindřichův Hradec|159
+Malé Kyšice|Kladno|31
+Jesenice|Příbram|81
+Město Libavá|Olomouc|273
+Mladotice|Plzeň-sever|99
+Písková Lhota|Nymburk|56
+Olešná|Pelhřimov|120
+Dolní Zálezly|Ústí nad Labem|76
+Voděrady|Blansko|230
+Dobříň|Litoměřice|53
+Ratboř|Kolín|75
+Čižice|Plzeň-jih|99
+Kounov|Rakovník|63
+Volárna|Kolín|67
+Brod nad Dyjí|Břeclav|241
+Neustupov|Benešov|70
+Mlázovice|Jičín|106
+Rataje nad Sázavou|Kutná Hora|66
+Chorušice|Mělník|63
+Třebovle|Kolín|54
+Nová Ves u Chotěboře|Havlíčkův Brod|120
+Lidice|Kladno|22
+Zděchov|Vsetín|342
+Mladějov|Jičín|83
+Chromeč|Šumperk|216
+Střítež|Třebíč|168
+Kozojídky|Hodonín|300
+Řeka|Frýdek-Místek|394
+Leština u Světlé|Havlíčkův Brod|104
+Lásenice|Jindřichův Hradec|154
+Svobodné Heřmanice|Bruntál|297
+Počepice|Příbram|72
+Teplýšovice|Benešov|50
+Putim|Písek|112
+Široká Niva|Bruntál|286
+Nová Ves u Světlé|Havlíčkův Brod|107
+Trstěnice|Svitavy|170
+Nekmíř|Plzeň-sever|111
+Deštné v Orlických horách|Rychnov nad Kněžnou|168
+Kluky|Kutná Hora|88
+Sázava|Ústí nad Orlicí|190
+Mašovice|Znojmo|207
+Tavíkovice|Znojmo|212
+Stařechovice|Prostějov|277
+Litohoř|Třebíč|173
+Hlubočany|Vyškov|247
+Hradečno|Kladno|43
+Slopné|Zlín|322
+Svaté Pole|Příbram|47
+Suchomasty|Beroun|46
+Staré Hamry|Frýdek-Místek|398
+Řehenice|Benešov|43
+Horní Dubenky|Jihlava|142
+Nový Kostel|Cheb|169
+Lazníky|Přerov|302
+Úmonín|Kutná Hora|89
+Střelná|Vsetín|340
+Slatiny|Jičín|96
+Rozsochatec|Havlíčkův Brod|132
+Mladkov|Ústí nad Orlicí|181
+Lštění|Benešov|41
+Prosenická Lhota|Příbram|73
+Radějovice|Praha-východ|29
+Dětkovice|Prostějov|260
+Smržov|Hradec Králové|127
+Černá Voda|Jeseník|241
+Žďár nad Orlicí|Rychnov nad Kněžnou|138
+Ledvice|Teplice|88
+Bezměrov|Kroměříž|266
+Skalice|Tábor|107
+Libočany|Louny|87
+Hrušovany|Chomutov|84
+Slup|Znojmo|271
+Věteřov|Hodonín|250
+Seloutky|Prostějov|263
+Rapotice|Třebíč|185
+Ústí|Přerov|324
+Uhřičice|Přerov|270
+Strážkovice|České Budějovice|160
+Zubří|Žďár nad Sázavou|173
+Radovesice|Litoměřice|60
+Makotřasy|Kladno|20
+Jestřabí Lhota|Kolín|72
+Sedlec|České Budějovice|138
+Jindřichovice|Sokolov|152
+Rajnochovice|Kroměříž|315
+Partutovice|Přerov|326
+Citov|Přerov|282
+Svatá|Beroun|44
+Velká Lhota|Vsetín|353
+Olbramkostel|Znojmo|195
+Domaželice|Přerov|293
+Ludmírov|Prostějov|217
+Mankovice|Nový Jičín|333
+Klabava|Rokycany|84
+Horní Radechová|Náchod|156
+Boseň|Mladá Boleslav|74
+Morkůvky|Břeclav|240
+Kondrac|Benešov|76
+Vysokov|Náchod|147
+Sloveč|Nymburk|80
+Vitějovice|Prachatice|150
+Mořice|Prostějov|256
+Horní Věstonice|Břeclav|245
+Spojil|Pardubice|127
+Poříčí u Litomyšle|Svitavy|163
+Věžnice|Havlíčkův Brod|137
+Tisová|Tachov|150
+Želatovice|Přerov|293
+Sloupno|Hradec Králové|95
+Straky|Nymburk|52
+Lázně Libverda|Liberec|133
+Suchohrdly u Miroslavi|Znojmo|242
+Olšovec|Přerov|321
+Štědrá|Karlovy Vary|116
+Malé Březno|Ústí nad Labem|100
+Libkovice pod Řípem|Litoměřice|55
+Libošovice|Jičín|81
+Veletiny|Uherské Hradiště|287
+Cizkrajov|Jindřichův Hradec|182
+Doloplazy|Prostějov|257
+Drahany|Prostějov|263
+Čehovice|Prostějov|267
+Třebusice|Kladno|28
+Chrást|Nymburk|47
+Staré Hobzí|Jindřichův Hradec|182
+Martínkovice|Náchod|186
+Maršov|Brno-venkov|191
+Lhota|Praha-východ|34
+Vršovice|Opava|371
+Libavské Údolí|Sokolov|156
+Trstěnice|Znojmo|215
+Hřivínův Újezd|Zlín|310
+Bitozeves|Louny|74
+Lužec nad Cidlinou|Hradec Králové|93
+Kosořice|Mladá Boleslav|56
+Svojšice|Kolín|62
+Kocbeře|Trutnov|141
+Jeníkovice|Hradec Králové|134
+Valy|Pardubice|104
+Činěves|Nymburk|73
+Chaloupky|Beroun|62
+Markvartice|Jičín|80
+Želízy|Mělník|55
+Třtice|Rakovník|49
+Kostelní Hlavno|Praha-východ|36
+Sudovo Hlavno|Praha-východ|37
+Želetice|Hodonín|251
+Studeněves|Kladno|37
+Nový Vestec|Praha-východ|32
+Mirkovice|Český Krumlov|173
+Záhoří|Semily|104
+Tuřice|Mladá Boleslav|35
+Radovesnice II|Kolín|76
+Ovčáry|Mělník|37
+Tasov|Hodonín|302
+Zdislavice|Benešov|68
+Velká Bukovina|Děčín|93
+Skalice|Znojmo|219
+Kochánky|Mladá Boleslav|40
+Budislav|Svitavy|162
+Čelčice|Prostějov|266
+Lom u Tachova|Tachov|158
+Bílovice-Lutotín|Prostějov|275
+Jesenný|Semily|112
+Kamenné Zboží|Nymburk|55
+Drslavice|Uherské Hradiště|290
+Ludslavice|Kroměříž|285
+Trhanov|Domažlice|158
+Hrdlív|Kladno|37
+Rančířov|Jihlava|135
+Slapy|Tábor|97
+Cehnice|Strakonice|116
+Blatno|Louny|86
+Komňa|Uherské Hradiště|312
+Ohnišov|Rychnov nad Kněžnou|153
+Velké Kunětice|Jeseník|247
+Horní Lukavice|Plzeň-jih|106
+Malá Morava|Šumperk|202
+Krásná Hora|Havlíčkův Brod|117
+Uhelná Příbram|Havlíčkův Brod|116
+Oznice|Vsetín|355
+Luběnice|Olomouc|244
+Cejle|Jihlava|138
+Chotěšov|Litoměřice|59
+Dyje|Znojmo|212
+Koněšín|Třebíč|185
+Kruh|Semily|120
+Krňany|Benešov|39
+Čavisov|Ostrava-město|364
+Hrejkovice|Písek|94
+Kratochvilka|Brno-venkov|200
+Vráto|České Budějovice|150
+Žalany|Teplice|79
+Diváky|Břeclav|245
+Čachrov|Klatovy|150
+Stará Voda|Cheb|178
+Ledce|Kladno|44
+Dřínov|Mělník|29
+Březová|Zlín|306
+Dolní Chvatliny|Kolín|66
+Záluží|Beroun|56
+Studnice|Vyškov|255
+Polkovice|Přerov|274
+Zbizuby|Kutná Hora|66
+Razová|Bruntál|282
+Jivina|Mladá Boleslav|79
+Plazy|Mladá Boleslav|61
+Česká Čermná|Náchod|160
+Otročiněves|Beroun|45
+Pavlice|Znojmo|188
+Velké Hostěrádky|Břeclav|234
+Prlov|Vsetín|324
+Velichov|Karlovy Vary|131
+Nové Sedlice|Opava|381
+Kozomín|Mělník|27
+Suchov|Hodonín|296
+Veliny|Pardubice|130
+Litobratřice|Znojmo|245
+Jabkenice|Mladá Boleslav|58
+Všeradice|Beroun|48
+Bohuslavice|Šumperk|219
+Mělčany|Brno-venkov|212
+Srbice|Teplice|92
+Kyselovice|Kroměříž|277
+Bocanovice|Frýdek-Místek|413
+Liblice|Mělník|39
+Těchlovice|Děčín|103
+Radenín|Tábor|106
+Pulečný|Jablonec nad Nisou|101
+Rabí|Klatovy|123
+Želenice|Most|90
+Kučerov|Vyškov|246
+Haňovice|Olomouc|228
+Zádub-Závišín|Cheb|145
+Zlatá Olešnice|Jablonec nad Nisou|117
+Slezské Rudoltice|Bruntál|298
+Mouřínov|Vyškov|241
+Jindřichov|Přerov|328
+Lhota u Příbramě|Příbram|64
+Malý Bor|Klatovy|118
+Hlavňovice|Klatovy|155
+Radkov|Opava|368
+Karlík|Praha-západ|26
+Štěpánovice|Brno-venkov|197
+Milovice|Břeclav|252
+Horní Kruty|Kolín|65
+Velké Žernoseky|Litoměřice|72
+Úhřetice|Chrudim|132
+Bítov|Nový Jičín|357
+Skoronice|Hodonín|263
+Svojkovice|Rokycany|73
+Podhradí|Jičín|92
+Dlouhá Lhota|Mladá Boleslav|68
+Stašov|Beroun|47
+Chotutice|Kolín|58
+Střemy|Mělník|44
+Srby|Domažlice|148
+Rpety|Beroun|58
+Ždírec|Plzeň-jih|113
+Chlumín|Mělník|34
+Lesonice|Třebíč|170
+Šebkovice|Třebíč|170
+Zlosyň|Mělník|29
+Václavov u Bruntálu|Bruntál|265
+Nová Ves v Horách|Most|103
+Písečné|Jindřichův Hradec|193
+Hlincová Hora|České Budějovice|152
+Heřmanov|Děčín|90
+Úsilné|České Budějovice|145
+Choťánky|Nymburk|63
+Valy|Cheb|174
+Vitín|České Budějovice|136
+Bojanovice|Praha-západ|37
+Stožice|Strakonice|131
+Popovičky|Praha-východ|25
+Hořovičky|Rakovník|71
+Žákava|Plzeň-jih|97
+Zhoř|Jihlava|137
+Kamenná|Šumperk|229
+Libějovice|Strakonice|131
+Člunek|Jindřichův Hradec|148
+Domašov nad Bystřicí|Olomouc|265
+Dlažov|Klatovy|141
+Bylany|Chrudim|118
+Kladeruby|Vsetín|321
+Krčmaň|Olomouc|258
+Choustník|Tábor|110
+Hybrálec|Jihlava|131
+Adršpach|Náchod|177
+Blažejov|Jindřichův Hradec|145
+Majdalena|Jindřichův Hradec|152
+Vlkava|Mladá Boleslav|52
+Trnovany|Litoměřice|72
+Olešnice|Rychnov nad Kněžnou|142
+Střítež|Jihlava|126
+Úbislavice|Jičín|104
+Hlavenec|Praha-východ|33
+Plavsko|Jindřichův Hradec|151
+Vojkov|Benešov|71
+Smrčná|Jihlava|117
+Klučenice|Příbram|88
+Záchlumí|Tachov|138
+Brňany|Litoměřice|58
+Přešťovice|Strakonice|108
+Lesná|Tachov|167
+Lomnice|Bruntál|272
+Stebno|Ústí nad Labem|84
+Hora Svaté Kateřiny|Most|107
+Hracholusky|Prachatice|148
+Študlov|Zlín|340
+Pěčín|Rychnov nad Kněžnou|166
+Dušejov|Jihlava|128
+Vítanov|Chrudim|159
+Bělá nad Svitavou|Svitavy|198
+Heřmánkovice|Náchod|186
+Křetín|Blansko|211
+Číčenice|Strakonice|130
+Doubek|Praha-východ|35
+Synkov-Slemeno|Rychnov nad Kněžnou|146
+Krásný Les|Liberec|132
+Pňovany|Plzeň-sever|124
+Radim|Jičín|100
+Rybníky|Příbram|48
+Pyšel|Třebíč|173
+Krasová|Blansko|239
+Třebeň|Cheb|176
+Staré Město pod Landštejnem|Jindřichův Hradec|167
+Ústín|Olomouc|245
+Ostředek|Benešov|46
+Dolní Dubňany|Znojmo|204
+Nenkovice|Hodonín|252
+Řestoky|Chrudim|146
+Lichkov|Ústí nad Orlicí|184
+Černčice|Náchod|148
+Biskupice|Svitavy|207
+Čepí|Pardubice|114
+Líšťany|Louny|63
+Habartice|Liberec|143
+Křivsoudov|Benešov|81
+Popelín|Jindřichův Hradec|146
+Vlastějovice|Kutná Hora|81
+Klentnice|Břeclav|247
+Suchý|Blansko|240
+Vinary|Hradec Králové|95
+Hamr na Jezeře|Česká Lípa|104
+Kejžlice|Pelhřimov|111
+Kožichovice|Třebíč|169
+Liptaň|Bruntál|296
+Litenčice|Kroměříž|263
+Kytlice|Děčín|107
+Čestín|Kutná Hora|82
+Draženov|Domažlice|152
+Bzová|Beroun|56
+Hrobice|Zlín|304
+Kozlov|Jihlava|134
+Uhelná|Jeseník|227
+Ktiš|Prachatice|157
+Nedrahovice|Příbram|69
+Martinice|Žďár nad Sázavou|158
+Bukovina|Blansko|231
+Ohrozim|Prostějov|273
+Tištín|Prostějov|255
+Slepotice|Pardubice|131
+Klapý|Litoměřice|66
+Soběhrdy|Benešov|47
+Výrov|Plzeň-sever|98
+Němčice|Blansko|235
+Lažany|Blansko|214
+Olešná|Beroun|67
+Rantířov|Jihlava|127
+Děpoltovice|Karlovy Vary|137
+Třebenice|Třebíč|177
+Lubná|Kroměříž|280
+Ivaň|Prostějov|273
+Peč|Jindřichův Hradec|177
+Přistoupim|Kolín|47
+Sudice|Blansko|215
+Slatina|Ústí nad Orlicí|145
+Dlouhá Lhota|Příbram|52
+Doudleby|České Budějovice|161
+Kámen|Havlíčkův Brod|115
+Opočnice|Nymburk|70
+Zahájí|České Budějovice|145
+Verušičky|Karlovy Vary|99
+Šanov|Zlín|336
+Dlouhomilov|Šumperk|231
+Syrovátka|Hradec Králové|97
+Chlístov|Benešov|50
+Řečice|Žďár nad Sázavou|173
+Kurdějov|Břeclav|239
+Mladějov na Moravě|Svitavy|189
+Vídeň|Žďár nad Sázavou|160
+Svatoslav|Brno-venkov|183
+Ploskovice|Litoměřice|75
+Prysk|Česká Lípa|106
+Osíčko|Kroměříž|308
+Ujčov|Žďár nad Sázavou|197
+Nesuchyně|Rakovník|60
+Výškov|Louny|72
+Kojetice|Třebíč|167
+Netřebice|Český Krumlov|171
+Jiřice u Miroslavi|Znojmo|241
+Třebihošť|Trutnov|145
+Plaveč|Znojmo|226
+Mariánské Radčice|Most|98
+Dřevnovice|Prostějov|254
+Podomí|Vyškov|255
+Svojšín|Tachov|142
+Hory|Karlovy Vary|135
+Doksany|Litoměřice|53
+Babice|Olomouc|242
+Úlice|Plzeň-sever|120
+Újezd u Boskovic|Blansko|234
+Říkovice|Přerov|282
+Valchov|Blansko|238
+Buková u Příbramě|Příbram|55
+Žilov|Plzeň-sever|106
+Krupá|Rakovník|57
+Hošťka|Tachov|165
+Žerotín|Olomouc|239
+Podhradní Lhota|Kroměříž|313
+Mžany|Hradec Králové|123
+Jeníkov|Chrudim|162
+Medlovice|Uherské Hradiště|268
+Dešov|Třebíč|187
+Jankovice|Uherské Hradiště|314
+Obyčtov|Žďár nad Sázavou|164
+Čankovice|Chrudim|139
+Dřetovice|Kladno|26
+Vlčice|Jeseník|230
+Věžky|Kroměříž|265
+Dobříč|Praha-západ|20
+Kolomuty|Mladá Boleslav|62
+Horní Habartice|Děčín|100
+Stará Ves|Bruntál|259
+Studnice|Chrudim|161
+Křenovice|Přerov|262
+Čučice|Brno-venkov|195
+Bohdaneč|Kutná Hora|85
+Jamolice|Znojmo|204
+Horní Heřmanice|Ústí nad Orlicí|199
+Radslavice|Vyškov|246
+Dolní Bělá|Plzeň-sever|117
+Proseč pod Ještědem|Liberec|105
+Jedomělice|Kladno|49
+Pozdeň|Kladno|52
+Rokle|Chomutov|103
+Dušníky|Litoměřice|51
+Světnov|Žďár nad Sázavou|167
+Račetice|Chomutov|95
+Bohuslavice|Prostějov|227
+Městečko|Rakovník|60
+Drnovice|Zlín|327
+Obora|Louny|64
+Panenský Týnec|Louny|51
+Hospříz|Jindřichův Hradec|144
+Neubuz|Zlín|307
+Bařice-Velké Těšany|Kroměříž|278
+Kvíčovice|Plzeň-jih|128
+Smolnice|Louny|56
+Výrava|Hradec Králové|133
+Horní Brusnice|Trutnov|120
+Trpín|Svitavy|196
+Rybníky|Znojmo|218
+Vepřová|Žďár nad Sázavou|147
+Zaloňov|Náchod|135
+Ponětovice|Brno-venkov|222
+Dobré Pole|Břeclav|249
+Písty|Nymburk|52
+Lechotice|Kroměříž|290
+Josefov|Hodonín|264
+Neuměřice|Kladno|30
+Zálezlice|Mělník|36
+Brnířov|Domažlice|150
+Libotenice|Litoměřice|56
+Žiželice|Louny|82
+Chleby|Nymburk|67
+Oborná|Bruntál|276
+Radimovice u Želče|Tábor|97
+Jiřetín pod Bukovou|Jablonec nad Nisou|115
+Stražisko|Prostějov|226
+Kladruby|Teplice|93
+Žabovřesky|České Budějovice|148
+Josefův Důl|Mladá Boleslav|66
+Nová Pec|Prachatice|182
+Žehuň|Kolín|70
+Kojice|Pardubice|85
+Svijanský Újezd|Liberec|83
+Leskovec nad Moravicí|Bruntál|287
+Vražkov|Litoměřice|43
+Řepice|Strakonice|110
+Daleké Dušníky|Příbram|50
+Maletín|Šumperk|203
+Bříza|Litoměřice|49
+Stříbrná|Sokolov|167
+Dobrná|Děčín|119
+Bítovany|Chrudim|139
+Myslkovice|Tábor|108
+Semechnice|Rychnov nad Kněžnou|148
+Patokryje|Most|93
+Ždírec|Jihlava|130
+Újezd|Domažlice|155
+Dolní Pěna|Jindřichův Hradec|145
+Běstovice|Ústí nad Orlicí|148
+Milotice nad Opavou|Bruntál|281
+Starý Bydžov|Hradec Králové|90
+Horní Dvořiště|Český Krumlov|196
+Malá Veleň|Děčín|96
+Dohalice|Hradec Králové|121
+Březina|Mladá Boleslav|78
+Vysoké Chvojno|Pardubice|122
+Křečkov|Nymburk|63
+Polevsko|Česká Lípa|104
+Přestavlky u Čerčan|Benešov|44
+Úterý|Plzeň-sever|133
+Teplice nad Bečvou|Přerov|322
+Židněves|Mladá Boleslav|62
+Radostná pod Kozákovem|Semily|96
+Kunětice|Pardubice|116
+Jetřichov|Náchod|180
+Domanín|Jindřichův Hradec|148
+Rudice|Uherské Hradiště|308
+Okounov|Chomutov|119
+Vítějeves|Svitavy|202
+Dolní Krupá|Havlíčkův Brod|129
+Otročín|Karlovy Vary|132
+Horní Újezd|Svitavy|166
+Pertoltice pod Ralskem|Česká Lípa|101
+Nová Dědina|Kroměříž|285
+Vranová Lhota|Svitavy|209
+Blešno|Hradec Králové|122
+Albrechtice|Ústí nad Orlicí|191
+Vilémov|Olomouc|237
+Chýnice|Praha-západ|21
+Hoštejn|Šumperk|204
+Lukoveček|Zlín|294
+Nepomyšl|Louny|94
+Horka|Chrudim|143
+Milenov|Přerov|318
+Křimov|Chomutov|102
+Úherce|Plzeň-sever|111
+Lipoltice|Pardubice|109
+Příseka|Havlíčkův Brod|105
+Bavoryně|Beroun|46
+Knyk|Havlíčkův Brod|127
+Všestudy|Mělník|32
+Dřínov|Kroměříž|260
+Dolany|Pardubice|101
+Vážany|Vyškov|248
+Tučín|Přerov|294
+Plav|České Budějovice|159
+Modřišice|Semily|85
+Bítouchov|Mladá Boleslav|71
+Klešice|Chrudim|114
+Lutonina|Zlín|316
+Zubčice|Český Krumlov|177
+Vykáň|Nymburk|43
+Drásov|Příbram|56
+Javorník|Svitavy|173
+Kryštofovo Údolí|Liberec|118
+Křinice|Náchod|185
+Velký Chlumec|Beroun|52
+Košíky|Uherské Hradiště|313
+Luženičky|Domažlice|152
+Vážany|Uherské Hradiště|278
+Jenišovice|Chrudim|142
+Vranov|Benešov|41
+Sendražice|Hradec Králové|122
+Veltěže|Louny|62
+Kozmice|Benešov|48
+Stříbrnice|Uherské Hradiště|271
+Dlouhá Ves|Havlíčkův Brod|130
+Lužnice|Jindřichův Hradec|136
+Pohoří|Praha-západ|36
+Lipník|Třebíč|175
+Zlatá|Praha-východ|32
+Blatnička|Hodonín|291
+Květná|Svitavy|185
+Dolní Tošanovice|Frýdek-Místek|383
+Lodín|Hradec Králové|110
+Hradešice|Klatovy|122
+Řisuty|Kladno|47
+Nemotice|Vyškov|249
+Hlavatce|Tábor|110
+Myslív|Klatovy|128
+Medlovice|Vyškov|250
+Karle|Svitavy|175
+Říčky|Brno-venkov|185
+Chocnějovice|Mladá Boleslav|80
+Rašovice|Kutná Hora|77
+Libín|České Budějovice|162
+Loučka|Zlín|320
+Zvěstov|Benešov|78
+Suchodol|Příbram|57
+Černíny|Kutná Hora|89
+Dolní Vilémovice|Třebíč|176
+Staré Jesenčany|Pardubice|124
+Dub|Prachatice|139
+Jivno|České Budějovice|150
+Stříbřec|Jindřichův Hradec|153
+Líšnice|Šumperk|214
+Heřmanice|Náchod|132
+Horšice|Plzeň-jih|118
+Vlčková|Zlín|304
+Třebelovice|Třebíč|182
+Místo|Chomutov|103
+Kostomlaty pod Řípem|Litoměřice|45
+Svébohov|Šumperk|213
+Dírná|Tábor|122
+Horní Újezd|Přerov|308
+Hořesedly|Rakovník|65
+Lipník|Mladá Boleslav|48
+Bavory|Břeclav|247
+Valašská Senice|Vsetín|342
+Horní Bradlo|Chrudim|151
+Mcely|Nymburk|64
+Nepřevázka|Mladá Boleslav|57
+Střítež|Český Krumlov|175
+Nevojice|Vyškov|242
+Zavlekov|Klatovy|140
+Římov|Třebíč|164
+Konecchlumí|Jičín|103
+Arnoltice|Děčín|123
+Josefov|Sokolov|152
+Tvořihráz|Znojmo|225
+Záhornice|Nymburk|80
+Krásensko|Vyškov|243
+Vícenice u Náměště nad Oslavou|Třebíč|188
+Svídnice|Chrudim|138
+Mladošovice|České Budějovice|152
+Troubky-Zdislavice|Kroměříž|263
+Lhota Rapotina|Blansko|233
+Příkosice|Rokycany|91
+Dobříč|Plzeň-sever|106
+Vřesová|Sokolov|142
+Lestkov|Tachov|155
+Ostrata|Zlín|302
+Beřovice|Kladno|40
+Valtrovice|Znojmo|267
+Jablonná|Příbram|64
+Těmice|Pelhřimov|134
+Velké Petrovice|Náchod|166
+Telecí|Svitavy|175
+Vysoké Studnice|Jihlava|137
+Běleč nad Orlicí|Hradec Králové|124
+Úsobrno|Blansko|214
+Rožmitál na Šumavě|Český Krumlov|191
+Trstěnice|Cheb|167
+Dubičné|České Budějovice|151
+Jabloňany|Blansko|231
+Jankovice|Kroměříž|293
+Čermná|Trutnov|132
+Blšany u Loun|Louny|60
+Borotice|Příbram|54
+Habrůvka|Blansko|232
+Kaceřov|Sokolov|160
+Šumavské Hoštice|Prachatice|149
+Bratčice|Kutná Hora|99
+Ruda|Žďár nad Sázavou|164
+Salaš|Uherské Hradiště|282
+Žáky|Kutná Hora|93
+Kamenný Most|Kladno|37
+Libňatov|Trutnov|148
+Borotín|Blansko|213
+Dřenice|Chrudim|126
+Vrbčany|Kolín|54
+Nové Město|Hradec Králové|88
+Stanoviště|Brno-venkov|179
+Rohozná|Jihlava|139
+Petrovice|Třebíč|158
+Nebužely|Mělník|47
+Čeložnice|Hodonín|264
+Drahonice|Strakonice|120
+Uhlířov|Opava|373
+Budětsko|Prostějov|223
+Borotice|Znojmo|257
+Žerčice|Mladá Boleslav|66
+Uhersko|Pardubice|136
+Horka II|Kutná Hora|76
+Lužice|Olomouc|245
+Borovnice|Rychnov nad Kněžnou|150
+Hýsly|Hodonín|264
+Skořenice|Ústí nad Orlicí|148
+Radošovice|Benešov|63
+Křtomil|Přerov|302
+Rakov|Přerov|310
+Dolní Morava|Ústí nad Orlicí|199
+Veliká Ves|Praha-východ|26
+Horka I|Kutná Hora|92
+Humburky|Hradec Králové|94
+Bukovka|Pardubice|94
+Mnich|Pelhřimov|129
+Ledce|Mladá Boleslav|70
+Dětřichov|Svitavy|182
+Pazderna|Frýdek-Místek|381
+Bořislav|Teplice|76
+Račice|Litoměřice|58
+Zbrašín|Louny|66
+Krupá|Kolín|51
+Uhy|Kladno|40
+Šabina|Sokolov|153
+Nová Ves|Český Krumlov|159
+Velký Karlov|Znojmo|262
+Veselí|Pardubice|106
+Bublava|Sokolov|169
+Dobrá Voda|Žďár nad Sázavou|162
+Hrušová|Ústí nad Orlicí|149
+Jezbořice|Pardubice|116
+Potůčky|Karlovy Vary|154
+Ražice|Písek|115
+Třeština|Šumperk|218
+Vyskeř|Semily|90
+Sosnová|Opava|293
+Velké Všelisy|Mladá Boleslav|56
+Valkeřice|Děčín|85
+Vranová|Blansko|209
+Ústrašice|Tábor|102
+Dobřínsko|Znojmo|206
+Krchleby|Kutná Hora|93
+Kouty|Třebíč|151
+Tlumačov|Domažlice|158
+Vracovice|Benešov|73
+Rudka|Brno-venkov|184
+Benátky|Svitavy|162
+Suchý Důl|Náchod|171
+Pavlov|Jihlava|150
+Čejkovice|České Budějovice|149
+Andělská Hora|Karlovy Vary|117
+Močovice|Kutná Hora|92
+Drevníky|Příbram|55
+Homole u Panny|Ústí nad Labem|84
+Františkov nad Ploučnicí|Děčín|90
+Bedřichov|Jablonec nad Nisou|117
+Zvěrotice|Tábor|110
+Stolany|Chrudim|122
+Dlouhý Újezd|Tachov|163
+Předhradí|Chrudim|154
+Bítovčice|Jihlava|140
+Kozárovice|Příbram|74
+Křižánky|Žďár nad Sázavou|173
+Březina|Rokycany|85
+Březina|Brno-venkov|195
+Němčice|Kolín|73
+Kokořín|Mělník|49
+Hředle|Beroun|48
+Tis|Havlíčkův Brod|116
+Mladoňovice|Třebíč|183
+Kozlany|Vyškov|251
+Bukovice|Náchod|170
+Lešany|Prostějov|274
+Chelčice|Strakonice|131
+Otmarov|Brno-venkov|218
+Klamoš|Hradec Králové|89
+Hradčany-Kobeřice|Prostějov|256
+Rybná nad Zdobnicí|Rychnov nad Kněžnou|158
+Žižkovo Pole|Havlíčkův Brod|142
+Dětřichov nad Bystřicí|Bruntál|268
+Křenov|Svitavy|198
+Jeřice|Jičín|128
+Pečice|Příbram|70
+Bříství|Nymburk|36
+Králíky|Hradec Králové|97
+Chodská Lhota|Domažlice|147
+Luboměř|Nový Jičín|291
+Hostim|Znojmo|186
+Soběsuky|Kroměříž|276
+Jetřichovice|Děčín|113
+Přelíc|Kladno|38
+Horky|Kutná Hora|96
+Lichoceves|Praha-západ|17
+Plenkovice|Znojmo|200
+Kuželov|Hodonín|311
+Svinošice|Blansko|214
+Kostelec nad Vltavou|Písek|89
+Srbice|Domažlice|132
+Drobovice|Kutná Hora|93
+Uhřínov|Žďár nad Sázavou|153
+Lukov|Třebíč|179
+Skalsko|Mladá Boleslav|61
+Olešnice v Orlických horách|Rychnov nad Kněžnou|163
+Krásné Údolí|Karlovy Vary|125
+Strážný|Prachatice|164
+Řepníky|Ústí nad Orlicí|147
+Mnichov u Mariánských Lázní|Cheb|140
+Vojtěchov|Chrudim|161
+Jankov|České Budějovice|154
+Jizbice|Nymburk|55
+Čím|Příbram|48
+Dolní Slivno|Mladá Boleslav|43
+Hříškov|Louny|55
+Hřibiny-Ledská|Rychnov nad Kněžnou|145
+Pastviny|Ústí nad Orlicí|176
+Sukorady|Mladá Boleslav|65
+Zdětín|Prostějov|277
+Kaliště|Pelhřimov|98
+Bačetín|Rychnov nad Kněžnou|158
+Hřiměždice|Příbram|60
+Máslovice|Praha-východ|24
+Ježkovice|Vyškov|248
+Kostelec u Heřmanova Městce|Chrudim|118
+Brusné|Kroměříž|297
+Široký Důl|Svitavy|177
+Senorady|Brno-venkov|197
+Židovice|Litoměřice|52
+Trboušany|Brno-venkov|212
+Žďár|Blansko|232
+Nučice|Praha-východ|46
+Kaliště|Praha-východ|40
+Čermná ve Slezsku|Opava|358
+Babylon|Domažlice|159
+Rožnov|Náchod|126
+Paršovice|Přerov|312
+Kupařovice|Brno-venkov|227
+Oldřichovice|Zlín|300
+Doubravice|Trutnov|136
+Dvory nad Lužnicí|Jindřichův Hradec|165
+Olešnice|Hradec Králové|81
+Kunčice|Hradec Králové|103
+Heraltice|Třebíč|155
+Veselé|Děčín|101
+Voleč|Pardubice|90
+Kobyly|Liberec|87
+Hradec-Nová Ves|Jeseník|254
+Vrčeň|Plzeň-jih|121
+Ctiněves|Litoměřice|43
+Soběšice|Klatovy|136
+Paceřice|Liberec|88
+Bezdědovice|Strakonice|92
+Malíkovice|Kladno|46
+Vítonice|Kroměříž|305
+Nebílovy|Plzeň-jih|100
+Loukovec|Mladá Boleslav|81
+Malé Hradisko|Prostějov|249
+Petrovice|Znojmo|219
+Božanov|Náchod|189
+Libovice|Kladno|39
+Mackovice|Znojmo|250
+Němčice|Kroměříž|282
+Terezín|Hodonín|244
+Topolany|Vyškov|244
+Cotkytle|Ústí nad Orlicí|201
+Mezno|Benešov|78
+Horní Lomná|Frýdek-Místek|422
+Částkov|Uherské Hradiště|313
+Oráčov|Rakovník|74
+Nové Dvory|Litoměřice|53
+Bohušov|Bruntál|297
+Mezina|Bruntál|277
+Dynín|České Budějovice|129
+Děčany|Litoměřice|80
+Charvatce|Mladá Boleslav|57
+Soběnov|Český Krumlov|184
+Damnice|Znojmo|243
+Bušín|Šumperk|214
+Čenkov|Příbram|63
+Česká Rybná|Ústí nad Orlicí|171
+Díly|Domažlice|160
+Bošice|Prachatice|137
+Radovesnice I|Kolín|74
+Velenka|Nymburk|41
+Petroupim|Benešov|52
+Nedabyle|České Budějovice|155
+Dlouhá Brtnice|Jihlava|150
+Keblice|Litoměřice|65
+Žďárec|Brno-venkov|178
+Střezetice|Hradec Králové|117
+Netín|Žďár nad Sázavou|151
+Dolní Brusnice|Trutnov|143
+Olešná|Havlíčkův Brod|120
+Černovice|Blansko|204
+Běhařovice|Znojmo|217
+Oplocany|Přerov|276
+Rožmberk nad Vltavou|Český Krumlov|200
+Podlešín|Kladno|33
+Raná|Chrudim|160
+Černíkov|Klatovy|140
+Blatnice|Třebíč|182
+Vlkov|Náchod|126
+Kořenec|Blansko|223
+Lubník|Ústí nad Orlicí|192
+Chlumany|Prachatice|139
+Nedomice|Mělník|37
+Kadov|Strakonice|102
+Stavěšice|Hodonín|253
+Toušice|Kolín|61
+Černé Voděrady|Praha-východ|46
+Rokytá|Mladá Boleslav|81
+Kaňovice|Frýdek-Místek|381
+Volenice|Příbram|82
+Vrbatův Kostelec|Chrudim|148
+Horní Slivno|Mladá Boleslav|44
+Horní Kalná|Trutnov|124
+Popovice|Brno-venkov|212
+Džbánov|Ústí nad Orlicí|147
+Býškovice|Přerov|308
+Neděliště|Hradec Králové|120
+Střížovice|Plzeň-jih|102
+Buk|Přerov|300
+Dolní Olešnice|Trutnov|126
+Ostrovec|Písek|94
+Pravice|Znojmo|254
+Desná|Svitavy|166
+Lukavec|Litoměřice|63
+Budislav|Tábor|119
+Ždánice|Kolín|50
+Slabčice|Písek|118
+Pnětluky|Louny|71
+Kojátky|Vyškov|242
+Chrastavice|Domažlice|147
+Choteč|Praha-západ|22
+Svijany|Liberec|82
+Malotice|Kolín|51
+Borovnice|Trutnov|118
+Žermanice|Frýdek-Místek|386
+Košařiska|Frýdek-Místek|408
+Suchovršice|Trutnov|156
+Křídla|Žďár nad Sázavou|174
+Nový Přerov|Břeclav|250
+Kobylá nad Vidnavkou|Jeseník|239
+Neplachov|České Budějovice|130
+Lhotka|Beroun|55
+Záboří|České Budějovice|149
+Komařice|České Budějovice|163
+Dolní Moravice|Bruntál|262
+Srnín|Český Krumlov|172
+Dubenec|Příbram|56
+Obora|Blansko|233
+Dubno|Příbram|57
+Koldín|Ústí nad Orlicí|157
+Třemešné|Tachov|164
+Horní Blatná|Karlovy Vary|148
+Lipová|Zlín|327
+Těchlovice|Hradec Králové|106
+Puclice|Domažlice|137
+Čeminy|Plzeň-sever|108
+Týnec|Klatovy|140
+Držková|Zlín|306
+Vlčkovice v Podkrkonoší|Trutnov|139
+Skaštice|Kroměříž|274
+Dobrochov|Prostějov|257
+Oudoleň|Havlíčkův Brod|138
+Bystřice|Jičín|87
+Přívrat|Ústí nad Orlicí|170
+Milonice|Vyškov|246
+Svojetín|Rakovník|67
+Nový Ples|Náchod|130
+Očihov|Louny|80
+Zbytiny|Prachatice|158
+Vidochov|Jičín|113
+Lhotka nad Labem|Litoměřice|67
+Vysoká u Příbramě|Příbram|69
+Podolí I|Písek|124
+Vítkovice|Semily|133
+Dolní Nivy|Sokolov|146
+Jizerní Vtelno|Mladá Boleslav|58
+Pomezí nad Ohří|Cheb|179
+Hora Svatého Šebestiána|Chomutov|107
+Prosetín|Žďár nad Sázavou|201
+Malhotice|Přerov|314
+Nové Mitrovice|Plzeň-jih|105
+Rudná pod Pradědem|Bruntál|268
+Uherčice|Znojmo|194
+Heřmanice u Oder|Nový Jičín|344
+Košík|Nymburk|71
+Újezd pod Troskami|Jičín|87
+Chomýž|Kroměříž|296
+Sazená|Kladno|37
+Hnanice|Znojmo|216
+Brťov-Jeneč|Blansko|208
+Solenice|Příbram|73
+Andělská Hora|Bruntál|276
+Smilovy Hory|Tábor|92
+Choteč|Pardubice|118
+Kamenná Horka|Svitavy|185
+Senička|Olomouc|237
+Syrovín|Hodonín|271
+Budkov|Třebíč|178
+Hobšovice|Kladno|47
+Javůrek|Brno-venkov|185
+Onomyšl|Kutná Hora|77
+Petkovy|Mladá Boleslav|70
+Zahořany|Praha-západ|34
+Strašov|Pardubice|92
+Ludíkov|Blansko|236
+Jíkev|Nymburk|61
+Krasov|Bruntál|292
+Březovice|Mladá Boleslav|74
+Olší|Brno-venkov|189
+Drozdov|Šumperk|215
+Mokrovousy|Hradec Králové|123
+Vlastibořice|Liberec|87
+Svojanov|Svitavy|206
+Mileč|Plzeň-jih|122
+Radimovice|Liberec|90
+Mírová|Karlovy Vary|135
+Domašov u Šternberka|Olomouc|254
+Hvozdec|Brno-venkov|195
+Horní Vltavice|Prachatice|155
+Zavidov|Rakovník|75
+Kojčice|Pelhřimov|112
+Útěchov|Svitavy|193
+Vrskmaň|Chomutov|96
+Sovínky|Mladá Boleslav|53
+Šebířov|Tábor|84
+Dasný|České Budějovice|149
+Příčovy|Příbram|78
+Mírov|Šumperk|215
+Mičovice|Prachatice|152
+Lampertice|Trutnov|174
+Nárameč|Třebíč|169
+Nová Ves nad Lužnicí|Jindřichův Hradec|171
+Bělá u Jevíčka|Svitavy|204
+Částkov|Tachov|159
+Veliš|Benešov|67
+Krašovice|Plzeň-sever|110
+Převýšov|Hradec Králové|83
+Brzkov|Jihlava|139
+Boleboř|Chomutov|104
+Libořice|Louny|81
+Štětkovice|Příbram|73
+Lísek|Žďár nad Sázavou|181
+Jabloňov|Žďár nad Sázavou|162
+Hlohovice|Rokycany|77
+Oplot|Plzeň-jih|115
+Pavlov|Žďár nad Sázavou|154
+Ořechov|Žďár nad Sázavou|166
+Bezděz|Česká Lípa|82
+Bohuslavice nad Vláří|Zlín|336
+Tisovec|Chrudim|151
+Jankovice|Pardubice|107
+Žerotice|Znojmo|225
+Uhlířská Lhota|Kolín|86
+Leština|Ústí nad Orlicí|152
+Vysoká Pec|Karlovy Vary|148
+Vestec|Nymburk|71
+Sousedovice|Strakonice|118
+Vilémovice|Blansko|231
+Borač|Brno-venkov|201
+Číhošť|Havlíčkův Brod|100
+Kosice|Hradec Králové|94
+Nemyčeves|Jičín|95
+Erpužice|Tachov|140
+Okna|Česká Lípa|87
+Světí|Hradec Králové|118
+Božetice|Písek|107
+Pašinka|Kolín|72
+Nové Hamry|Karlovy Vary|149
+Kladky|Prostějov|215
+Miroslavské Knínice|Znojmo|223
+Ves Touškov|Plzeň-jih|123
+Čechočovice|Třebíč|164
+Zálezly|Prachatice|136
+Lhota|Přerov|304
+Lhoty u Potštejna|Rychnov nad Kněžnou|151
+Jiříkov|Bruntál|248
+Žár|České Budějovice|176
+Ledce|Hradec Králové|136
+Tichov|Zlín|329
+Ohnišťany|Hradec Králové|104
+Horní Studénky|Šumperk|208
+Zemětice|Plzeň-jih|124
+Jetětice|Písek|111
+Krásný Les|Karlovy Vary|130
+Konětopy|Praha-východ|40
+Ondratice|Prostějov|256
+Přehořov|Tábor|113
+Oselce|Plzeň-jih|108
+Hamr|Jindřichův Hradec|157
+Rovná|Sokolov|144
+Palonín|Šumperk|218
+Žernovice|Prachatice|153
+Albrechtice v Jizerských horách|Jablonec nad Nisou|116
+Kunratice|Liberec|130
+Třtěnice|Jičín|106
+Červený Újezd|Benešov|79
+Makov|Svitavy|158
+Sudice|Třebíč|188
+Jenčice|Litoměřice|69
+Němčičky|Brno-venkov|223
+Velemyšleves|Louny|80
+Hvězdonice|Benešov|41
+Újezd u Chocně|Ústí nad Orlicí|140
+Kamenná|České Budějovice|178
+Šerkovice|Brno-venkov|201
+Hradčany|Přerov|300
+Šelešovice|Kroměříž|273
+Horní Ves|Pelhřimov|136
+Mrtník|Plzeň-sever|116
+Lhota pod Radčem|Rokycany|66
+Úhřetická Lhota|Pardubice|130
+Tehov|Benešov|62
+Mokrouše|Plzeň-město|88
+Nechvalín|Hodonín|254
+Radňovice|Žďár nad Sázavou|165
+Blízkov|Žďár nad Sázavou|148
+Záboří|Strakonice|111
+Březová|Beroun|52
+Barchov|Pardubice|110
+Kosičky|Hradec Králové|95
+Buš|Praha-západ|39
+Mrákotín|Chrudim|158
+Čaková|Bruntál|287
+Kameničná|Ústí nad Orlicí|169
+Horní Loděnice|Olomouc|260
+Bynovec|Děčín|121
+Řípec|Tábor|116
+Janov|Děčín|126
+Novosedly|Strakonice|122
+Hrabůvka|Přerov|323
+Snovídky|Vyškov|248
+Obědovice|Hradec Králové|95
+Hroubovice|Chrudim|149
+Nezdice na Šumavě|Klatovy|143
+Hluchov|Prostějov|230
+Vepříkov|Havlíčkův Brod|118
+Horní Životice|Bruntál|289
+Vřeskovice|Klatovy|119
+Nové Heřminovy|Bruntál|279
+Úlibice|Jičín|98
+Borek|Praha-východ|32
+Bílá Voda|Jeseník|215
+Oslov|Písek|102
+Heřmanovice|Bruntál|271
+Zlámanec|Uherské Hradiště|315
+Stéblová|Pardubice|112
+Kňovice|Příbram|58
+Doubravice|České Budějovice|154
+Dřínov|Kladno|41
+Hostín u Vojkovic|Mělník|33
+Bezděkov|Pardubice|107
+Kouty|Nymburk|64
+Otín|Žďár nad Sázavou|149
+Drahotěšice|České Budějovice|134
+Běštín|Beroun|59
+Jehnědí|Ústí nad Orlicí|159
+Sviny|Tábor|126
+Růžená|Jihlava|151
+Pikárec|Žďár nad Sázavou|170
+Radkovice u Hrotovic|Třebíč|208
+Příšov|Plzeň-sever|103
+Dobročovice|Praha-východ|23
+Velký Třebešov|Náchod|138
+Budíkov|Pelhřimov|109
+Věchnov|Žďár nad Sázavou|189
+Levínská Olešnice|Semily|113
+Vlastiboř|Tábor|118
+Čechy|Přerov|292
+Tutleky|Rychnov nad Kněžnou|148
+Lukavec u Hořic|Jičín|136
+Lhotka|Mělník|43
+Číčovice|Praha-západ|20
+Voděrady|Ústí nad Orlicí|162
+Skřípov|Prostějov|224
+Vitiněves|Jičín|97
+Nesvačilka|Brno-venkov|225
+Úmyslovice|Nymburk|70
+Sběř|Jičín|95
+Vranovice|Příbram|72
+Milešov|Příbram|82
+Sudoměřice u Tábora|Tábor|80
+Dubany|Pardubice|115
+Křesín|Litoměřice|67
+Mladoňovice|Chrudim|126
+Dolní Stakory|Mladá Boleslav|64
+Hvozdnice|Hradec Králové|104
+Niva|Prostějov|264
+Hříšice|Jindřichův Hradec|170
+Lošany|Kolín|75
+Nové Dvory|Žďár nad Sázavou|144
+Zelená Hora|Vyškov|251
+Zalužany|Příbram|74
+Přehvozdí|Kolín|50
+Veliká Ves|Chomutov|92
+Dřešín|Strakonice|131
+Mařenice|Česká Lípa|119
+Křelovice|Pelhřimov|96
+Osov|Beroun|58
+Černouček|Litoměřice|41
+Vlčí Habřina|Pardubice|95
+Otovice|Náchod|188
+Třebešov|Rychnov nad Kněžnou|149
+Břvany|Louny|73
+Stošíkovice na Louce|Znojmo|255
+Valeč|Karlovy Vary|99
+Rozhovice|Chrudim|116
+Fryšava pod Žákovou horou|Žďár nad Sázavou|172
+Mlečice|Rokycany|76
+Turkovice|Pardubice|104
+Chotěšice|Nymburk|81
+Nová Ves u Chýnova|Tábor|102
+Seč|Plzeň-jih|105
+Nemochovice|Vyškov|252
+Stvolínky|Česká Lípa|81
+Nebanice|Cheb|163
+Rohoznice|Jičín|140
+Ohaře||72
+Ocmanice|Třebíč|177
+Křenek|Praha-východ|36
+Nenačovice|Beroun|31
+Ctiboř|Tachov|161
+Třebětice|Jindřichův Hradec|180
+Březina|Svitavy|202
+Zbelítov|Písek|99
+Údrnice|Jičín|82
+Císařov|Přerov|298
+Vysoká|Bruntál|286
+Bělov|Zlín|284
+Pracejovice|Strakonice|118
+Žernov|Náchod|148
+Sázavka|Havlíčkův Brod|107
+Křížkový Újezdec|Praha-východ|31
+Podkopná Lhota|Zlín|309
+Svrkyně|Praha-západ|17
+Vernéřovice|Náchod|180
+Valašské Příkazy|Zlín|338
+Bratkovice|Příbram|68
+Kosov|Šumperk|207
+Heřmaň|Písek|118
+Bohumilice|Prachatice|136
+Těšovice|Prachatice|139
+Milovice u Hořic|Jičín|127
+Rešice|Znojmo|205
+Skuhrov|Havlíčkův Brod|118
+Těškov|Rokycany|69
+Veselá|Rokycany|87
+Vráž|Písek|98
+Železná|Beroun|34
+Sedlejov|Jihlava|156
+Bohuslávky|Přerov|309
+Libenice|Kolín|77
+Nemyšl|Tábor|83
+Mířkov|Domažlice|150
+Ratměřice|Benešov|74
+Libodřice|Kolín|64
+Kostomlátky|Nymburk|52
+Skály|Písek|120
+Ptýrov|Mladá Boleslav|77
+Malá Bystřice|Vsetín|358
+Zhoř|Písek|94
+Vrutice|Litoměřice|62
+Bělušice|Kolín|76
+Srbeč|Rakovník|54
+Police|Třebíč|188
+Strašín|Klatovy|141
+Biskupice|Prostějov|275
+Jiřice|Nymburk|44
+Buk|Prachatice|147
+Chlum Svaté Maří|Sokolov|158
+Velká Štáhle|Bruntál|261
+Urbanice|Hradec Králové|105
+Milostín|Rakovník|62
+Labské Chrčice|Pardubice|91
+Mouchnice|Hodonín|252
+Petrůvka|Zlín|325
+Lažiště|Prachatice|145
+Zduchovice|Příbram|71
+Milhostov|Cheb|168
+Jarpice|Kladno|47
+Slavoňov|Náchod|153
+Slavíkov|Havlíčkův Brod|160
+Domamil|Třebíč|172
+Vílanec|Jihlava|138
+Sušice|Přerov|297
+Škvořetice|Strakonice|97
+Rohozec|Kutná Hora|86
+Prostějovičky|Prostějov|268
+Břežany I|Kolín|62
+Hlína|Brno-venkov|203
+Habřina|Hradec Králové|126
+Jarohněvice|Kroměříž|274
+Sadová|Hradec Králové|121
+Lhotsko|Zlín|316
+Odřepsy|Nymburk|64
+Vrbičany|Litoměřice|66
+Měrunice|Teplice|83
+Slatina nad Úpou|Náchod|147
+Komárov|Zlín|303
+Všetaty|Rakovník|73
+Dívčí Hrad|Bruntál|292
+Vchynice|Litoměřice|67
+Záblatí|Prachatice|150
+Čechtín|Třebíč|154
+Zahnašovice|Kroměříž|285
+Černousy|Liberec|143
+Poběžovice u Holic|Pardubice|129
+Rohenice|Rychnov nad Kněžnou|136
+Noviny pod Ralskem|Česká Lípa|103
+Dobroutov|Jihlava|138
+Horní Loučky|Brno-venkov|193
+Hodov|Třebíč|164
+Kaly|Brno-venkov|198
+Šumice|Brno-venkov|234
+Pustá Kamenice|Svitavy|166
+Nové Hrady|Ústí nad Orlicí|154
+Smědčice|Rokycany|87
+Křičeň|Pardubice|98
+Petrovice I|Kutná Hora|95
+Třebešice|Kutná Hora|88
+Kyškovice|Litoměřice|53
+Milotice nad Bečvou|Přerov|336
+Stračov|Hradec Králové|114
+Nihošovice|Strakonice|123
+Petříkov|České Budějovice|177
+Niměřice|Mladá Boleslav|57
+Třebohostice|Strakonice|118
+Želetice|Znojmo|223
+Sulíkov|Blansko|212
+Strašnov|Mladá Boleslav|52
+Sopřeč|Pardubice|91
+Chržín|Kladno|41
+Branice|Písek|107
+Černava|Karlovy Vary|146
+Černá|Žďár nad Sázavou|149
+Staré Místo|Jičín|94
+Podolí|Vsetín|317
+Mojné|Český Krumlov|168
+Smrk|Třebíč|181
+Horní Poříčí|Strakonice|123
+Hostín|Mělník|42
+Střezimíř|Benešov|82
+Rozhraní|Svitavy|198
+Horní Olešnice|Trutnov|123
+Zvěřínek|Nymburk|50
+Štěměchy|Třebíč|163
+Cetoraz|Pelhřimov|111
+Běleč|Kladno|39
+Česká Metuje|Náchod|173
+Dolní Věstonice|Břeclav|247
+Havraníky|Znojmo|214
+Vesce|Tábor|115
+Skršín|Most|76
+Rochlov|Plzeň-sever|120
+Pohledy|Svitavy|191
+Libřice|Hradec Králové|131
+Velká Skrovnice|Ústí nad Orlicí|162
+Vatín|Žďár nad Sázavou|166
+Čeradice|Louny|85
+Kostelní Radouň|Jindřichův Hradec|148
+Orlovice|Vyškov|252
+Kmetiněves|Kladno|48
+Kohoutov|Trutnov|142
+Kaňovice|Zlín|311
+Kotovice|Plzeň-jih|120
+Čakov|České Budějovice|152
+Domousnice|Mladá Boleslav|71
+Polom|Přerov|329
+Val|Rychnov nad Kněžnou|153
+Měňany|Beroun|43
+Těně|Rokycany|70
+Šonov|Náchod|188
+Jemníky|Kladno|31
+Felbabka|Beroun|59
+Pertoltice|Liberec|138
+Nová Ves u Bakova|Mladá Boleslav|72
+Klopotovice|Prostějov|273
+Vělopolí|Frýdek-Místek|392
+Drhovy|Příbram|51
+Chlístov|Třebíč|158
+Orlík nad Vltavou|Písek|86
+Mydlovary|České Budějovice|144
+Jílovice|Hradec Králové|136
+Počedělice|Louny|65
+Sedletín|Havlíčkův Brod|119
+Ohrazenice|Příbram|62
+Slavičky|Třebíč|173
+Poleň|Klatovy|134
+Lysovice|Vyškov|245
+Mačkov|Strakonice|104
+Postřelmůvek|Šumperk|217
+Krasíkov|Ústí nad Orlicí|198
+Petráveč|Žďár nad Sázavou|162
+Písek|Hradec Králové|89
+Mikolajice|Opava|300
+Lány|Chrudim|120
+Popovice|Benešov|61
+Vidlatá Seč|Svitavy|161
+Nová Ves|Plzeň-jih|106
+Svéradice|Klatovy|107
+Uhřice|Blansko|211
+Svésedlice|Olomouc|263
+Brandov|Most|113
+Smolotely|Příbram|71
+Kotopeky|Beroun|55
+Dobšín|Mladá Boleslav|75
+Ublo|Zlín|318
+Vinařice|Mladá Boleslav|60
+Mladé Bříště|Pelhřimov|106
+Nová Telib|Mladá Boleslav|66
+Čížov|Jihlava|137
+Dolany|Kladno|25
+Vejvanovice|Chrudim|134
+Drahobuz|Litoměřice|67
+Šindelová|Sokolov|153
+Vrátkov|Kolín|48
+Roprachtice|Semily|122
+Osečnice|Rychnov nad Kněžnou|162
+Přestavlky|Litoměřice|49
+Podbřežice|Vyškov|234
+Budětice|Klatovy|125
+Bojiště|Havlíčkův Brod|92
+Láz|Třebíč|182
+Blažim|Louny|76
+Banín|Svitavy|193
+Výsluní|Chomutov|108
+Tvorovice|Prostějov|265
+Dřevěnice|Jičín|101
+Nižní Lhoty|Frýdek-Místek|381
+Rabyně|Benešov|50
+Evaň|Litoměřice|65
+Bohdalovice|Český Krumlov|185
+Kornatice|Rokycany|92
+Hlohová|Domažlice|134
+Vranovská Ves|Znojmo|191
+Seninka|Vsetín|332
+Žampach|Ústí nad Orlicí|170
+Dolce|Plzeň-jih|116
+Nevřeň|Plzeň-sever|105
+Milčice|Nymburk|51
+Hradec|Havlíčkův Brod|94
+Bantice|Znojmo|230
+Horní Kounice|Znojmo|209
+Litochovice|Strakonice|128
+Bohuňov|Žďár nad Sázavou|181
+Svatý Jiří|Ústí nad Orlicí|154
+Slatina|Litoměřice|64
+Sobčice|Jičín|108
+Krahulov|Třebíč|160
+Vysoká Srbská|Náchod|166
+Plešnice|Plzeň-sever|119
+Petrovice|Hradec Králové|113
+Čížkrajice|České Budějovice|173
+Vápenný Podol|Chrudim|124
+Malé Přítočno|Kladno|24
+Svojkov|Česká Lípa|111
+Staré Sedlo|Tachov|151
+Třebnouševes|Jičín|135
+Hlinná|Litoměřice|74
+Zlukov|Tábor|119
+Dolany|Plzeň-sever|95
+Butoves|Jičín|99
+Klokočná|Praha-východ|34
+Konojedy|Praha-východ|46
+Jesenec|Prostějov|217
+Okrouhlička|Havlíčkův Brod|123
+Předmíř|Strakonice|96
+Barchov|Hradec Králové|99
+Všenice|Rokycany|81
+Blevice|Kladno|26
+Lety|Písek|78
+Jívoví|Žďár nad Sázavou|167
+Markvartice|Třebíč|161
+Žíšov|Tábor|122
+Hrazany|Písek|98
+Milíkov|Cheb|163
+Výkleky|Přerov|270
+Chvalkovice|Vyškov|257
+Kladruby|Benešov|65
+Svojšice|Pardubice|113
+Buková|Prostějov|249
+Vítonice|Znojmo|225
+Újezd u Černé Hory|Blansko|217
+Libež|Benešov|61
+Pětihosty|Praha-východ|35
+Řepeč|Tábor|106
+Kopřivná|Šumperk|213
+Bílý Kámen|Jihlava|123
+Újezd|Žďár nad Sázavou|152
+Bělá|Semily|117
+Kroučová|Rakovník|54
+Hlavečník|Pardubice|88
+Mečichov|Strakonice|124
+Kbel|Plzeň-jih|124
+Nemanice|Domažlice|169
+Třebětice|Kroměříž|282
+Dolánky nad Ohří|Litoměřice|55
+Horní Dubňany|Znojmo|202
+Branná|Šumperk|222
+Žumberk|Chrudim|141
+Turovec|Tábor|102
+Horní Lapač|Kroměříž|290
+Panoší Újezd|Rakovník|74
+Chotiměř|Litoměřice|72
+Peřimov|Semily|121
+Dražíč|České Budějovice|119
+Putimov|Pelhřimov|120
+Obory|Příbram|64
+Otradov|Chrudim|159
+Hradčany|Nymburk|70
+Býčkovice|Litoměřice|76
+Heřmanice|Liberec|129
+Vlkov|Žďár nad Sázavou|180
+Boreč|Mladá Boleslav|59
+Dolní Bezděkov|Chrudim|135
+Otinoves|Prostějov|260
+Nezabylice|Chomutov|85
+Řetůvka|Ústí nad Orlicí|170
+Žerůtky|Znojmo|198
+Borová Lada|Prachatice|156
+Úpohlavy|Litoměřice|68
+Dubčany|Olomouc|234
+Sytno|Tachov|131
+Pavlovice u Kojetína|Prostějov|258
+Ludvíkov|Bruntál|278
+Chabeřice|Kutná Hora|76
+Záblatí|Žďár nad Sázavou|169
+Březí nad Oslavou|Žďár nad Sázavou|154
+Branžež|Mladá Boleslav|76
+Velká Buková|Rakovník|63
+Bohdalec|Žďár nad Sázavou|167
+Třebsko|Příbram|70
+Ctidružice|Znojmo|187
+Nové Dvory|Příbram|40
+Býkovice|Blansko|213
+Mutěnice|Strakonice|116
+Chlum|Česká Lípa|77
+Bílá|Frýdek-Místek|383
+Pavlovice|Benešov|66
+Skořice|Rokycany|93
+Dětkovice|Vyškov|251
+Střevač|Jičín|89
+Honezovice|Plzeň-jih|134
+Horní Bukovina|Mladá Boleslav|79
+Krásněves|Žďár nad Sázavou|158
+Zdislava|Liberec|128
+Srbská Kamenice|Děčín|107
+Lesní Hluboké|Brno-venkov|180
+Myslinka|Plzeň-sever|114
+Pláně|Plzeň-sever|106
+Královice|Kladno|39
+Malá Losenice|Žďár nad Sázavou|144
+Pavlínov|Žďár nad Sázavou|152
+Katov|Brno-venkov|184
+Kamenná Lhota|Havlíčkův Brod|93
+Vyšehoří|Šumperk|216
+Hulice|Benešov|71
+Borek|Pardubice|119
+Měrotín|Olomouc|226
+Radvanec|Česká Lípa|103
+Vidice|Kutná Hora|82
+Petrovice|Rakovník|73
+Branišov|České Budějovice|156
+Třesovice|Hradec Králové|111
+Třibřichy|Chrudim|128
+Medový Újezd|Rokycany|69
+Lidmaň|Pelhřimov|132
+Újezd u Rosic|Brno-venkov|181
+Orličky|Ústí nad Orlicí|193
+Mostek|Ústí nad Orlicí|156
+Vižina|Beroun|41
+Jestřabí|Zlín|338
+Zderaz|Chrudim|159
+Sedlice|Příbram|74
+Radvanice|Přerov|301
+Narysov|Příbram|72
+Jinošov|Třebíč|179
+Žabovřesky nad Ohří|Litoměřice|58
+Žernovník|Blansko|211
+Jeřišno|Havlíčkův Brod|119
+Vratěnín|Znojmo|198
+Roupov|Plzeň-jih|118
+Senec|Rakovník|69
+Semtěš|Kutná Hora|100
+Osečany|Příbram|73
+Libkova Voda|Pelhřimov|125
+Kokašice|Tachov|149
+Jeviněves|Mělník|39
+Lhota pod Hořičkami|Náchod|141
+Smetanova Lhota|Písek|86
+Divec|Hradec Králové|124
+Hrobice|Pardubice|109
+Mrlínek|Kroměříž|303
+Lupenice|Rychnov nad Kněžnou|150
+Šarovy|Zlín|306
+Chrášťovice|Strakonice|115
+Přeštěnice|Písek|106
+Chudeřice|Hradec Králové|90
+Pamětice|Blansko|214
+Trpísty|Tachov|142
+Bystré|Rychnov nad Kněžnou|158
+Sazomín|Žďár nad Sázavou|164
+Bušanovice|Prachatice|132
+Rouské|Přerov|312
+Měšín|Jihlava|131
+Příbraz|Jindřichův Hradec|152
+Rohatsko|Mladá Boleslav|71
+Srní|Klatovy|155
+Podlesí|Ústí nad Orlicí|157
+Zbožíčko|Nymburk|54
+Sirákov|Žďár nad Sázavou|143
+Podhořany u Ronova|Chrudim|101
+Těšovice|Sokolov|144
+Soutice|Benešov|68
+Pošná|Pelhřimov|111
+Kněžnice|Jičín|92
+Točník|Beroun|53
+Licibořice|Chrudim|140
+Skalka|Prostějov|264
+Siřejovice|Litoměřice|64
+Vystrkov|Pelhřimov|102
+Řásná|Jihlava|148
+Kámen|Pelhřimov|115
+Mutěnín|Domažlice|167
+Špičky|Přerov|329
+Blažkov|Žďár nad Sázavou|180
+Všechovice|Brno-venkov|210
+Dalovice|Mladá Boleslav|61
+Liblín|Rokycany|87
+Svatoslav|Třebíč|159
+Míčov-Sušice|Chrudim|108
+Vilémovice|Havlíčkův Brod|95
+Obědkovice|Prostějov|269
+Kozlov|Olomouc|273
+Hvozdec|Beroun|60
+Strakov|Svitavy|164
+Dolní Novosedly|Písek|115
+Běchary|Jičín|86
+Rohoznice|Pardubice|100
+Vinaře|Kutná Hora|99
+Chlustina|Beroun|49
+Plužná|Mladá Boleslav|74
+Korozluky|Most|78
+Hudčice|Příbram|80
+Kurovice|Kroměříž|282
+Kunratice|Děčín|105
+Včelnička|Pelhřimov|138
+Velenov|Blansko|241
+Boháňka|Jičín|130
+Nezbavětice|Plzeň-město|97
+Uhřice|Vyškov|248
+Mikuleč|Svitavy|171
+Krsy|Plzeň-sever|127
+Samšina|Jičín|82
+Újezdec|Uherské Hradiště|270
+Toužetín|Louny|53
+Žabonosy|Kolín|58
+Vysoká|Havlíčkův Brod|132
+Myštice|Strakonice|89
+Horní Poříčí|Blansko|206
+Hvozd|Plzeň-sever|115
+Nová Sídla|Svitavy|154
+Horní Břečkov|Znojmo|201
+Stašov|Svitavy|188
+Pšovlky|Rakovník|71
+Vinec|Mladá Boleslav|59
+Zdelov|Rychnov nad Kněžnou|139
+Prostřední Poříčí|Blansko|209
+Bražec|Karlovy Vary|114
+Předenice|Plzeň-jih|104
+Nová Ves|Třebíč|160
+Níhov|Brno-venkov|186
+Zachrašťany|Hradec Králové|90
+Komárno|Kroměříž|310
+Chotýčany|České Budějovice|142
+Ledce|Brno-venkov|218
+Čermná|Domažlice|130
+Petrovice|Ústí nad Orlicí|184
+Koválovice-Osíčany|Prostějov|254
+Králova Lhota|Rychnov nad Kněžnou|133
+Staňkovice|Kutná Hora|65
+Horní Radouň|Jindřichův Hradec|145
+Hořešovice|Kladno|47
+Panenská Rozsíčka|Jihlava|153
+Ctětín|Chrudim|146
+Barchovice|Kolín|54
+Sobkovice|Ústí nad Orlicí|186
+Mišovice|Písek|84
+Jaroslav|Pardubice|134
+Líšný|Jablonec nad Nisou|96
+Křižovatka|Cheb|185
+Velká Chyška|Pelhřimov|101
+Tuhaň|Česká Lípa|71
+Poděšín|Žďár nad Sázavou|142
+Zvíkov|České Budějovice|157
+Brumov|Brno-venkov|213
+Dolní Nětčice|Přerov|310
+Lipová|Přerov|303
+Vlačice|Kutná Hora|94
+Horní Skrýchov|Jindřichův Hradec|140
+Veletov|Kolín|80
+Hlásnice|Olomouc|252
+Jezdovice|Jihlava|142
+Kobylice|Hradec Králové|100
+Rybníček|Vyškov|246
+Sedlec|Mladá Boleslav|47
+Lobendava|Děčín|154
+Hartmanice|Svitavy|192
+Karolín|Kroměříž|281
+Ústrašín|Pelhřimov|124
+Lesná|Znojmo|198
+Šubířov|Prostějov|216
+Dobelice|Znojmo|211
+Vyšehněvice|Pardubice|92
+Staré Smrkovice|Jičín|106
+Hruška|Prostějov|263
+Biskupice-Pulkov|Třebíč|212
+Příštpo|Třebíč|183
+Klokočí|Přerov|317
+Líšná|Přerov|294
+Slavětín nad Metují|Náchod|142
+Dobšice|Nymburk|70
+Lukov|Znojmo|203
+Dražůvky|Hodonín|248
+Perálec|Chrudim|156
+Pokřikov|Chrudim|159
+Rozstání|Svitavy|196
+Třebosice|Pardubice|125
+Kuks|Trutnov|136
+Březnice|Tábor|129
+Janov|Bruntál|273
+Planá|České Budějovice|154
+Dlouhé|Žďár nad Sázavou|176
+Kuničky|Blansko|232
+Velký Vřešťov|Trutnov|130
+Tučapy|Uherské Hradiště|275
+Koněprusy|Beroun|40
+Smilkov|Benešov|71
+Benešovice|Tachov|136
+Boží Dar|Karlovy Vary|137
+Bílence|Chomutov|88
+Cebiv|Tachov|142
+Choťovice|Kolín|73
+Dolní Dvůr|Trutnov|135
+Chraštice|Příbram|70
+Loza|Plzeň-sever|115
+Miloňovice|Strakonice|120
+Vísky|Blansko|211
+Horní Kamenice|Plzeň-jih|130
+Lesonice|Znojmo|220
+Okrouhlá|Cheb|170
+Vojtanov|Cheb|180
+Kalek|Chomutov|120
+Gruna|Svitavy|198
+Chrášťany|Benešov|55
+Světlá|Blansko|215
+Bučina|Ústí nad Orlicí|152
+Doubravice|Strakonice|111
+Kámen|Děčín|119
+Želechovice|Olomouc|233
+Valšov|Bruntál|280
+Brod nad Tichou|Tachov|155
+Val|Tábor|126
+Podmokly|Rokycany|80
+Obruby|Mladá Boleslav|71
+Nové Sady|Žďár nad Sázavou|172
+Kelčany|Hodonín|263
+Prasklice|Kroměříž|257
+Svatoňovice|Opava|285
+Žďár|Písek|118
+Nišovice|Strakonice|126
+Ouběnice|Příbram|51
+Netřebice|Nymburk|66
+Paseky nad Jizerou|Semily|124
+Radětice|Tábor|118
+Horní Újezd|Třebíč|175
+Alojzov|Prostějov|266
+Zahrádky|Jindřichův Hradec|147
+Jestřabí v Krkonoších|Semily|132
+Bedřichov|Blansko|215
+Týček|Rokycany|63
+Vejvanov|Rokycany|74
+Norberčany|Olomouc|274
+Řendějov|Kutná Hora|78
+Mnichov|Strakonice|122
+Záborná|Jihlava|137
+Křídlůvky|Znojmo|266
+Podbrdy|Beroun|40
+Malé Březno|Most|91
+Roblín|Praha-západ|25
+Hatín|Jindřichův Hradec|141
+Střížovice|Kroměříž|278
+Hrčava|Frýdek-Místek|429
+Dlouhopolsko|Nymburk|72
+Borkovice|Tábor|129
+Podůlší|Jičín|93
+Oucmanice|Ústí nad Orlicí|158
+Bříšťany|Jičín|116
+Zborov|Šumperk|210
+Hřebečníky|Rakovník|73
+Říkov|Náchod|139
+Horní Kozolupy|Tachov|143
+Přestavlky|Přerov|284
+Buková|Plzeň-jih|125
+Bykoš|Beroun|45
+Hurtova Lhota|Havlíčkův Brod|118
+Kojatice|Třebíč|186
+Hřensko|Děčín|127
+Bohatice|Česká Lípa|102
+Pacetluky|Kroměříž|288
+Rovná|Strakonice|109
+Dobrkovice|Zlín|314
+Drahobudice|Kolín|59
+Češov|Jičín|93
+Hostovlice|Kutná Hora|99
+Sádek|Příbram|66
+Chudíř|Mladá Boleslav|59
+Sedlec|Třebíč|193
+Rašov|Brno-venkov|209
+Turovice|Přerov|296
+Dasnice|Sokolov|158
+Deštnice|Louny|72
+Vršovice|Louny|63
+Bukovina nad Labem|Pardubice|113
+Rudimov|Zlín|331
+Vršce|Jičín|90
+Vyžice|Chrudim|108
+Jitkov|Havlíčkův Brod|137
+Koroužné|Žďár nad Sázavou|197
+Obrubce|Mladá Boleslav|69
+Zadní Chodov|Tachov|166
+Suchá|Jihlava|142
+Smolné Pece|Karlovy Vary|141
+Žákovice|Přerov|307
+Děkov|Rakovník|70
+Tatiná|Plzeň-sever|108
+Mezilesí|Náchod|154
+Oldřichov|Tábor|80
+Javorník|Ústí nad Orlicí|151
+Žlunice|Jičín|92
+Moravice|Opava|295
+Bobrůvka|Žďár nad Sázavou|173
+Dolní Krupá|Mladá Boleslav|81
+Dzbel|Prostějov|216
+Nová Ves|Rychnov nad Kněžnou|132
+Milíře|Tachov|165
+Mlékosrby|Hradec Králové|90
+Martínkov|Třebíč|170
+Vážany|Blansko|217
+Ktová|Semily|98
+Jeníkovice|Pardubice|111
+Vlkančice|Praha-východ|53
+Poděvousy|Domažlice|129
+Předslavice|Strakonice|130
+Unín|Brno-venkov|204
+Chříč|Plzeň-sever|87
+Vinařice|Louny|62
+Pavlov|Kladno|22
+Zálší|Tábor|127
+Třebíz|Kladno|48
+Brzice|Náchod|143
+Kšice|Tachov|138
+Lískovice|Jičín|108
+Pochvalov|Rakovník|57
+Ledečko|Kutná Hora|58
+Cerekvička-Rosice|Jihlava|138
+Číhalín|Třebíč|157
+Čejkovice|Znojmo|253
+Slatina|Znojmo|193
+Čilec|Nymburk|55
+Chlum|Plzeň-jih|103
+Prostiboř|Tachov|142
+Lažany|Liberec|86
+Křelovice|Plzeň-sever|122
+Lipovec|Chrudim|103
+Miřetice|Benešov|72
+Rejštejn|Klatovy|146
+Zálší|Ústí nad Orlicí|151
+Černěves|Litoměřice|54
+Bohaté Málkovice|Vyškov|243
+Kružberk|Opava|290
+Chrastavec|Svitavy|199
+Raná|Louny|69
+Příkrý|Semily|113
+Heroltice|Brno-venkov|195
+Sklené nad Oslavou|Žďár nad Sázavou|172
+Počítky|Žďár nad Sázavou|164
+Žim|Teplice|77
+Tvrdkov|Bruntál|243
+Veselá|Semily|103
+Kounov|Rychnov nad Kněžnou|160
+Stříbrné Hory|Havlíčkův Brod|132
+Tchořovice|Strakonice|96
+Bousov|Chrudim|103
+Sovětice|Hradec Králové|123
+Sklené|Svitavy|188
+Křeč|Pelhřimov|109
+Věžná|Žďár nad Sázavou|186
+Klášterská Lhota|Trutnov|126
+Bílsko|Olomouc|235
+Odrava|Cheb|162
+Skočice|Strakonice|123
+Jezdkovice|Opava|298
+Radíč|Příbram|60
+Stříbrnice|Přerov|260
+Kvítkov|Česká Lípa|89
+Starý Vestec|Nymburk|38
+Rudolec|Žďár nad Sázavou|144
+Kraselov|Strakonice|122
+Olešnice|Semily|85
+Libědice|Chomutov|97
+Raková|Rokycany|85
+Velký Ratmírov|Jindřichův Hradec|136
+Újezd u Sezemic|Pardubice|118
+Bezděkov|Havlíčkův Brod|129
+Zachotín|Pelhřimov|113
+Polerady|Most|78
+Žernov|Semily|100
+Červené Poříčí|Klatovy|119
+Hrušov|Mladá Boleslav|51
+Světlík|Český Krumlov|189
+Vlastec|Písek|106
+Štíhlice|Praha-východ|36
+Syřenov|Semily|101
+Košátky|Mladá Boleslav|47
+Hřibojedy|Trutnov|135
+Újezd u Svatého Kříže|Rokycany|79
+Velký Malahov|Domažlice|140
+Nový Poddvorov|Hodonín|267
+Osek|Jičín|76
+Kbelnice|Jičín|91
+Nepomuk|Příbram|76
+Očelice|Rychnov nad Kněžnou|139
+Žeretice|Jičín|97
+Jílové u Držkova|Jablonec nad Nisou|108
+Kacanovy|Semily|87
+Jihlávka|Jihlava|143
+Kladno|Chrudim|163
+Horní Nětčice|Přerov|310
+Dobrčice|Přerov|286
+Dobročkovice|Vyškov|249
+Police|Šumperk|221
+Nítkovice|Kroměříž|256
+Újezd u Přelouče|Pardubice|88
+Přílepy|Rakovník|68
+Heřmanov|Žďár nad Sázavou|170
+Rohozec|Brno-venkov|203
+Horka u Staré Paky|Semily|114
+Zbraslavec|Blansko|220
+Šimanov|Jihlava|120
+Lešetice|Příbram|65
+Chlumětín|Žďár nad Sázavou|167
+Pohorská Ves|Český Krumlov|197
+Přelovice|Pardubice|100
+Chvalnov-Lísky|Kroměříž|257
+Karlovice|Zlín|302
+Vortová|Chrudim|165
+Mazelov|České Budějovice|137
+Řimovice|Benešov|70
+Číměř|Třebíč|183
+Hůrky|Rokycany|75
+Ždánice|Žďár nad Sázavou|185
+Kšely|Kolín|49
+Rodinov|Pelhřimov|140
+Chářovice|Benešov|47
+Starý Šachov|Děčín|92
+Starý Petřín|Znojmo|206
+Lopeník|Uherské Hradiště|310
+Horní Řasnice|Liberec|140
+Bradlecká Lhota|Semily|98
+Onšov|Pelhřimov|89
+Kozlov|Havlíčkův Brod|93
+Bělušice|Most|74
+Květinov|Havlíčkův Brod|115
+Zámrsky|Přerov|330
+Časy|Pardubice|121
+Drážov|Strakonice|134
+Nový Kramolín|Domažlice|158
+Žerotín|Louny|52
+Přestavlky|Plzeň-jih|114
+Sedliště|Svitavy|157
+Dunajovice|Jindřichův Hradec|142
+Mlékojedy|Litoměřice|67
+Lhotka|Žďár nad Sázavou|166
+Prádlo|Plzeň-jih|115
+Zajíčkov|Pelhřimov|124
+Krasonice|Jihlava|167
+Křišťanovice|Bruntál|276
+Veselá|Pelhřimov|131
+Zubrnice|Ústí nad Labem|80
+Hlinsko|Přerov|303
+Labská Stráň|Děčín|125
+Nákří|České Budějovice|143
+Paběnice|Kutná Hora|95
+Habrovany|Ústí nad Labem|82
+Bezkov|Znojmo|205
+Skvrňov|Kolín|66
+Hamry|Chrudim|162
+Janská|Děčín|104
+Rakovice|Písek|84
+Brloh|Pardubice|107
+Drhovice|Tábor|100
+Bílčice|Bruntál|279
+Semněvice|Domažlice|146
+Dalešice|Jablonec nad Nisou|103
+Vrchy|Nový Jičín|351
+Ostrovánky|Hodonín|255
+Obytce|Klatovy|138
+Bílkovice|Benešov|60
+Sukorady|Jičín|106
+Radkov|Jihlava|166
+Kamenná|Třebíč|171
+Milínov|Plzeň-jih|99
+Buřenice|Pelhřimov|98
+Sulislav|Tachov|134
+Křižínkov|Brno-venkov|183
+Nevcehle|Jihlava|152
+Bělá|Havlíčkův Brod|86
+Poštovice|Kladno|49
+Číchov|Třebíč|155
+Budeč|Jindřichův Hradec|171
+Bartošovice v Orlických horách|Rychnov nad Kněžnou|178
+Bernartice|Benešov|79
+Chrást|Příbram|73
+Stráž|Domažlice|156
+Strážné|Trutnov|136
+Svárov|Uherské Hradiště|314
+Dráchov|Tábor|116
+Veselíčko|Písek|108
+Sedlečko u Soběslavě|Tábor|112
+Michalovice|Havlíčkův Brod|117
+Zbilidy|Jihlava|123
+Komárov|Olomouc|240
+Skašov|Plzeň-jih|122
+Hlavice|Liberec|89
+Olbramice|Olomouc|244
+Volanice|Jičín|95
+Číhaň|Klatovy|145
+Tachov|Česká Lípa|91
+Mnichovice|Benešov|77
+Jinín|Strakonice|120
+Pařezov|Domažlice|155
+Roseč|Jindřichův Hradec|134
+Morašice|Znojmo|219
+Borovy|Plzeň-jih|117
+Slavětice|Třebíč|202
+Záluží|Litoměřice|56
+Kašnice|Břeclav|237
+Kočov|Tachov|153
+Kasalice|Pardubice|97
+Borovnička|Trutnov|121
+Borová|Náchod|163
+Bošilec|České Budějovice|127
+Chrudichromy|Blansko|213
+Stožec|Prachatice|171
+Střížov|České Budějovice|161
+Jarov|Plzeň-jih|113
+Lipovice|Prachatice|137
+Trusnov|Pardubice|138
+Choteč|Jičín|104
+Lhotka u Litultovic|Opava|299
+Lejšovka|Hradec Králové|129
+Máslojedy|Hradec Králové|122
+Stojice|Pardubice|113
+Miřejovice|Litoměřice|71
+Rataje|Tábor|116
+Páleč|Kladno|46
+Bašnice|Jičín|108
+Mnichov|Domažlice|157
+Velké Hydčice|Klatovy|118
+Spáňov|Domažlice|149
+Tisem|Benešov|56
+Sychrov|Liberec|89
+Křenice|Klatovy|127
+Pěčice|Mladá Boleslav|61
+Seletice|Nymburk|66
+Kotenčice|Příbram|54
+Blazice|Kroměříž|305
+Lanžov|Trutnov|133
+Odrovice|Brno-venkov|231
+Okrouhlá Radouň|Jindřichův Hradec|148
+Zvěrkovice|Třebíč|183
+Ústí|Jihlava|112
+Zlatá Olešnice|Trutnov|165
+Šišma|Přerov|301
+Vlachova Lhota|Zlín|329
+Kobylnice|Kutná Hora|88
+Káranice|Hradec Králové|91
+Kbel|Kolín|75
+Nýrov|Blansko|210
+Babice|Třebíč|173
+Malá Roudka|Blansko|213
+Deštná|Blansko|205
+Ježovy|Klatovy|126
+Nepoměřice|Kutná Hora|81
+Bukovina u Čisté|Semily|118
+Lhůta|Plzeň-město|87
+Grešlové Mýto|Znojmo|186
+Hejnice|Ústí nad Orlicí|169
+Šárovcova Lhota|Jičín|110
+Kamýk|Litoměřice|75
+Hostětín|Uherské Hradiště|315
+Loučka|Olomouc|235
+Klášter|Plzeň-jih|117
+Podhradí|Cheb|195
+Cholenice|Jičín|86
+Hradiště|Plzeň-jih|98
+Boudy|Písek|87
+Netunice|Plzeň-jih|102
+Píšťany|Litoměřice|71
+Bransouze|Třebíč|152
+Hluboké|Třebíč|181
+Znětínek|Žďár nad Sázavou|152
+Březí|Žďár nad Sázavou|174
+Samopše|Kutná Hora|66
+Heřmaň|České Budějovice|158
+Okřesaneč|Kutná Hora|101
+Polní Voděrady|Kolín|66
+Zářecká Lhota|Ústí nad Orlicí|153
+Milý|Rakovník|56
+Lazsko|Příbram|67
+Tichonice|Benešov|64
+Bílichov|Kladno|50
+Komorovice|Pelhřimov|104
+Vysoká Libyně|Plzeň-sever|89
+Babice|Hradec Králové|98
+Křepenice|Příbram|54
+Bohostice|Příbram|73
+Staré Heřminovy|Bruntál|292
+Loužnice|Jablonec nad Nisou|106
+Skomelno|Rokycany|72
+Mukařov|Mladá Boleslav|82
+Pernštejnské Jestřabí|Brno-venkov|202
+Stránka|Mělník|67
+Čepřovice|Strakonice|131
+Žitovlice|Nymburk|71
+Truskovice|Strakonice|133
+Vrbičany|Kladno|49
+Nezdice|Plzeň-jih|117
+Líté|Plzeň-sever|119
+Mikulovice|Třebíč|173
+Krokočín|Třebíč|177
+Jakubovice|Šumperk|212
+Želenice|Kladno|34
+Braníškov|Brno-venkov|190
+Lančov|Znojmo|203
+Občov|Příbram|58
+Sedloňov|Rychnov nad Kněžnou|163
+Dvakačovice|Chrudim|132
+Mikulov|Teplice|104
+Pec|Domažlice|161
+Měcholupy|Plzeň-jih|113
+Podveky|Kutná Hora|63
+Břežany|Klatovy|121
+Kunice|Blansko|222
+Hranice|České Budějovice|168
+Hrdibořice|Prostějov|272
+Klokočí|Semily|95
+Dvorce|Jihlava|137
+Malčín|Havlíčkův Brod|109
+Mastník|Třebíč|166
+Přísečná|Český Krumlov|171
+Velenice|Nymburk|72
+Pětipsy|Chomutov|97
+Bílsko|Strakonice|126
+Roudno|Bruntál|281
+Příčina|Rakovník|71
+Hlinka|Bruntál|290
+Vokov|Pelhřimov|121
+Zichovec|Kladno|49
+Křtěnov|Blansko|207
+Drahotín|Domažlice|157
+Věžky|Přerov|287
+Borovany|Písek|115
+Vranov|Tachov|133
+Velký Rybník|Pelhřimov|107
+Ptenín|Plzeň-jih|124
+Lišnice|Most|80
+Hraběšice|Šumperk|245
+Loukov|Mladá Boleslav|79
+Slavětín|Olomouc|230
+Dešná|Zlín|309
+Vrbice|Karlovy Vary|96
+Lazinov|Blansko|213
+Bratřínov|Praha-západ|35
+Ratiboř|Jindřichův Hradec|132
+Nová Ves|Sokolov|134
+Chmelík|Svitavy|173
+Sedlec|Litoměřice|71
+Vrbno nad Lesy|Louny|53
+Šlapanice|Kladno|51
+Vysoké|Žďár nad Sázavou|163
+Běleč|Brno-venkov|208
+Chleny|Rychnov nad Kněžnou|151
+Líšná|Rokycany|58
+Orlické Záhoří|Rychnov nad Kněžnou|183
+Podmoky|Nymburk|71
+Radošovice|České Budějovice|146
+Senice|Nymburk|67
+Trnávka|Pardubice|89
+Bohdašín|Rychnov nad Kněžnou|156
+Chotiněves|Litoměřice|66
+Moraveč|Pelhřimov|128
+Svatý Jan pod Skalou|Beroun|32
+Chýšť|Pardubice|87
+Unčín|Žďár nad Sázavou|192
+Opatov|Jihlava|126
+Kladeruby nad Oslavou|Třebíč|194
+Vícenice|Třebíč|176
+Radíkovice|Hradec Králové|105
+Olšany|Klatovy|118
+Březsko|Prostějov|222
+Libecina|Ústí nad Orlicí|153
+Cetechovice|Kroměříž|260
+Ochoz|Prostějov|223
+Myštěves|Hradec Králové|102
+Přívětice|Rokycany|76
+Polná na Šumavě|Český Krumlov|197
+Byzhradec|Rychnov nad Kněžnou|153
+Mysliboř|Jihlava|157
+Šedivec|Ústí nad Orlicí|180
+Radkova Lhota|Přerov|300
+Chlum|Strakonice|93
+Okřínek|Nymburk|65
+Staňkov|Jindřichův Hradec|162
+Skryje|Havlíčkův Brod|102
+Vilantice|Trutnov|134
+Dobrá Voda|Pelhřimov|127
+Matějov|Žďár nad Sázavou|149
+Zvíkovské Podhradí|Písek|99
+Velká Lečice|Příbram|40
+Jivina|Beroun|62
+Přestavlky|Chrudim|143
+Tulešice|Znojmo|205
+Našiměřice|Znojmo|239
+Bačice|Třebíč|206
+Přibyslav|Náchod|154
+Hořice|Pelhřimov|86
+Hynčina|Šumperk|207
+Kosořín|Ústí nad Orlicí|152
+Plchov|Kladno|45
+Cep|Jindřichův Hradec|155
+Nezamyslice|Klatovy|132
+Loučná pod Klínovcem|Chomutov|130
+Vernířovice|Šumperk|252
+Strenice|Mladá Boleslav|61
+Trubská|Beroun|40
+Bartoušov|Havlíčkův Brod|127
+Nevolice|Domažlice|156
+Králova Lhota|Písek|83
+Podolí|Přerov|295
+Bořenovice|Kroměříž|289
+Dudín|Jihlava|113
+Velký Valtinov|Česká Lípa|110
+Štěchovice|Strakonice|125
+Podhradí|Zlín|321
+Nevratice|Jičín|107
+Zvíkovec|Rokycany|80
+Milíčovice|Znojmo|199
+Čerňovice|Plzeň-sever|119
+Jersín|Jihlava|142
+Písečné|Žďár nad Sázavou|187
+Třebom|Opava|400
+Nová Ves u Mladé Vožice|Tábor|81
+Kanice|Domažlice|137
+Chroustov|Nymburk|87
+Pesvice|Chomutov|92
+Markvartice|Jihlava|158
+Benetice|Třebíč|160
+Častohostice|Třebíč|182
+Červený Hrádek|Jindřichův Hradec|165
+Arnolec|Jihlava|142
+Drachkov|Strakonice|119
+Kouty|Havlíčkův Brod|93
+Jinolice|Jičín|94
+Branov|Rakovník|59
+Nekvasovy|Plzeň-jih|127
+Ryjice|Ústí nad Labem|96
+Čikov|Třebíč|171
+Běleč|Tábor|91
+Vrbka|Kroměříž|280
+Němčovice|Rokycany|79
+Merboltice|Děčín|85
+Knínice|Jihlava|170
+Raková u Konice|Prostějov|226
+Ostrov u Bezdružic|Plzeň-sever|126
+Staré Hrady|Jičín|84
+Pasečnice|Domažlice|161
+Kozlov|Žďár nad Sázavou|162
+Nelešovice|Přerov|263
+Vrcovice|Písek|111
+Hartmanice|České Budějovice|130
+Horní Libochová|Žďár nad Sázavou|168
+Veliš|Jičín|93
+Okřešice|Třebíč|159
+Kuklík|Žďár nad Sázavou|178
+Kostníky|Třebíč|187
+Štěchov|Blansko|218
+Anenská Studánka|Ústí nad Orlicí|180
+Bořice|Chrudim|131
+Vohančice|Brno-venkov|193
+Lkáň|Litoměřice|75
+Čečelovice|Strakonice|113
+Vestec|Náchod|144
+Křekov|Zlín|331
+Litíč|Trutnov|132
+Čistěves|Hradec Králové|120
+Hradiště|Domažlice|139
+Maršov u Úpice|Trutnov|149
+Němčice|Mladá Boleslav|59
+Hodonín|Blansko|201
+Přední Výtoň|Český Krumlov|216
+Vápenice|Uherské Hradiště|317
+Červená Hora|Náchod|150
+Paseky|Písek|119
+Plandry|Jihlava|126
+Kněžičky|Nymburk|76
+Borovnice|Žďár nad Sázavou|179
+Hynčice|Náchod|182
+Vysoký Újezd|Benešov|44
+Karlín|Hodonín|252
+Ostašov|Třebíč|173
+Bukov|Žďár nad Sázavou|182
+Malíč|Litoměřice|72
+Keblov|Benešov|74
+Otmíče|Beroun|49
+Ostružná|Jeseník|226
+Bohdalín|Pelhřimov|141
+Nevid|Rokycany|88
+Domašín|Chomutov|114
+Jarošov|Svitavy|159
+Nadějov|Jihlava|137
+Nedvězí|Svitavy|190
+Krásná Ves|Mladá Boleslav|68
+Heřmánky|Nový Jičín|344
+Studené|Ústí nad Orlicí|186
+Jasenice|Třebíč|173
+Stáj|Jihlava|140
+Brada-Rybníček|Jičín|93
+Cekov|Rokycany|63
+Hluboká|Chrudim|153
+Církvice|Kolín|67
+Varvažov|Písek|95
+Čenkovice|Ústí nad Orlicí|195
+Bezuchov|Přerov|303
+Chotovice|Česká Lípa|98
+Lipinka|Olomouc|228
+Drnek|Kladno|43
+Vrbice|Nymburk|69
+Lipec|Kolín|79
+Vracovice|Znojmo|200
+Červená Lhota|Třebíč|155
+Kundratice|Žďár nad Sázavou|167
+Zdobnice|Rychnov nad Kněžnou|170
+Kamenná|Jihlava|127
+Běhařov|Klatovy|144
+Biskoupky|Brno-venkov|202
+Královec|Trutnov|176
+Bezděčí u Trnávky|Svitavy|204
+Rozseč|Jihlava|160
+Slavíkovice|Třebíč|185
+Křešín|Pelhřimov|90
+Hrádek|Hradec Králové|107
+Řídeč|Olomouc|241
+Běloky|Kladno|19
+Český Šternberk|Benešov|55
+Víska u Jevíčka|Svitavy|208
+Vidice|Domažlice|155
+Bojanovice|Znojmo|197
+Polní Chrčice|Kolín|70
+Červená Třemešná|Jičín|136
+Chyjice|Jičín|92
+Víska|Havlíčkův Brod|119
+Oponešice|Třebíč|179
+Trojovice|Chrudim|138
+Březské|Žďár nad Sázavou|184
+Slezské Pavlovice|Bruntál|291
+Meziříčí|Tábor|100
+Nové Lublice|Opava|292
+Radětice|Příbram|64
+Klíny|Most|112
+Rokytovec|Mladá Boleslav|63
+Dětřichov u Moravské Třebové|Svitavy|199
+Žítková|Uherské Hradiště|317
+Zelenecká Lhota|Jičín|80
+Soběšín|Kutná Hora|62
+Střemošice|Chrudim|146
+Mokré|Rychnov nad Kněžnou|142
+Kochánov|Havlíčkův Brod|121
+Budeč|Žďár nad Sázavou|154
+Pleše|Jindřichův Hradec|122
+Žeraviny|Hodonín|300
+Olešenka|Havlíčkův Brod|145
+Vitčice|Prostějov|261
+Terešov|Rokycany|72
+Svojek|Semily|115
+Ostrolovský Újezd|České Budějovice|164
+Lazníčky|Přerov|272
+Kučeř|Písek|103
+Ostrov|Chrudim|134
+Libníkovice|Hradec Králové|130
+Opatovice I|Kutná Hora|93
+Soběslavice|Liberec|85
+Velký Luh|Cheb|184
+Vlkov|Tábor|126
+Suchonice|Olomouc|262
+Vyškovec|Uherské Hradiště|320
+Křenovice|Písek|111
+Radčice|Jablonec nad Nisou|107
+Němčice|Prachatice|145
+Kubšice|Znojmo|235
+Uhřice|Kroměříž|260
+Krompach|Česká Lípa|121
+Skalka u Doks|Česká Lípa|80
+Hněvčeves|Hradec Králové|123
+Nosálov|Mělník|61
+Kostelecké Horky|Rychnov nad Kněžnou|145
+Ctiboř|Benešov|64
+Stradouň|Ústí nad Orlicí|137
+Kněževes|Blansko|199
+Zhoř|Tachov|135
+Liboměřice|Chrudim|141
+Libel|Rychnov nad Kněžnou|146
+Bednáreček|Jindřichův Hradec|156
+Kuřimské Jestřabí|Brno-venkov|187
+Bučí|Plzeň-sever|111
+Nový Dům|Rakovník|53
+Krhov|Třebíč|205
+Zábeštní Lhota|Přerov|302
+Břehov|České Budějovice|145
+Lom|Tábor|106
+Radotín|Přerov|306
+Býšovec|Žďár nad Sázavou|192
+Nebřehovice|Strakonice|118
+Chudoslavice|Litoměřice|78
+Boršov|Jihlava|128
+Kamberk|Benešov|86
+Všestudy|Chomutov|92
+Vrančice|Příbram|69
+Nesvačily|Beroun|49
+Nyklovice|Žďár nad Sázavou|193
+Meziříčko|Žďár nad Sázavou|148
+Janův Důl|Liberec|109
+Pálovice|Třebíč|183
+Hvozd|Rakovník|72
+Buzice|Strakonice|100
+Boskovštejn|Znojmo|191
+Koberovice|Pelhřimov|92
+Rozkoš|Znojmo|190
+Velenice|Česká Lípa|110
+Strašice|Strakonice|134
+Kacákova Lhota|Jičín|98
+Výžerky|Praha-východ|48
+Horní Rápotice|Pelhřimov|100
+Mokošín|Pardubice|105
+Pěčnov|Prachatice|142
+Kojetín|Havlíčkův Brod|132
+Velká Turná|Strakonice|109
+Hladov|Jihlava|152
+Výrovice|Znojmo|226
+Bukvice|Jičín|91
+Kunějovice|Plzeň-sever|113
+Lhánice|Třebíč|197
+Hajany|Strakonice|93
+Klučov|Třebíč|172
+Moldava|Teplice|114
+Hlohovčice|Domažlice|131
+Dražičky|Tábor|99
+Oseček|Nymburk|59
+Sejřek|Žďár nad Sázavou|189
+Libotov|Trutnov|137
+Honbice|Chrudim|140
+Hoslovice|Strakonice|132
+Jedousov|Pardubice|110
+Střelice|Znojmo|194
+Karlova Studánka|Bruntál|273
+Kněževes|Žďár nad Sázavou|159
+Radkov|Žďár nad Sázavou|175
+Michalovice|Litoměřice|71
+Daňkovice|Žďár nad Sázavou|182
+Ovesná Lhota|Havlíčkův Brod|102
+Míchov|Blansko|210
+Neratov|Pardubice|99
+Vračovice-Orlov|Ústí nad Orlicí|151
+Obora|Tachov|165
+Leštinka|Chrudim|155
+Vidonín|Žďár nad Sázavou|173
+Rejchartice|Šumperk|246
+Krchleby|Šumperk|217
+Černíky|Kolín|43
+Lipina|Olomouc|253
+Mezná|Pelhřimov|127
+Jestřebí|Náchod|151
+Tálín|Písek|116
+Chvalovice|Prachatice|147
+Kaliště|Jihlava|144
+Crhov|Blansko|203
+Rataje|Benešov|66
+Skopytce|Tábor|107
+Dražeň|Plzeň-sever|117
+Borušov|Svitavy|197
+Račice|Rakovník|60
+Radkov|Tábor|89
+Pucov|Třebíč|175
+Srby|Plzeň-jih|117
+Ondřejov|Pelhřimov|123
+Zhoř u Tábora|Tábor|103
+Svídnice|Rychnov nad Kněžnou|149
+Dobřeň|Mělník|66
+Žďárek|Liberec|90
+Příluka|Svitavy|157
+Kobylnice|Mladá Boleslav|70
+Mrzky|Kolín|34
+Čachotín|Havlíčkův Brod|125
+Radenice|Žďár nad Sázavou|171
+Malšín|Český Krumlov|197
+Poustka|Cheb|179
+Mirošov|Jihlava|138
+Lobeč|Mělník|59
+Býkov-Láryšov|Bruntál|297
+Bílé Poličany|Trutnov|134
+Kulířov|Blansko|245
+Dražovice|Klatovy|140
+Sudslava|Ústí nad Orlicí|161
+Dolní Žďár|Jindřichův Hradec|145
+Skalička|Brno-venkov|211
+Tetov|Pardubice|87
+Zahrádka|Plzeň-sever|115
+Stínava|Prostějov|280
+Hořany|Nymburk|48
+Hosty|České Budějovice|125
+Stupava|Uherské Hradiště|262
+Bačalky|Jičín|76
+Malá Lhota|Blansko|219
+Malá Vrbka|Hodonín|311
+Nemyslovice|Mladá Boleslav|53
+Lozice|Chrudim|144
+Pertoltice|Kutná Hora|79
+Mořinka|Beroun|30
+Bernardov|Kutná Hora|90
+Holštejn|Blansko|238
+Zběšičky|Písek|113
+Milonice|Blansko|216
+Vlastislav|Litoměřice|73
+Horušice|Kutná Hora|92
+Hojkov|Jihlava|131
+Čichalov|Karlovy Vary|100
+Stvolová|Blansko|200
+Medlice|Znojmo|213
+Chmelná|Benešov|73
+Trpišovice|Havlíčkův Brod|97
+Koruna|Svitavy|205
+Dlouhá Lhota|Tábor|105
+Krtov|Tábor|108
+Kryštofovy Hamry|Chomutov|123
+Kadolec|Žďár nad Sázavou|167
+Podivice|Vyškov|256
+Ostrov|Havlíčkův Brod|93
+Bezděkov pod Třemšínem|Příbram|78
+Chrbonín|Tábor|108
+Bratřice|Pelhřimov|100
+Černín|Znojmo|199
+Borovnice|České Budějovice|158
+Pustá Rybná|Svitavy|175
+Kozojedy|Jičín|92
+Lány u Dašic|Pardubice|127
+Krašlovice|Strakonice|126
+Doupovské Hradiště|Karlovy Vary|127
+Krhov|Blansko|228
+Třeštice|Jihlava|153
+Naloučany|Třebíč|176
+Kocelovice|Strakonice|91
+Věstín|Žďár nad Sázavou|199
+Pozďatín|Třebíč|176
+Podbořanský Rohozec|Louny|98
+Závist|Blansko|217
+Bezděkov|Rokycany|77
+Provodovice|Přerov|313
+Šestajovice|Náchod|138
+Věžovatá Pláně|Český Krumlov|176
+Tatrovice|Sokolov|144
+Břevnice|Havlíčkův Brod|128
+Grymov|Přerov|294
+Čímice|Klatovy|127
+Lhotky|Mladá Boleslav|68
+Horosedly|Písek|79
+Kyjov|Havlíčkův Brod|127
+Slatina|Svitavy|204
+Radošov|Třebíč|149
+Zdechovice|Hradec Králové|97
+Kuroslepy|Třebíč|190
+Jilem|Havlíčkův Brod|120
+Nahošovice|Přerov|297
+Labuty|Hodonín|266
+Rušinov|Havlíčkův Brod|125
+Husí Lhota|Mladá Boleslav|66
+Litošice|Pardubice|110
+Budčeves|Jičín|82
+Věžnice|Jihlava|137
+Strukov|Olomouc|239
+Kelníky|Zlín|311
+Babice|Prachatice|144
+Řečice|Pelhřimov|105
+Únětice|Plzeň-jih|106
+Podmolí|Znojmo|208
+Lišice|Hradec Králové|88
+Radhošť|Ústí nad Orlicí|139
+Modlíkov|Havlíčkův Brod|143
+Skryje|Rakovník|69
+Ostrov|Příbram|69
+Chotovice|Svitavy|160
+Ošelín|Tachov|147
+Týnišťko|Ústí nad Orlicí|137
+Neprobylice|Kladno|41
+Levín|Litoměřice|74
+Druhanov|Havlíčkův Brod|107
+Doubravička|Mladá Boleslav|58
+Dolní Lažany|Třebíč|176
+Tržek|Svitavy|155
+Chodovlice|Litoměřice|71
+Sirá|Rokycany|64
+Polom|Rychnov nad Kněžnou|165
+Kyjovice|Znojmo|227
+Kováň|Mladá Boleslav|61
+Služátky|Havlíčkův Brod|108
+Nová Ves|Žďár nad Sázavou|172
+Březejc|Žďár nad Sázavou|162
+Chlumek|Žďár nad Sázavou|150
+Šípy|Rakovník|80
+Malá Úpa|Trutnov|180
+Frahelž|Jindřichův Hradec|129
+Seč|Ústí nad Orlicí|159
+Korolupy|Znojmo|198
+Kaceřov|Plzeň-sever|90
+Hoštice|Kroměříž|265
+Radíkov|Přerov|325
+Radostín|Žďár nad Sázavou|153
+Lhotice|Třebíč|184
+Kuřimská Nová Ves|Brno-venkov|186
+Loučky|Semily|97
+Drahenice|Příbram|80
+Kostelní Vydří|Jindřichův Hradec|170
+Petrovice II|Kutná Hora|71
+Hodíškov|Žďár nad Sázavou|166
+Samšín|Pelhřimov|108
+Hejná|Klatovy|119
+Neuměř|Plzeň-jih|130
+Sulkovec|Žďár nad Sázavou|194
+Černiv|Litoměřice|61
+Vrbice|Jičín|99
+Úboč|Domažlice|140
+Tupadly|Mělník|57
+Klec|Jindřichův Hradec|135
+Bratříkovice|Opava|294
+Halámky|Jindřichův Hradec|165
+Mahouš|Prachatice|144
+Tetín|Jičín|113
+Vrbice|Rychnov nad Kněžnou|151
+Medonosy|Mělník|64
+Rokytňany|Jičín|74
+Kolešov|Rakovník|76
+Vodice|Tábor|115
+Skalka|Hodonín|267
+Třeboc|Rakovník|62
+Starkoč|Kutná Hora|99
+Zálesí|Znojmo|192
+Radkovice u Budče|Třebíč|173
+Podmokly|Klatovy|142
+Hostětice|Jihlava|162
+Osičky|Hradec Králové|99
+Všehrdy|Chomutov|87
+Lišany|Louny|73
+Vrátno|Mladá Boleslav|64
+Vilice|Tábor|87
+Kladruby|Rokycany|80
+Sulimov|Kroměříž|281
+České Petrovice|Ústí nad Orlicí|180
+Janov|Rakovník|66
+Sobíšky|Přerov|301
+Prášily|Klatovy|156
+Souňov|Kutná Hora|99
+Podůlšany|Pardubice|104
+Mladecko|Opava|291
+Slunečná|Česká Lípa|99
+Kladníky|Přerov|303
+Horní Těšice|Přerov|328
+Líšina|Plzeň-jih|124
+Kozly|Česká Lípa|86
+Prosíčka|Havlíčkův Brod|97
+Skřinářov|Žďár nad Sázavou|171
+Hlavatce|České Budějovice|138
+Skrýchov u Malšic|Tábor|105
+Malínky|Vyškov|251
+Měděnec|Chomutov|121
+Cetyně|Příbram|72
+Bochovice|Třebíč|155
+Zadní Zhořec|Žďár nad Sázavou|154
+Balkova Lhota|Tábor|90
+Strhaře|Brno-venkov|209
+Nová Ves|Domažlice|153
+Krásné|Chrudim|149
+Kadlín|Mělník|62
+Drahov|Tábor|124
+Kadov|Znojmo|215
+Střelice|Plzeň-jih|124
+Radhostice|Prachatice|140
+Věžnička|Jihlava|132
+Kadov|Žďár nad Sázavou|175
+Chlum|Třebíč|153
+Horky|Svitavy|154
+Křenovy|Domažlice|135
+Račice nad Trotinou|Hradec Králové|127
+Starosedlský Hrádek|Příbram|74
+Sudislav nad Orlicí|Ústí nad Orlicí|161
+Kopidlo|Plzeň-sever|101
+Osek|Písek|100
+Zdobín|Trutnov|141
+Javorník|Benešov|70
+Kovač|Jičín|104
+Křešín|Příbram|61
+Lužce|Beroun|29
+Radkovy|Přerov|299
+Slaník|Strakonice|111
+Vyklantice|Pelhřimov|97
+Hořenice|Náchod|132
+Přechovice|Strakonice|123
+Vlksice|Písek|95
+Vršovka|Náchod|150
+Ždánov|Domažlice|153
+Vlčatín|Třebíč|164
+Zábřezí-Řečice|Trutnov|143
+Chřenovice|Havlíčkův Brod|87
+Otěšice|Plzeň-jih|121
+Psáře|Benešov|61
+Rochov|Litoměřice|57
+Zástřizly|Kroměříž|257
+Újezd u Tišnova|Brno-venkov|183
+Hoštice|Strakonice|124
+Jarov|Plzeň-sever|104
+Ctiměřice|Mladá Boleslav|66
+Podmoky|Havlíčkův Brod|102
+Sedlice|Pelhřimov|103
+Račín|Žďár nad Sázavou|150
+Bohuslavice|Jihlava|161
+Milíčov|Jihlava|131
+Krakov|Rakovník|77
+Stradonice|Kladno|44
+Radostín|Havlíčkův Brod|129
+Hlubyně|Příbram|78
+Dědice|Třebíč|183
+Rybník|Domažlice|180
+Cerhonice|Písek|91
+Křižanovice u Vyškova|Vyškov|244
+Zbenice|Příbram|69
+Rozsíčka|Blansko|211
+Mokrosuky|Klatovy|156
+Hubenov|Jihlava|131
+Nasavrky|Ústí nad Orlicí|157
+Panské Dubenky|Jihlava|144
+Horní Heřmanice|Třebíč|157
+Hošťalovice|Chrudim|104
+Lčovice|Prachatice|132
+Zájezd|Kladno|23
+Bítov|Znojmo|197
+Věžná|Pelhřimov|116
+Přeborov|Písek|103
+Ovesné Kladruby|Cheb|142
+Skřipel|Beroun|57
+Mezilečí|Náchod|145
+Sněžné|Rychnov nad Kněžnou|159
+Žlebské Chvalovice|Chrudim|105
+Stará Voda|Hradec Králové|91
+Selmice|Pardubice|94
+Mirošov|Žďár nad Sázavou|177
+Hvozdec|České Budějovice|156
+Vševily|Příbram|81
+Černov|Pelhřimov|130
+Světce|Jindřichův Hradec|129
+Čížkov|Pelhřimov|123
+Černovice|Plzeň-jih|140
+Kněžice|Chrudim|105
+Hraničné Petrovice|Olomouc|261
+Korkyně|Příbram|46
+Tuřany|Cheb|161
+Slavošov|Kutná Hora|78
+Mažice|Tábor|125
+Březiny|Svitavy|178
+Polomí|Prostějov|235
+Strojetice|Benešov|77
+Pokojov|Žďár nad Sázavou|150
+Velké Janovice|Žďár nad Sázavou|190
+Újezdec|Mělník|32
+Loucká|Kladno|46
+Petrovice|Bruntál|270
+Šafov|Znojmo|211
+Dobšice|České Budějovice|141
+Lisov|Plzeň-jih|125
+Štipoklasy|Kutná Hora|87
+Stavenice|Šumperk|218
+Ohaveč|Jičín|87
+Pavlov|Havlíčkův Brod|96
+Bystrá|Pelhřimov|106
+Tašov|Ústí nad Labem|80
+Černvír|Brno-venkov|195
+Radostov|Hradec Králové|105
+Slavětín|Havlíčkův Brod|142
+Malé Výkleky|Pardubice|88
+Smrček|Chrudim|143
+Zahrádka|Třebíč|175
+Dlouhá Lhota|Blansko|210
+Kvítkovice|České Budějovice|155
+Rudná|Svitavy|201
+Dolní Libochová|Žďár nad Sázavou|171
+Kozly|Louny|74
+Všeradov|Chrudim|156
+Dyjice|Jihlava|163
+Úhlejov|Jičín|142
+Sedliště|Plzeň-jih|99
+Přešovice|Třebíč|212
+Menhartice|Třebíč|184
+Krasíkovice|Pelhřimov|114
+Dolenice|Znojmo|244
+Hořešovičky|Kladno|46
+Olešná|Písek|124
+Staré Hutě|Uherské Hradiště|262
+Broumov|Tachov|169
+Adamov|Kutná Hora|98
+Tuř|Jičín|98
+Džbánice|Znojmo|213
+Hlasivo|Tábor|90
+Jickovice|Písek|98
+Lukov|Teplice|77
+Horní Slatina|Jindřichův Hradec|174
+Zašovice|Třebíč|152
+Petrůvky|Třebíč|172
+Kozlany|Třebíč|194
+Baliny|Žďár nad Sázavou|159
+Březina|Jičín|90
+Želnava|Prachatice|177
+Nevězice|Písek|85
+Bor u Skutče|Chrudim|158
+Němčice|Domažlice|142
+Úsilov|Domažlice|139
+Hodonice|Tábor|117
+Chotěnov|Svitavy|164
+Oslavička|Žďár nad Sázavou|161
+Třebonín|Kutná Hora|98
+Jilem|Jindřichův Hradec|151
+Únehle|Tachov|137
+Chlistov|Klatovy|143
+Drahkov|Plzeň-jih|111
+Mysletice|Jihlava|168
+Lhota u Lysic|Blansko|220
+Kvášňovice|Klatovy|114
+Vlastiboř|Jablonec nad Nisou|111
+Lomy|Třebíč|175
+Studnice|Třebíč|166
+Biřkov|Klatovy|124
+Potvorov|Plzeň-sever|94
+Podmoklany|Havlíčkův Brod|131
+Temešvár|Písek|120
+Osiky|Brno-venkov|212
+Vinary|Ústí nad Orlicí|137
+Zárubice|Třebíč|178
+Kramolín|Třebíč|199
+Úherčice|Chrudim|120
+Chodov|Karlovy Vary|131
+Dlažkovice|Litoměřice|72
+Libkov|Domažlice|143
+Čakov|Benešov|47
+Litostrov|Brno-venkov|186
+Salačova Lhota|Pelhřimov|99
+Lochousice|Plzeň-sever|123
+Drahoňův Újezd|Rokycany|69
+Lašovice|Rakovník|74
+Klášterní Skalice|Kolín|56
+Dobrovítov|Kutná Hora|96
+Zborovy|Klatovy|134
+Čelechovice|Přerov|263
+Tvrzice|Prachatice|133
+Strunkovice nad Volyňkou|Strakonice|120
+Strážiště|Mladá Boleslav|83
+Kladruby|Strakonice|125
+Droužetice|Strakonice|115
+Bukovec|Plzeň-jih|138
+Nadryby|Plzeň-sever|85
+Slavhostice|Jičín|89
+Kbelany|Plzeň-sever|121
+Vlachovice|Žďár nad Sázavou|171
+Skorotice|Žďár nad Sázavou|197
+Petrov|Blansko|212
+Dobřany|Rychnov nad Kněžnou|162
+Rusín|Bruntál|302
+Komárov|Tábor|123
+Staré Těchanovice|Opava|287
+Vidim|Mělník|62
+Nabočany|Chrudim|138
+Volevčice|Most|75
+Březina|Jindřichův Hradec|124
+Dolní Hrachovice|Tábor|90
+Loukovice|Třebíč|168
+Krty-Hradec|Strakonice|121
+Strachujov|Žďár nad Sázavou|186
+Pustověty|Rakovník|60
+Bousín|Prostějov|266
+Čmelíny|Plzeň-jih|107
+Sezemice|Mladá Boleslav|84
+Dolní Pohleď|Kutná Hora|76
+Lužany|Hradec Králové|129
+Krátká Ves|Havlíčkův Brod|130
+Horní Smržov|Blansko|207
+Žďár|Jindřichův Hradec|142
+Žďár|Rakovník|84
+Stropešín|Třebíč|196
+Skrchov|Blansko|201
+Habří|České Budějovice|156
+Slapsko|Tábor|77
+Poběžovice u Přelouče|Pardubice|108
+Vápno|Pardubice|90
+Ždírec|Havlíčkův Brod|129
+Kozárov|Blansko|212
+Úsuší|Brno-venkov|192
+Němětice|Strakonice|121
+Myslovice|Klatovy|138
+Dědová|Chrudim|165
+Tomice|Benešov|80
+Bohy|Plzeň-sever|93
+Černíč|Jihlava|168
+Bohušice|Třebíč|182
+Rybné|Jihlava|135
+Vystrčenovice|Jihlava|165
+Radkov|Svitavy|200
+Bohuňov|Svitavy|204
+Veselice|Mladá Boleslav|74
+Lomec|Klatovy|136
+Krty|Rakovník|83
+Ješetice|Benešov|74
+Hněvnice|Plzeň-sever|124
+Karlova Ves|Rakovník|55
+Litovany|Třebíč|213
+Zbinohy|Jihlava|119
+Kalhov|Jihlava|120
+Urbanov|Jihlava|154
+Rácovice|Třebíč|186
+Lavičné|Svitavy|195
+České Lhotice|Chrudim|146
+Kvilda|Prachatice|162
+Plískov|Rokycany|66
+Pavlov|Pelhřimov|122
+Ježená|Jihlava|130
+Borek|Havlíčkův Brod|114
+Křižanovice|Chrudim|145
+Koryta|Plzeň-sever|95
+Zámostí-Blata|Jičín|84
+Chlum|Benešov|68
+Břežany|Rakovník|85
+Březinky|Svitavy|209
+Chotěmice|Tábor|123
+Nová Olešná|Jindřichův Hradec|157
+Korno|Beroun|44
+Karlov|Žďár nad Sázavou|154
+Benátky|Hradec Králové|126
+Radešín|Žďár nad Sázavou|170
+Chyšná|Pelhřimov|91
+Vlkovice|Cheb|148
+Ždírec|Česká Lípa|79
+Libějice|Tábor|97
+Nová Ves|Louny|56
+Vydří|Jindřichův Hradec|144
+Mezholezy|Domažlice|142
+Mezholezy|Domažlice|143
+Újezd u Plánice|Klatovy|128
+Krásné|Žďár nad Sázavou|178
+Komárovice|Třebíč|173
+Bílá Hlína|Mladá Boleslav|77
+Nová Buková|Pelhřimov|129
+Dehtáře|Pelhřimov|110
+Roubanina|Blansko|207
+Sovolusky|Pardubice|111
+Málkov|Beroun|53
+Lesní Jakubov|Třebíč|186
+Skapce|Tachov|135
+Bystrá nad Jizerou|Semily|113
+Krátošice|Tábor|109
+Vlkanov|Domažlice|156
+Vincencov|Prostějov|261
+Nová Ves u Leštiny|Havlíčkův Brod|107
+Mlýny|Tábor|124
+Stranný|Benešov|65
+Koupě|Příbram|82
+Chraberce|Louny|70
+Koryta|Mladá Boleslav|82
+Kváskovice|Strakonice|121
+Květov|Písek|105
+Chrtníč|Havlíčkův Brod|108
+Štichovice|Plzeň-sever|105
+Vrchovany|Česká Lípa|75
+Sviny|Žďár nad Sázavou|163
+Říčky v Orlických horách|Rychnov nad Kněžnou|171
+Bílsko u Hořic|Jičín|133
+Cetenov|Liberec|90
+Loučim|Domažlice|144
+Pravy|Pardubice|95
+Synalov|Brno-venkov|208
+Újezdec|Svitavy|154
+Křepice|Znojmo|218
+Ponědraž|Jindřichův Hradec|130
+Zájezdec|Chrudim|144
+Puchlovice|Hradec Králové|100
+Rohy|Třebíč|164
+Bednárec|Jindřichův Hradec|152
+Kačlehy|Jindřichův Hradec|146
+Leskovice|Pelhřimov|127
+Kraborovice|Havlíčkův Brod|112
+Újezd nade Mží|Plzeň-sever|110
+Přepeře|Mladá Boleslav|73
+Kovanec|Mladá Boleslav|59
+Hamry|Klatovy|160
+Opočno|Louny|67
+Kdousov|Třebíč|185
+Luboměř pod Strážnou|Přerov|292
+Uzeničky|Strakonice|89
+Mysletín|Pelhřimov|109
+Všechlapy|Benešov|57
+Sekeřice|Jičín|90
+Kočín|Plzeň-sever|103
+Pokojovice|Třebíč|157
+Blatce|Česká Lípa|65
+Svépravice|Pelhřimov|104
+Žárovná|Prachatice|145
+Janov|Rychnov nad Kněžnou|157
+Oplany|Praha-východ|59
+Třebčice|Plzeň-jih|123
+Ostrovec-Lhotka|Rokycany|77
+Míšov|Plzeň-jih|87
+Louňová|Plzeň-jih|116
+Lhota-Vlasenice|Pelhřimov|141
+Masojedy|Kolín|31
+Svojšice|Příbram|72
+Třebětín|Kutná Hora|89
+Kalivody|Rakovník|56
+Trnové Pole|Znojmo|238
+Ochoz u Tišnova|Brno-venkov|206
+Bačkov|Havlíčkův Brod|112
+Valdíkov|Třebíč|172
+Třebešice|Benešov|60
+Chocomyšl|Domažlice|137
+Dobronice u Bechyně|Tábor|115
+Malá Víska|Beroun|63
+Roztoky u Semil|Semily|116
+Kunemil|Havlíčkův Brod|109
+Malá Štáhle|Bruntál|260
+Chrtníky|Pardubice|110
+Ujkovice|Mladá Boleslav|74
+Okoř|Praha-západ|19
+Hradce|České Budějovice|157
+Mezná|Tábor|116
+Útěchovice pod Stražištěm|Pelhřimov|98
+Brambory|Kutná Hora|95
+Sendraž|Náchod|153
+Drahonín|Brno-venkov|191
+Radkovice|Plzeň-jih|116
+Lažánky|Strakonice|109
+Psárov|Tábor|125
+Žáravice|Pardubice|90
+Rakůvka|Prostějov|225
+Lom|Strakonice|94
+Hačky|Prostějov|227
+Záhoří|Jindřichův Hradec|121
+Hroznatín|Třebíč|160
+Radotice|Třebíč|185
+Štěpkov|Třebíč|175
+Šaplava|Hradec Králové|105
+Bohuňovice|Svitavy|155
+Bořetín|Pelhřimov|128
+Študlov|Svitavy|202
+Stálky|Znojmo|202
+Dománovice|Kolín|72
+Drahňovice|Benešov|54
+Líský|Kladno|51
+Trokavec|Rokycany|95
+Zhořec|Pelhřimov|105
+Oldřichov|Přerov|311
+Kožušice|Vyškov|253
+Kramolín|Plzeň-jih|124
+Žatec|Jihlava|156
+Borovník|Brno-venkov|175
+Chlumec|Český Krumlov|169
+Polesí|Pelhřimov|135
+Střítež|Pelhřimov|128
+Zalešany|Kolín|58
+Hraběšín|Kutná Hora|99
+Smržov|Jindřichův Hradec|136
+Vlčkov|Svitavy|166
+Pístina|Jindřichův Hradec|150
+Horní Kněžeklady|České Budějovice|139
+Horní Meziříčko|Jindřichův Hradec|154
+Lážovice|Beroun|57
+Rodkov|Žďár nad Sázavou|184
+Kotlasy|Žďár nad Sázavou|155
+Němčice|Strakonice|129
+Podmyče|Znojmo|206
+Kutrovice|Kladno|42
+Klokočov|Havlíčkův Brod|121
+Litoboř|Náchod|145
+Hvězdoňovice|Třebíč|160
+Vysoký Újezd|Hradec Králové|136
+Kanina|Mělník|52
+Stojčín|Pelhřimov|143
+Dobrá Voda u Pacova|Pelhřimov|132
+Mokrý Lom|České Budějovice|171
+Sedlec|Plzeň-sever|92
+Tis u Blatna|Plzeň-sever|89
+Klenová|Klatovy|142
+Otov|Domažlice|151
+Český Jiřetín|Most|124
+Čáslavsko|Pelhřimov|89
+Krchleby|Rychnov nad Kněžnou|150
+Zhoř u Mladé Vožice|Tábor|81
+Chvalatice|Znojmo|194
+Frymburk|Klatovy|129
+Krychnov|Kolín|62
+Tojice|Plzeň-jih|123
+Modrava|Klatovy|169
+Únějovice|Domažlice|138
+Hluboké Dvory|Brno-venkov|206
+Kakejcov|Rokycany|93
+Rašín|Jičín|128
+Bečice|České Budějovice|138
+Dobršín|Klatovy|128
+Prokopov|Znojmo|187
+Všesulov|Rakovník|77
+Paračov|Strakonice|119
+Nezdřev|Plzeň-jih|103
+Studený|Benešov|85
+Strážná|Ústí nad Orlicí|201
+Sklené|Žďár nad Sázavou|167
+Nová Ves|Strakonice|135
+Polště|Jindřichův Hradec|141
+Malinová|Rakovník|74
+Modřovice|Příbram|71
+Oleško|Litoměřice|59
+Nerestce|Písek|81
+Doupě|Jihlava|155
+Javorek|Žďár nad Sázavou|183
+Třesov|Třebíč|192
+Chotěbudice|Třebíč|176
+Báňovice|Jindřichův Hradec|186
+Mezilesí|Pelhřimov|90
+Všekary|Plzeň-jih|131
+Vinařice|Beroun|45
+Cikháj|Žďár nad Sázavou|170
+Dolní Zimoř|Mělník|57
+Vlčeves|Tábor|110
+Kynice|Havlíčkův Brod|100
+Vodslivy|Benešov|47
+Pojbuky|Tábor|95
+Prameny|Cheb|139
+Chlumy|Plzeň-jih|111
+Vojslavice|Pelhřimov|90
+Čermákovice|Znojmo|206
+Košín|Tábor|86
+Řeřichy|Rakovník|74
+Dlouhá Stráň|Bruntál|279
+Vřesník|Jičín|142
+Rudlice|Znojmo|204
+Malíkov|Svitavy|198
+Záblatí|Jindřichův Hradec|132
+Nové Sady|Vyškov|261
+Blažejovice|Benešov|90
+Přeskače|Znojmo|215
+Uzenice|Strakonice|92
+Modrá Hůrka|České Budějovice|135
+Hojanovice|Pelhřimov|93
+Sudoměř|Mladá Boleslav|72
+Bošín|Ústí nad Orlicí|146
+Rousměrov|Žďár nad Sázavou|166
+Tišnovská Nová Ves|Brno-venkov|180
+Teplička|Karlovy Vary|130
+Plch|Pardubice|102
+Tři Studně|Žďár nad Sázavou|170
+Střítež|Žďár nad Sázavou|185
+Kozlovice|Plzeň-jih|121
+Úherce|Louny|49
+Bořetice|Pelhřimov|105
+Ostružno|Jičín|87
+Čečovice|Plzeň-jih|136
+Lubě|Blansko|208
+Rakousy|Semily|94
+Nové Hutě|Prachatice|153
+Jahodov|Rychnov nad Kněžnou|158
+Hrutov|Jihlava|152
+Kejnice|Klatovy|132
+Skorkov|Havlíčkův Brod|119
+Tušovice|Příbram|73
+Hrádek|Ústí nad Orlicí|162
+Osové|Žďár nad Sázavou|160
+Okarec|Třebíč|190
+Radňoves|Žďár nad Sázavou|173
+Nový Telečkov|Třebíč|160
+Podolí|Žďár nad Sázavou|171
+Židovice|Jičín|89
+Višňová|Jindřichův Hradec|125
+Řemíčov|Tábor|88
+Horní Radslavice|Žďár nad Sázavou|153
+Luka|Česká Lípa|89
+Bořetín|Jindřichův Hradec|150
+Holenice|Semily|92
+Grunta|Kolín|78
+Horní Řepčice|Litoměřice|69
+Brtnička|Jihlava|151
+Velké Tresné|Žďár nad Sázavou|198
+Bukovice|Brno-venkov|205
+Doubice|Děčín|117
+Lhotka|Jihlava|149
+Dolní Vilímeč|Jihlava|168
+Lesná|Třebíč|163
+Zálužice|Louny|76
+Zvíkov|Český Krumlov|170
+Drslavice|Prachatice|147
+Počaply|Příbram|85
+Borovno|Plzeň-jih|90
+Kubova Huť|Prachatice|152
+Slatina|Klatovy|106
+Morašice|Pardubice|97
+Krajníčko|Strakonice|130
+Vlčtejn|Plzeň-jih|102
+Borek|Jičín|143
+Vlkov pod Oškobrhem|Nymburk|66
+Prusice|Praha-východ|44
+Nejepín|Havlíčkův Brod|120
+Trotina|Trutnov|141
+Hlupín|Strakonice|122
+Želkovice|Louny|78
+Svatojanský Újezd|Jičín|107
+Bukovany|Příbram|72
+Hlince|Plzeň-sever|91
+Myslín|Písek|82
+Cidlina|Třebíč|167
+Bácovice|Pelhřimov|104
+Křižanov|Písek|108
+Rodná|Tábor|91
+Přední Zborovice|Strakonice|118
+Sedliště|Jičín|85
+Pivkovice|Strakonice|123
+Soběraz|Jičín|96
+Leškovice|Havlíčkův Brod|111
+Dvory|Prachatice|147
+Hodětín|Tábor|127
+Kojatín|Třebíč|179
+Janovice v Podještědí|Liberec|130
+Čelistná|Pelhřimov|125
+Nasavrky|Tábor|88
+Jindřichovice|Jihlava|164
+Budkov|Prachatice|139
+Horní Myslová|Jihlava|164
+Borovnice|Benešov|75
+Proseč pod Křemešníkem|Pelhřimov|122
+Schořov|Kutná Hora|98
+Mohelnice nad Jizerou|Mladá Boleslav|78
+Kostelní Myslová|Jihlava|166
+Brzánky|Litoměřice|56
+Strachoňovice|Jihlava|167
+Radonín|Třebíč|151
+Úlehle|Strakonice|126
+Kukle|Svitavy|172
+Čečkovice|Havlíčkův Brod|121
+Nezabudice|Rakovník|64
+Zvěstovice|Havlíčkův Brod|105
+Zádolí|Ústí nad Orlicí|151
+Bílov|Plzeň-sever|91
+Heřmaneč|Jindřichův Hradec|156
+Rozseč|Žďár nad Sázavou|176
+Vojníkov|Písek|112
+Pětikozly|Mladá Boleslav|64
+Odunec|Třebíč|203
+Otín|Jihlava|147
+Snět|Benešov|86
+Litohošť|Pelhřimov|126
+Švábov|Jihlava|136
+Bujesily|Rokycany|85
+Vysočany|Znojmo|195
+Žirov|Pelhřimov|110
+Kvílice|Kladno|43
+Újezd|Znojmo|217
+Vratislávka|Brno-venkov|180
+Bačkovice|Třebíč|187
+Stehlovice|Písek|109
+Kyje|Jičín|99
+Černíkovice|Plzeň-sever|89
+Němčičky|Znojmo|225
+Řídelov|Jihlava|145
+Račice|Třebíč|204
+Kolaje|Nymburk|67
+Tužice|Klatovy|142
+Přerubenice|Rakovník|57
+Křišťanov|Prachatice|167
+Hnačov|Klatovy|137
+Kozojedy|Rakovník|61
+Brodec|Louny|65
+Libkov|Chrudim|147
+Nehodiv|Klatovy|129
+Trpík|Ústí nad Orlicí|185
+Bukovina u Přelouče|Pardubice|104
+Horčápsko|Příbram|72
+Řitonice|Mladá Boleslav|72
+Horní Rožínka|Žďár nad Sázavou|183
+Milešín|Žďár nad Sázavou|172
+Arneštovice|Pelhřimov|101
+Prodašice|Mladá Boleslav|69
+Hojovice|Pelhřimov|120
+Štichov|Plzeň-jih|130
+Nicov|Prachatice|146
+Jedlá|Havlíčkův Brod|85
+Horní Němčice|Jindřichův Hradec|152
+Vrchovnice|Hradec Králové|125
+Meziříčko|Třebíč|167
+Oprostovice|Přerov|304
+Libětice|Strakonice|120
+Vanov|Jihlava|150
+Kuňovice|Benešov|73
+Lhotka u Radnic|Rokycany|83
+Rojetín|Brno-venkov|176
+Borovná|Jihlava|167
+Ubušínek|Žďár nad Sázavou|193
+Zvolenovice|Jihlava|164
+Kovčín|Klatovy|129
+Pelechy|Domažlice|162
+Přepychy|Pardubice|91
+Jiratice|Třebíč|186
+Kalenice|Strakonice|129
+Smilovice|Rakovník|60
+Ohařice|Jičín|83
+Sudějov|Kutná Hora|76
+Libochovičky|Kladno|22
+Šebestěnice|Kutná Hora|99
+Haluzice|Zlín|325
+Hodonín|Chrudim|145
+Olšany|Jihlava|160
+Kamenec|Rokycany|79
+Újezdec|Prachatice|134
+Javor|Klatovy|144
+Olbramov|Tachov|146
+Staré Bříště|Pelhřimov|107
+Dolní Sokolovec|Havlíčkův Brod|128
+Hrachoviště|Jindřichův Hradec|152
+Vlčí|Plzeň-jih|120
+Černýšovice|Tábor|110
+Troskovice|Semily|100
+Županovice|Příbram|57
+Pohnání|Tábor|92
+Ponědrážka|Jindřichův Hradec|127
+Žerůtky|Blansko|215
+Mešno|Rokycany|92
+Suchá Lhota|Svitavy|155
+Dubovice|Pelhřimov|120
+Honětice|Kroměříž|266
+Lesůňky|Třebíč|178
+Píšť|Pelhřimov|87
+Bečice|Tábor|104
+Blanné|Znojmo|186
+Hracholusky|Rakovník|82
+Chomle|Rokycany|75
+Švihov|Rakovník|73
+Kunkovice|Kroměříž|254
+Kamenný Malíkov|Jindřichův Hradec|150
+Močerady|Domažlice|134
+Sebečice|Rokycany|72
+Drahouš|Rakovník|82
+Tasovice|Blansko|205
+Horní Vilémovice|Třebíč|161
+Skály|Strakonice|122
+Srbce|Prostějov|260
+Onšov|Znojmo|199
+Pohorovice|Strakonice|127
+Neveklovice|Mladá Boleslav|81
+Ořechov|Jihlava|157
+Přeckov|Třebíč|169
+Boňkov|Havlíčkův Brod|111
+Bratronice|Strakonice|112
+Vodranty|Kutná Hora|95
+Probulov|Písek|84
+Brodeslavy|Plzeň-sever|92
+Biskupice|Chrudim|102
+Ostřetice|Klatovy|136
+Olší|Jihlava|156
+Rybníček|Havlíčkův Brod|109
+Zhoř|Brno-venkov|207
+Chlístov|Rychnov nad Kněžnou|151
+Jedlany|Tábor|90
+Litichovice|Benešov|58
+Pohleď|Havlíčkův Brod|108
+Doňov|Jindřichův Hradec|118
+Těchobuz|Pelhřimov|104
+Mohelnice|Plzeň-jih|124
+Nelepeč-Žernůvka|Brno-venkov|193
+Haškovcova Lhota|Tábor|116
+Klatovec|Jihlava|147
+Proseč|Pelhřimov|100
+Kluky|Mladá Boleslav|74
+Krejnice|Strakonice|130
+Šetějovice|Benešov|86
+Skryje|Brno-venkov|198
+Plchovice|Ústí nad Orlicí|144
+Vícemil|Jindřichův Hradec|126
+Vikantice|Šumperk|218
+Pšánky|Hradec Králové|114
+Pastuchovice|Plzeň-sever|90
+Nový Dvůr|Nymburk|71
+Ostrov|Benešov|78
+Třebějice|Tábor|121
+Přebuz|Sokolov|155
+Bukovník|Klatovy|135
+Záhoří|Tábor|131
+Bdín|Rakovník|58
+Újezdec|Jindřichův Hradec|119
+Útěchovičky|Pelhřimov|109
+Krakovec|Rakovník|80
+Ježov|Pelhřimov|90
+Katov|Tábor|118
+Mezihoří|Klatovy|124
+Volevčice|Jihlava|157
+Lhotka|Přerov|299
+Milejovice|Strakonice|125
+Dolní Hradiště|Plzeň-sever|105
+Libchyně|Náchod|152
+Oslnovice|Znojmo|196
+Horská Kvilda|Klatovy|163
+Zálesná Zhoř|Brno-venkov|180
+Hornice|Třebíč|189
+Popůvky|Třebíč|196
+Horní Paseka|Havlíčkův Brod|96
+Hornosín|Strakonice|89
+Třešovice|Strakonice|122
+Okrouhlá|Písek|105
+Vevčice|Znojmo|202
+Zábrdí|Prachatice|148
+Dívčí Kopy|Jindřichův Hradec|142
+Dunice|Benešov|89
+Nová Pláň|Bruntál|283
+Nová Ves u Jarošova|Svitavy|157
+Závraty|České Budějovice|165
+Únice|Strakonice|117
+Kunčina Ves|Blansko|213
+Hora Svatého Václava|Domažlice|159
+Eš|Pelhřimov|112
+Velečín|Plzeň-sever|89
+Urbanice|Pardubice|111
+Slavníč|Havlíčkův Brod|123
+Útěchovice|Pelhřimov|106
+Slatina|Plzeň-sever|85
+Vísky|Rokycany|94
+Vrážné|Svitavy|207
+Choratice|Benešov|50
+Střítež pod Křemešníkem|Pelhřimov|116
+Březí|Strakonice|91
+Blažim|Plzeň-sever|126
+Dílce|Jičín|93
+Lovčovice|Třebíč|187
+Lesná|Pelhřimov|102
+Pustina|Ústí nad Orlicí|150
+Dolní Těšice|Přerov|330
+Václavy|Rakovník|76
+Rosička|Jindřichův Hradec|130
+Radimovice u Tábora|Tábor|88
+Děkanovice|Benešov|83
+Janůvky|Svitavy|201
+Vrbice|Prachatice|138
+Nový Jimramov|Žďár nad Sázavou|185
+Zdeňkov|Jihlava|162
+Zadní Vydří|Jihlava|169
+Čenkov u Bechyně|České Budějovice|133
+Řikonín|Brno-venkov|182
+Rabakov|Mladá Boleslav|72
+Lány|Havlíčkův Brod|125
+Olšovice|Prachatice|141
+Holovousy|Plzeň-sever|89
+Syrov|Pelhřimov|93
+Holotín|Pardubice|106
+Sedlatice|Jihlava|155
+Řídký|Svitavy|154
+Pohnánec|Tábor|91
+Košice|Kutná Hora|79
+Bolkov|Plzeň-jih|122
+Životice|Plzeň-jih|102
+Nestrašovice|Příbram|74
+Lubnice|Znojmo|191
+Louka|Blansko|206
+Stanovice|Trutnov|137
+Proruby|Rychnov nad Kněžnou|166
+Bělá|Pelhřimov|134
+Všehrdy|Plzeň-sever|92
+Xaverov|Benešov|51
+Nimpšov|Třebíč|183
+Zvotoky|Strakonice|131
+Drunče|Jindřichův Hradec|126
+Velká Chmelištná|Rakovník|88
+Heřmanice|Havlíčkův Brod|111
+Lažany|Strakonice|109
+Horní Smrčné|Třebíč|153
+Strýčice|České Budějovice|147
+Kařízek|Rokycany|63
+Mlýnské Struhadlo|Klatovy|129
+Jiřice u Moravských Budějovic|Znojmo|190
+Týniště|Plzeň-jih|120
+Dolní Lochov|Jičín|86
+Hartinkov|Svitavy|212
+Hadravova Rosička|Jindřichův Hradec|144
+Budyně|Strakonice|128
+Janoušov|Šumperk|217
+Domoraz|Klatovy|134
+Úhořilka|Havlíčkův Brod|120
+Kyjov|Žďár nad Sázavou|152
+Martinice u Onšova|Pelhřimov|90
+Vacovice|Strakonice|135
+Kožlí|Písek|84
+Lubné|Brno-venkov|189
+Zahorčice|Strakonice|127
+Petrovičky|Jičín|116
+Rovná|Pelhřimov|105
+Vlčetínec|Jindřichův Hradec|141
+Měkynec|Strakonice|128
+Makov|Blansko|209
+Důl|Pelhřimov|111
+Svrabov|Tábor|90
+Štítov|Rokycany|92
+Moravecké Pavlovice|Žďár nad Sázavou|187
+Milasín|Žďár nad Sázavou|181
+Chlum|Rokycany|80
+Vlkanov|Havlíčkův Brod|100
+Líšná|Žďár nad Sázavou|183
+Polánka|Plzeň-jih|126
+Županovice|Jindřichův Hradec|192
+Slověnice|Benešov|59
+Vlkov|České Budějovice|136
+Chleby|Benešov|48
+Svojkovice|Jihlava|158
+Račice|Žďár nad Sázavou|175
+Všepadly|Domažlice|138
+Maňovice|Klatovy|115
+Kuřimany|Strakonice|122
+Hájek|Strakonice|132
+Hradiště|Rokycany|74
+Rosička|Žďár nad Sázavou|147
+Radějovice|Strakonice|125
+Sloupno|Havlíčkův Brod|129
+Zlátenka|Pelhřimov|128
+Dobrohošť|Jindřichův Hradec|174
+Lhota u Olešnice|Blansko|203
+Chýstovice|Pelhřimov|89
+Lužice|Prachatice|143
+Mutkov|Olomouc|259
+Podhradí nad Dyjí|Znojmo|201
+Bradáčov|Tábor|94
+Bohunice|Prachatice|133
+Kratušín|Prachatice|147
+Jankov|Pelhřimov|128
+Želivsko|Svitavy|199
+Hostějov|Uherské Hradiště|271
+Vápovice|Jihlava|160
+Těchařovice|Příbram|68
+Chobot|Strakonice|94
+Chlum-Korouhvice|Žďár nad Sázavou|200
+Vysoká|Svitavy|212
+Šléglov|Šumperk|221
+Hvožďany|Domažlice|156
+Kostelec|Jičín|94
+Ústup|Blansko|203
+Vanůvek|Jihlava|147
+Studená|Plzeň-sever|88
+Zblovice|Znojmo|193
+Zadní Střítež|Tábor|105
+Staňkovice|Litoměřice|78
+Hradiště|Benešov|77
+Spělkov|Žďár nad Sázavou|180
+Kaničky|Domažlice|138
+Minice|Písek|84
+Čejkovice|Kutná Hora|102
+Bludov|Kutná Hora|93
+Čilá|Rokycany|71
+Vysoká Lhota|Pelhřimov|131
+vojenský újezd Libavá|Olomouc|282
+vojenský újezd Hradiště|Karlovy Vary|114
+vojenský újezd Boletice|Český Krumlov|183
+vojenský újezd Březina|Vyškov|252

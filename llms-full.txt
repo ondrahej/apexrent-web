@@ -20,7 +20,7 @@ Ceny jsou v Kč za den včetně havarijního pojištění. Stav ke dni sestaven�
 - Kauce: obvykle 35 000 Kč, Urus a G63 mají 100 000 Kč; vrací se po vrácení auta, u svatby s řidičem se neplatí
 - Pojištění: havarijní pojištění u každého auta, spoluúčast 10 % (nejméně 10 000 Kč)
 - Kilometry v ceně: podle auta 50 až 130 km na den, kilometr navíc 30 až 95 Kč
-- Přistavení: po Praze 1 000 Kč, mimo Prahu 40 Kč za kilometr
+- Přistavení: po Praze 1 000 Kč, mimo Prahu navíc 30 až 95 Kč za kilometr podle auta
 - Platba: při převzetí hotově, kartou, převodem nebo kryptoměnou; na webu se nic neplatí
 - Rezervace: nezávazná poptávka na webu, obchodník zavolá obvykle do 30 minut a potvrdí termín
 - Řidič na přání: k jakémukoli autu
@@ -539,7 +539,7 @@ Otázka: Jak rychlý je Cybertruck?
 Odpověď: Má 603 koní a na stovku zrychlí za 3,8 s, takže u semaforu nechá za sebou leckterý sporťák.
 
 Otázka: Dá se Cybertruck půjčit na natáčení nebo firemní akci?
-Odpověď: Ano. Napiš nám místo, den a jak dlouho ho budete potřebovat. Přistavíme ho po Praze za 1 000 Kč, mimo Prahu za 40 Kč za kilometr, a když nechcete řídit, pošleme i řidiče.
+Odpověď: Ano. Napiš nám místo, den a jak dlouho ho budete potřebovat. Přistavíme ho po Praze za 1 000 Kč, mimo Prahu navíc 30 až 95 Kč za kilometr podle auta, a když nechcete řídit, pošleme i řidiče.
 
 Otázka: Máte i jiná elektroauta?
 Odpověď: Čistě elektrický je zatím jen Cybertruck. Mezi sporťáky ale najdeš hybridy, třeba BMW M5.
@@ -585,7 +585,7 @@ Otázka: Půjčíte luxusní auto i s řidičem?
 Odpověď: Ano, řidiče pošleme k jakémukoli autu. Svatba s řidičem začíná na 5 500 Kč za CLS 400d, v ceně je řidič v obleku na celý den, palivo, přistavení po Praze a stuhy.
 
 Otázka: Přistavíte auto k hotelu nebo na letiště?
-Odpověď: Ano. Přistavení po Praze stojí 1 000 Kč, mimo Prahu 40 Kč za kilometr. Vyzvednout si ho můžeš i sám v Kozí 9 na Praze 1.
+Odpověď: Ano. Přistavení po Praze stojí 1 000 Kč, mimo Prahu navíc 30 až 95 Kč za kilometr podle auta. Vyzvednout si ho můžeš i sám v Kozí 9 na Praze 1.
 
 Otázka: Máte i jiná luxusní auta, než jsou na webu?
 Odpověď: Exotická auta, třeba Ferrari nebo další Lamborghini, zajistíme na vyžádání. Napiš nám termín a co hledáš.
@@ -691,7 +691,7 @@ Otázka: Co potřebuju k půjčení auta v Praze?
 Odpověď: Věk aspoň 18 let, platný řidičák skupiny B a občanku nebo pas. K tomu kauci, kterou po vrácení auta vracíme.
 
 Otázka: Přistavíte auto domů, k hotelu nebo na letiště?
-Odpověď: Ano. Po Praze včetně letiště za 1 000 Kč, mimo Prahu navíc 40 Kč za kilometr. Vyzvednutí v Kozí 9 je bez příplatku.
+Odpověď: Ano. Po Praze včetně letiště za 1 000 Kč, mimo Prahu navíc 30 až 95 Kč za kilometr podle auta. Vyzvednutí v Kozí 9 je bez příplatku.
 
 Otázka: Kde si auto v centru Prahy vyzvednu?
 Odpověď: V Kozí 9 na Praze 1, výdej je bez příplatku. Když přijedeš vlakem, přistavíme ho i na hlavní nádraží, stejně jako kamkoli jinam po Praze za 1 000 Kč.
@@ -746,7 +746,7 @@ Otázka: Přivezete auto jako překvapení?
 Odpověď: Ano. Domluvíme čas a místo, řidič přijede a předá klíčky přímo oslavenci.
 
 Otázka: Kolik stojí přistavení?
-Odpověď: Po Praze 1 000 Kč, mimo Prahu navíc 40 Kč za kilometr.
+Odpověď: Po Praze 1 000 Kč, mimo Prahu navíc 30 až 95 Kč za kilometr podle auta.
 
 ### Auto na maturitní ples a ples s řidičem
 URL: https://aurorarent.cz/akce/auto-na-ples-a-maturak/
@@ -770,7 +770,7 @@ Půjč si sportovní auto na focení, videoklip nebo kampaň. Cybertruck, žlut�
 
 Barvy, které fungují na kameru: Limetkově zelená M4 Cabrio, žlutá SL43 a Porsche GT4, červená R8 a M2, modrá Alpine a M5. Na tmavé a minimalistické záběry nerezový Cybertruck nebo černý GT 63 S.
 
-Na lokaci: Auto přistavíme kamkoli, po Praze za 1 000 Kč, mimo Prahu za 40 Kč za kilometr navíc. Když se na place nemá jezdit, přijede s řidičem, který ho postaví přesně podle kameramana.
+Na lokaci: Auto přistavíme kamkoli, po Praze za 1 000 Kč, mimo Prahu navíc 30 až 95 Kč za kilometr podle auta. Když se na place nemá jezdit, přijede s řidičem, který ho postaví přesně podle kameramana.
 
 Pro klipy a značky: Natáčíš videoklip, kampaň nebo obsah pro značku? Napiš do poptávky rozsah natáčení a kolik aut potřebuješ, připravíme nabídku.
 
@@ -861,7 +861,7 @@ URL: https://aurorarent.cz/pronajem-auta-s-ridicem/
 
 ## Praha a střední Čechy
 URL: https://aurorarent.cz/pronajem-auta-stredni-cechy/
-Přistavení po Praze včetně letiště stojí 1 000 Kč, mimo Prahu 40 Kč za kilometr. Vyzvednutí v Kozí 9 na Praze 1 je bez příplatku.
+Přistavení po Praze včetně letiště stojí 1 000 Kč, mimo Prahu navíc 30 až 95 Kč za kilometr podle auta. Vyzvednutí v Kozí 9 na Praze 1 je bez příplatku.
 
 ## Web v dalších jazycích
 - [Deutsch](https://aurorarent.cz/de/)
@@ -974,7 +974,7 @@ Otázka: Na jak dlouho si můžu auto půjčit?
 Odpověď: Od 12 hodin do měsíce. Čím déle, tím nižší cena za den.
 
 Otázka: Přivezete auto?
-Odpověď: Ano. Po Praze za 1 000 Kč, mimo Prahu za 40 Kč za každý kilometr navíc.
+Odpověď: Ano. Po Praze za 1 000 Kč, mimo Prahu navíc 30 až 95 Kč za kilometr podle auta.
 
 Otázka: Jde to i s řidičem?
 Odpověď: Ano, řidiče objednáš k jakémukoli autu. Na svatby je řidič v obleku součástí balíčku.

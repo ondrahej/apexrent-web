@@ -1,6 +1,6 @@
 # Aurora Rent: complete information in English
 
-> Aurora Rent is a sports and luxury car rental in Prague, Czech Republic. It rents 24 cars (Audi R8, Lamborghini Urus, Mercedes-AMG G63, BMW M5, Porsche Cayman GT4 and more) by the day, weekend or month, self-drive or with a chauffeur. Cars can be delivered to Václav Havel Airport Prague or any hotel. Popular for weddings, birthdays, proms, photo and video shoots, corporate events and bachelor parties. Prices from 3,490 CZK (≈ €143) to 12,990 CZK (≈ €532) per day.
+> Aurora Rent is a sports and luxury car rental in Prague, Czech Republic. It rents 24 cars (Audi R8, Lamborghini Urus, Mercedes-AMG G63, BMW M5, Porsche Cayman GT4 and more) by the day, weekend or month, self-drive or with a chauffeur. Cars can be delivered to Václav Havel Airport Prague or any hotel. Popular for weddings, birthdays, proms, photo and video shoots, corporate events and bachelor parties. Prices from 3,490 CZK (≈ €143) to 12,990 CZK (≈ €531) per day.
 
 Prices are per day and include comprehensive insurance. Valid on the date the website was built; the team confirms current availability.
 
@@ -18,17 +18,17 @@ Prices are per day and include comprehensive insurance. Valid on the date the we
 ## Rental terms
 - Driver: 18 or older, category B driving licence and an ID card or passport. Licence issued outside the EU: mention it in the inquiry.
 - Rental length: from 12 hours to a month; the longer the rental, the lower the daily price
-- Deposit: Usually €1,432; the Urus and G63 have €4,092; returned after the car comes back; no deposit for a wedding with a chauffeur
+- Deposit: Usually €1,430; the Urus and G63 have €4,087; returned after the car comes back; no deposit for a wedding with a chauffeur
 - Insurance: comprehensive (collision) insurance on every car, excess 10 %, at least 10,000 CZK
-- Mileage included: 50–130 km a day depending on the car, extra km €1.23–3.89
-- Delivery: anywhere in Prague 1,000 CZK (≈ €41), including Prague Airport and hotels; outside Prague 40 CZK per km
+- Mileage included: 50–130 km a day depending on the car, extra km €1.23–3.88
+- Delivery: anywhere in Prague 1,000 CZK (≈ €41), including Prague Airport and hotels; outside Prague an extra 30 to 95 CZK per km, depending on the car
 - Payment: on pickup, in cash, by card, bank transfer or cryptocurrency; nothing is paid on the website
 - Booking: free, non-binding inquiry on the website; we usually call or message back within 30 minutes to confirm the dates
 - Chauffeur: available with any car
-- Wedding with a chauffeur (suited driver for the whole day, fuel, delivery around Prague and ribbons included): CLS 400d from 5,500 CZK (≈ €225), Mercedes-AMG SL43 and GT 63 S from 5,900 CZK (≈ €241), Mercedes-AMG G63 from 8,300 CZK (≈ €340); the date is held for 14 days without a down payment
+- Wedding with a chauffeur (suited driver for the whole day, fuel, delivery around Prague and ribbons included): CLS 400d from 5,500 CZK (≈ €225), Mercedes-AMG SL43 and GT 63 S from 5,900 CZK (≈ €241), Mercedes-AMG G63 from 8,300 CZK (≈ €339); the date is held for 14 days without a down payment
 - Gift vouchers: 500 to 200,000 CZK, valid 12 months, sent by e-mail as a PDF
 - Exotic cars (Ferrari, Lamborghini and others) sourced on request
-- Prices are set and paid in Czech koruna (CZK). Euro amounts are approximate, converted at the Czech National Bank rate of 22 Dec 2026 (1 EUR = 24.435 CZK); the live website shows euros at the current ČNB rate.
+- Prices are set and paid in Czech koruna (CZK). Euro amounts are approximate, converted at the Czech National Bank rate of 23 Dec 2026 (1 EUR = 24.470 CZK); the live website shows euros at the current ČNB rate.
 
 ## Questions from visitors to Prague
 Q: What documents do I need to rent a car?
@@ -41,7 +41,7 @@ Q: Do I need an International Driving Permit?
 A: Tell us in the inquiry where your licence is from and we will confirm exactly what to bring when we call you.
 
 Q: Can you deliver the car to Prague Airport or my hotel?
-A: Yes. We deliver to Václav Havel Airport Prague, your hotel or any other address. Delivery in Prague costs €41; outside Prague it is €1.64 per extra kilometre. You can also pick the car up from us at Kozí 9, Praha 1 (Old Town).
+A: Yes. We deliver to Václav Havel Airport Prague, your hotel or any other address. Delivery in Prague costs €41; outside Prague, an extra €1.23 to €3.88 per kilometre, depending on the car. You can also pick the car up from us at Kozí 9, Praha 1 (Old Town).
 
 Q: Can I drive to Germany, Austria or elsewhere abroad?
 A: Yes, by prior arrangement. Tell us where you are going and for how long, and we will give you the conditions.
@@ -57,9 +57,9 @@ URL: https://aurorarent.cz/en/cars/bmw-m5/
 - Year: 2025
 - Power: 727 hp, 0–100 km/h in 3.5 s
 - 5 seats, automatic transmission, hybrid
-- Price: from 9,990 CZK (≈ €409) a day, 12 hours 0 CZK (≈ €0), weekend 19,980 CZK (≈ €818)
-- Daily price by rental length: 1–3 days 9,990 CZK (≈ €409), 4–10 days 9,790 CZK (≈ €401), 11–21 days 9,490 CZK (≈ €388), 22–30 days 8,492 CZK (≈ €348), 31+ days 7,992 CZK (≈ €327)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Price: from 9,990 CZK (≈ €408) a day, 12 hours 0 CZK (≈ €0), weekend 19,980 CZK (≈ €817)
+- Daily price by rental length: 1–3 days 9,990 CZK (≈ €408), 4–10 days 9,790 CZK (≈ €400), 11–21 days 9,490 CZK (≈ €388), 22–30 days 8,492 CZK (≈ €347), 31+ days 7,992 CZK (≈ €327)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 100 km a day, extra km 62 CZK
 - Good for: corporate events, proms & balls, birthdays, weddings
 
@@ -76,9 +76,9 @@ URL: https://aurorarent.cz/en/cars/mercedes-amg-c63-s-e-performance/
 - Year: 2023
 - Power: 680 hp, 0–100 km/h in 3.4 s
 - 5 seats, automatic transmission, petrol
-- Price: from 6,490 CZK (≈ €266) a day, 12 hours 5,900 CZK (≈ €241), weekend 12,980 CZK (≈ €531)
-- Daily price by rental length: 1–3 days 6,490 CZK (≈ €266), 4–10 days 6,166 CZK (≈ €252), 11–21 days 5,841 CZK (≈ €239), 22–30 days 5,517 CZK (≈ €226), 31+ days 5,192 CZK (≈ €212)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Price: from 6,490 CZK (≈ €265) a day, 12 hours 5,900 CZK (≈ €241), weekend 12,980 CZK (≈ €530)
+- Daily price by rental length: 1–3 days 6,490 CZK (≈ €265), 4–10 days 6,166 CZK (≈ €252), 11–21 days 5,841 CZK (≈ €239), 22–30 days 5,517 CZK (≈ €225), 31+ days 5,192 CZK (≈ €212)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 130 km a day, extra km 40 CZK
 - Good for: birthdays, corporate events, proms & balls
 
@@ -95,9 +95,9 @@ URL: https://aurorarent.cz/en/cars/lamborghini-urus/
 - Year: 2019
 - Power: 650 hp, 0–100 km/h in 3.6 s
 - 5 seats, automatic transmission, petrol
-- Price: from 12,990 CZK (≈ €532) a day, 12 hours 11,990 CZK (≈ €491), weekend 25,980 CZK (≈ €1,063)
-- Daily price by rental length: 1–3 days 12,990 CZK (≈ €532), 4–10 days 12,390 CZK (≈ €507), 11–21 days 10,990 CZK (≈ €450), 22–30 days 8,990 CZK (≈ €368), 31+ days 6,990 CZK (≈ €286)
-- Deposit: 100,000 CZK (≈ €4,092)
+- Price: from 12,990 CZK (≈ €531) a day, 12 hours 11,990 CZK (≈ €490), weekend 25,980 CZK (≈ €1,062)
+- Daily price by rental length: 1–3 days 12,990 CZK (≈ €531), 4–10 days 12,390 CZK (≈ €506), 11–21 days 10,990 CZK (≈ €449), 22–30 days 8,990 CZK (≈ €367), 31+ days 6,990 CZK (≈ €286)
+- Deposit: 100,000 CZK (≈ €4,087)
 - Included: 100 km a day, extra km 95 CZK
 - Good for: weddings, corporate events, birthdays, photo & video shoots
 
@@ -114,9 +114,9 @@ URL: https://aurorarent.cz/en/cars/mercedes-amg-gt-63-s/
 - Year: 2019
 - Power: 639 hp, 0–100 km/h in 3.2 s
 - 5 seats, automatic transmission, petrol
-- Price: from 6,490 CZK (≈ €266) a day, 12 hours 5,490 CZK (≈ €225), weekend 12,980 CZK (≈ €531)
-- Daily price by rental length: 1–3 days 6,490 CZK (≈ €266), 4–10 days 6,166 CZK (≈ €252), 11–21 days 5,841 CZK (≈ €239), 22–30 days 5,517 CZK (≈ €226), 31+ days 5,192 CZK (≈ €212)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Price: from 6,490 CZK (≈ €265) a day, 12 hours 5,490 CZK (≈ €224), weekend 12,980 CZK (≈ €530)
+- Daily price by rental length: 1–3 days 6,490 CZK (≈ €265), 4–10 days 6,166 CZK (≈ €252), 11–21 days 5,841 CZK (≈ €239), 22–30 days 5,517 CZK (≈ €225), 31+ days 5,192 CZK (≈ €212)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 100 km a day, extra km 45 CZK
 - Good for: weddings, proms & balls, birthdays, corporate events
 
@@ -133,9 +133,9 @@ URL: https://aurorarent.cz/en/cars/audi-rs6-avant/
 - Year: 2025
 - Power: 630 hp, 0–100 km/h in 3.4 s
 - 5 seats, automatic transmission, petrol
-- Price: from 10,990 CZK (≈ €450) a day, 12 hours 10,440 CZK (≈ €427), weekend 21,980 CZK (≈ €900)
-- Daily price by rental length: 1–3 days 10,990 CZK (≈ €450), 4–10 days 10,441 CZK (≈ €427), 11–21 days 9,891 CZK (≈ €405), 22–30 days 9,342 CZK (≈ €382), 31+ days 8,792 CZK (≈ €360)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Price: from 10,990 CZK (≈ €449) a day, 12 hours 10,440 CZK (≈ €427), weekend 21,980 CZK (≈ €898)
+- Daily price by rental length: 1–3 days 10,990 CZK (≈ €449), 4–10 days 10,441 CZK (≈ €427), 11–21 days 9,891 CZK (≈ €404), 22–30 days 9,342 CZK (≈ €382), 31+ days 8,792 CZK (≈ €359)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 100 km a day, extra km 75 CZK
 - Good for: bachelor parties, corporate events, birthdays
 
@@ -152,9 +152,9 @@ URL: https://aurorarent.cz/en/cars/bmw-x5-m-competition/
 - Year: 2020
 - Power: 625 hp, 0–100 km/h in 3.8 s
 - 5 seats, automatic transmission, petrol
-- Price: from 5,590 CZK (≈ €229) a day, 12 hours 5,190 CZK (≈ €212), weekend 11,180 CZK (≈ €458)
-- Daily price by rental length: 1–3 days 5,590 CZK (≈ €229), 4–10 days 5,490 CZK (≈ €225), 11–21 days 4,290 CZK (≈ €176), 22–30 days 3,990 CZK (≈ €163), 31+ days 3,590 CZK (≈ €147)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Price: from 5,590 CZK (≈ €228) a day, 12 hours 5,190 CZK (≈ €212), weekend 11,180 CZK (≈ €457)
+- Daily price by rental length: 1–3 days 5,590 CZK (≈ €228), 4–10 days 5,490 CZK (≈ €224), 11–21 days 4,290 CZK (≈ €175), 22–30 days 3,990 CZK (≈ €163), 31+ days 3,590 CZK (≈ €147)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 100 km a day, extra km 38 CZK
 - Good for: corporate events, weddings, bachelor parties
 
@@ -171,9 +171,9 @@ URL: https://aurorarent.cz/en/cars/tesla-cybertruck/
 - Year: 2024
 - Power: 603 hp, 0–100 km/h in 3.8 s
 - 5 seats, automatic transmission, electric
-- Price: from 10,990 CZK (≈ €450) a day, 12 hours 10,440 CZK (≈ €427), weekend 21,980 CZK (≈ €900)
-- Daily price by rental length: 1–3 days 10,990 CZK (≈ €450), 4–10 days 10,441 CZK (≈ €427), 11–21 days 9,891 CZK (≈ €405), 22–30 days 9,342 CZK (≈ €382), 31+ days 8,792 CZK (≈ €360)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Price: from 10,990 CZK (≈ €449) a day, 12 hours 10,440 CZK (≈ €427), weekend 21,980 CZK (≈ €898)
+- Daily price by rental length: 1–3 days 10,990 CZK (≈ €449), 4–10 days 10,441 CZK (≈ €427), 11–21 days 9,891 CZK (≈ €404), 22–30 days 9,342 CZK (≈ €382), 31+ days 8,792 CZK (≈ €359)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 100 km a day, extra km 60 CZK
 - Good for: photo & video shoots, birthdays, corporate events
 
@@ -190,9 +190,9 @@ URL: https://aurorarent.cz/en/cars/mercedes-amg-g63/
 - Year: 2025
 - Power: 585 hp, 0–100 km/h in 4.4 s
 - 5 seats, automatic transmission, petrol
-- Price: from 9,990 CZK (≈ €409) a day, 12 hours 9,490 CZK (≈ €388), weekend 19,980 CZK (≈ €818)
-- Daily price by rental length: 1–3 days 9,990 CZK (≈ €409), 4–10 days 9,491 CZK (≈ €388), 11–21 days 8,991 CZK (≈ €368), 22–30 days 8,492 CZK (≈ €348), 31+ days 7,992 CZK (≈ €327)
-- Deposit: 100,000 CZK (≈ €4,092)
+- Price: from 9,990 CZK (≈ €408) a day, 12 hours 9,490 CZK (≈ €388), weekend 19,980 CZK (≈ €817)
+- Daily price by rental length: 1–3 days 9,990 CZK (≈ €408), 4–10 days 9,491 CZK (≈ €388), 11–21 days 8,991 CZK (≈ €367), 22–30 days 8,492 CZK (≈ €347), 31+ days 7,992 CZK (≈ €327)
+- Deposit: 100,000 CZK (≈ €4,087)
 - Included: 100 km a day, extra km 75 CZK
 - Good for: weddings, corporate events, proms & balls
 
@@ -209,9 +209,9 @@ URL: https://aurorarent.cz/en/cars/audi-r8/
 - Year: 2024
 - Power: 570 hp, 0–100 km/h in 3.7 s
 - 2 seats, automatic transmission, petrol
-- Price: from 7,990 CZK (≈ €327) a day, 12 hours 7,490 CZK (≈ €307), weekend 15,980 CZK (≈ €654)
-- Daily price by rental length: 1–3 days 7,990 CZK (≈ €327), 4–10 days 7,591 CZK (≈ €311), 11–21 days 7,191 CZK (≈ €294), 22–30 days 6,792 CZK (≈ €278), 31+ days 6,392 CZK (≈ €262)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Price: from 7,990 CZK (≈ €327) a day, 12 hours 7,490 CZK (≈ €306), weekend 15,980 CZK (≈ €653)
+- Daily price by rental length: 1–3 days 7,990 CZK (≈ €327), 4–10 days 7,591 CZK (≈ €310), 11–21 days 7,191 CZK (≈ €294), 22–30 days 6,792 CZK (≈ €278), 31+ days 6,392 CZK (≈ €261)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 110 km a day, extra km 75 CZK
 - Good for: birthdays, photo & video shoots, weddings, bachelor parties
 
@@ -228,9 +228,9 @@ URL: https://aurorarent.cz/en/cars/bmw-m3-competition/
 - Year: 2024
 - Power: 530 hp, 0–100 km/h in 3.5 s
 - 4 seats, automatic transmission, petrol
-- Price: from 6,990 CZK (≈ €286) a day, 12 hours 6,790 CZK (≈ €278), weekend 13,980 CZK (≈ €572)
-- Daily price by rental length: 1–3 days 6,990 CZK (≈ €286), 4–10 days 6,641 CZK (≈ €272), 11–21 days 6,291 CZK (≈ €257), 22–30 days 5,942 CZK (≈ €243), 31+ days 5,592 CZK (≈ €229)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Price: from 6,990 CZK (≈ €286) a day, 12 hours 6,790 CZK (≈ €277), weekend 13,980 CZK (≈ €571)
+- Daily price by rental length: 1–3 days 6,990 CZK (≈ €286), 4–10 days 6,641 CZK (≈ €271), 11–21 days 6,291 CZK (≈ €257), 22–30 days 5,942 CZK (≈ €243), 31+ days 5,592 CZK (≈ €229)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 100 km a day, extra km 62 CZK
 - Good for: birthdays, photo & video shoots, bachelor parties, proms & balls
 
@@ -247,9 +247,9 @@ URL: https://aurorarent.cz/en/cars/bmw-m4-cabrio/
 - Year: 2025
 - Power: 510 hp, 0–100 km/h in 3.7 s
 - 4 seats, automatic transmission, petrol
-- Price: from 5,990 CZK (≈ €245) a day, 12 hours 5,490 CZK (≈ €225), weekend 11,980 CZK (≈ €490)
-- Daily price by rental length: 1–3 days 5,990 CZK (≈ €245), 4–10 days 5,691 CZK (≈ €233), 11–21 days 5,391 CZK (≈ €221), 22–30 days 5,092 CZK (≈ €208), 31+ days 4,792 CZK (≈ €196)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Price: from 5,990 CZK (≈ €245) a day, 12 hours 5,490 CZK (≈ €224), weekend 11,980 CZK (≈ €490)
+- Daily price by rental length: 1–3 days 5,990 CZK (≈ €245), 4–10 days 5,691 CZK (≈ €233), 11–21 days 5,391 CZK (≈ €220), 22–30 days 5,092 CZK (≈ €208), 31+ days 4,792 CZK (≈ €196)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 100 km a day, extra km 50 CZK
 - Good for: weddings, photo & video shoots, birthdays
 
@@ -267,8 +267,8 @@ URL: https://aurorarent.cz/en/cars/mercedes-amg-c63/
 - Power: 476 hp, 0–100 km/h in 4.1 s
 - 5 seats, automatic transmission, petrol
 - Price: from 4,990 CZK (≈ €204) a day, 12 hours 4,740 CZK (≈ €194), weekend 9,980 CZK (≈ €408)
-- Daily price by rental length: 1–3 days 4,990 CZK (≈ €204), 4–10 days 4,741 CZK (≈ €194), 11–21 days 4,491 CZK (≈ €184), 22–30 days 4,242 CZK (≈ €174), 31+ days 3,992 CZK (≈ €163)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Daily price by rental length: 1–3 days 4,990 CZK (≈ €204), 4–10 days 4,741 CZK (≈ €194), 11–21 days 4,491 CZK (≈ €184), 22–30 days 4,242 CZK (≈ €173), 31+ days 3,992 CZK (≈ €163)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 100 km a day, extra km 32 CZK
 - Good for: birthdays, bachelor parties, proms & balls
 
@@ -285,9 +285,9 @@ URL: https://aurorarent.cz/en/cars/bmw-m2/
 - Year: 2024
 - Power: 460 hp, 0–100 km/h in 3.7 s
 - 4 seats, automatic transmission, petrol
-- Price: from 3,990 CZK (≈ €163) a day, 12 hours 3,790 CZK (≈ €155), weekend 7,980 CZK (≈ €327)
-- Daily price by rental length: 1–3 days 3,990 CZK (≈ €163), 4–10 days 3,791 CZK (≈ €155), 11–21 days 3,591 CZK (≈ €147), 22–30 days 3,392 CZK (≈ €139), 31+ days 3,192 CZK (≈ €131)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Price: from 3,990 CZK (≈ €163) a day, 12 hours 3,790 CZK (≈ €155), weekend 7,980 CZK (≈ €326)
+- Daily price by rental length: 1–3 days 3,990 CZK (≈ €163), 4–10 days 3,791 CZK (≈ €155), 11–21 days 3,591 CZK (≈ €147), 22–30 days 3,392 CZK (≈ €139), 31+ days 3,192 CZK (≈ €130)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 130 km a day, extra km 35 CZK
 - Good for: birthdays, photo & video shoots, bachelor parties
 
@@ -304,9 +304,9 @@ URL: https://aurorarent.cz/en/cars/porsche-cayman-gt4-manthey/
 - Year: 2020
 - Power: 420 hp, 0–100 km/h in 4.4 s
 - 2 seats, manual transmission, petrol
-- Price: from 7,990 CZK (≈ €327) a day, 12 hours 7,590 CZK (≈ €311), weekend 15,980 CZK (≈ €654)
-- Daily price by rental length: 1–3 days 7,990 CZK (≈ €327), 4–10 days 7,591 CZK (≈ €311), 11–21 days 7,191 CZK (≈ €294), 22–30 days 6,792 CZK (≈ €278), 31+ days 6,392 CZK (≈ €262)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Price: from 7,990 CZK (≈ €327) a day, 12 hours 7,590 CZK (≈ €310), weekend 15,980 CZK (≈ €653)
+- Daily price by rental length: 1–3 days 7,990 CZK (≈ €327), 4–10 days 7,591 CZK (≈ €310), 11–21 days 7,191 CZK (≈ €294), 22–30 days 6,792 CZK (≈ €278), 31+ days 6,392 CZK (≈ €261)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 100 km a day, extra km 55 CZK
 - Good for: birthdays, photo & video shoots
 
@@ -323,9 +323,9 @@ URL: https://aurorarent.cz/en/cars/audi-rs3/
 - Year: 2023
 - Power: 400 hp, 0–100 km/h in 3.8 s
 - 5 seats, automatic transmission, petrol
-- Price: from 6,490 CZK (≈ €266) a day, 12 hours 5,990 CZK (≈ €245), weekend 12,980 CZK (≈ €531)
-- Daily price by rental length: 1–3 days 6,490 CZK (≈ €266), 4–10 days 6,166 CZK (≈ €252), 11–21 days 5,841 CZK (≈ €239), 22–30 days 5,517 CZK (≈ €226), 31+ days 5,192 CZK (≈ €212)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Price: from 6,490 CZK (≈ €265) a day, 12 hours 5,990 CZK (≈ €245), weekend 12,980 CZK (≈ €530)
+- Daily price by rental length: 1–3 days 6,490 CZK (≈ €265), 4–10 days 6,166 CZK (≈ €252), 11–21 days 5,841 CZK (≈ €239), 22–30 days 5,517 CZK (≈ €225), 31+ days 5,192 CZK (≈ €212)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 100 km a day, extra km 44 CZK
 - Good for: birthdays, bachelor parties, photo & video shoots
 
@@ -342,9 +342,9 @@ URL: https://aurorarent.cz/en/cars/mercedes-amg-sl43/
 - Year: 2026
 - Power: 381 hp, 0–100 km/h in 4.9 s
 - 4 seats, automatic transmission, petrol
-- Price: from 5,590 CZK (≈ €229) a day, 12 hours 5,090 CZK (≈ €208), weekend 11,180 CZK (≈ €458)
-- Daily price by rental length: 1–3 days 5,590 CZK (≈ €229), 4–10 days 5,311 CZK (≈ €217), 11–21 days 5,031 CZK (≈ €206), 22–30 days 4,752 CZK (≈ €194), 31+ days 4,472 CZK (≈ €183)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Price: from 5,590 CZK (≈ €228) a day, 12 hours 5,090 CZK (≈ €208), weekend 11,180 CZK (≈ €457)
+- Daily price by rental length: 1–3 days 5,590 CZK (≈ €228), 4–10 days 5,311 CZK (≈ €217), 11–21 days 5,031 CZK (≈ €206), 22–30 days 4,752 CZK (≈ €194), 31+ days 4,472 CZK (≈ €183)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 100 km a day, extra km 45 CZK
 - Good for: weddings, photo & video shoots, birthdays
 
@@ -361,9 +361,9 @@ URL: https://aurorarent.cz/en/cars/dodge-challenger/
 - Year: 2015
 - Power: 375 hp, 0–100 km/h in 5.3 s
 - 4 seats, automatic transmission, petrol
-- Price: from 3,490 CZK (≈ €143) a day, 12 hours 3,320 CZK (≈ €136), weekend 6,980 CZK (≈ €286)
-- Daily price by rental length: 1–3 days 3,490 CZK (≈ €143), 4–10 days 3,316 CZK (≈ €136), 11–21 days 3,141 CZK (≈ €129), 22–30 days 2,967 CZK (≈ €121), 31+ days 2,792 CZK (≈ €114)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Price: from 3,490 CZK (≈ €143) a day, 12 hours 3,320 CZK (≈ €136), weekend 6,980 CZK (≈ €285)
+- Daily price by rental length: 1–3 days 3,490 CZK (≈ €143), 4–10 days 3,316 CZK (≈ €136), 11–21 days 3,141 CZK (≈ €128), 22–30 days 2,967 CZK (≈ €121), 31+ days 2,792 CZK (≈ €114)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 100 km a day, extra km 30 CZK
 - Good for: bachelor parties, birthdays, photo & video shoots
 
@@ -381,8 +381,8 @@ URL: https://aurorarent.cz/en/cars/mercedes-cls-400d/
 - Power: 340 hp, 0–100 km/h in 5.2 s
 - 5 seats, automatic transmission, diesel
 - Price: from 4,990 CZK (≈ €204) a day, 12 hours 4,740 CZK (≈ €194), weekend 9,980 CZK (≈ €408)
-- Daily price by rental length: 1–3 days 4,990 CZK (≈ €204), 4–10 days 4,741 CZK (≈ €194), 11–21 days 4,491 CZK (≈ €184), 22–30 days 4,242 CZK (≈ €174), 31+ days 3,992 CZK (≈ €163)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Daily price by rental length: 1–3 days 4,990 CZK (≈ €204), 4–10 days 4,741 CZK (≈ €194), 11–21 days 4,491 CZK (≈ €184), 22–30 days 4,242 CZK (≈ €173), 31+ days 3,992 CZK (≈ €163)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 100 km a day, extra km 39 CZK
 - Good for: weddings, corporate events, proms & balls
 
@@ -399,9 +399,9 @@ URL: https://aurorarent.cz/en/cars/volkswagen-golf-r/
 - Year: 2024
 - Power: 333 hp, 0–100 km/h in 4.6 s
 - 5 seats, automatic transmission, petrol
-- Price: from 3,990 CZK (≈ €163) a day, 12 hours 3,490 CZK (≈ €143), weekend 7,980 CZK (≈ €327)
-- Daily price by rental length: 1–3 days 3,990 CZK (≈ €163), 4–10 days 3,791 CZK (≈ €155), 11–21 days 3,591 CZK (≈ €147), 22–30 days 3,392 CZK (≈ €139), 31+ days 3,192 CZK (≈ €131)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Price: from 3,990 CZK (≈ €163) a day, 12 hours 3,490 CZK (≈ €143), weekend 7,980 CZK (≈ €326)
+- Daily price by rental length: 1–3 days 3,990 CZK (≈ €163), 4–10 days 3,791 CZK (≈ €155), 11–21 days 3,591 CZK (≈ €147), 22–30 days 3,392 CZK (≈ €139), 31+ days 3,192 CZK (≈ €130)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 130 km a day, extra km 39 CZK
 - Good for: birthdays, bachelor parties
 
@@ -418,9 +418,9 @@ URL: https://aurorarent.cz/en/cars/mercedes-s-350d/
 - Year: 2021
 - Power: 330 hp, 0–100 km/h in 5.4 s
 - 5 seats, automatic transmission, diesel
-- Price: from 5,999 CZK (≈ €246) a day, 12 hours 5,499 CZK (≈ €225), weekend 11,998 CZK (≈ €491)
-- Daily price by rental length: 1–3 days 5,999 CZK (≈ €246), 4–10 days 5,599 CZK (≈ €229), 11–21 days 4,299 CZK (≈ €176), 22–30 days 3,299 CZK (≈ €135), 31+ days 2,999 CZK (≈ €123)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Price: from 5,999 CZK (≈ €245) a day, 12 hours 5,499 CZK (≈ €225), weekend 11,998 CZK (≈ €490)
+- Daily price by rental length: 1–3 days 5,999 CZK (≈ €245), 4–10 days 5,599 CZK (≈ €229), 11–21 days 4,299 CZK (≈ €176), 22–30 days 3,299 CZK (≈ €135), 31+ days 2,999 CZK (≈ €123)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 100 km a day, extra km 45 CZK
 - Good for: weddings, corporate events, proms & balls
 
@@ -438,8 +438,8 @@ URL: https://aurorarent.cz/en/cars/mercedes-amg-a35/
 - Power: 306 hp, 0–100 km/h in 4.7 s
 - 5 seats, automatic transmission, petrol
 - Price: from 5,990 CZK (≈ €245) a day, 12 hours 5,690 CZK (≈ €233), weekend 11,980 CZK (≈ €490)
-- Daily price by rental length: 1–3 days 5,990 CZK (≈ €245), 4–10 days 5,691 CZK (≈ €233), 11–21 days 5,391 CZK (≈ €221), 22–30 days 5,092 CZK (≈ €208), 31+ days 4,792 CZK (≈ €196)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Daily price by rental length: 1–3 days 5,990 CZK (≈ €245), 4–10 days 5,691 CZK (≈ €233), 11–21 days 5,391 CZK (≈ €220), 22–30 days 5,092 CZK (≈ €208), 31+ days 4,792 CZK (≈ €196)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 100 km a day, extra km 35 CZK
 - Good for: birthdays, bachelor parties
 
@@ -456,9 +456,9 @@ URL: https://aurorarent.cz/en/cars/alpine-a110-gts/
 - Year: 2024
 - Power: 300 hp, 0–100 km/h in 4.2 s
 - 2 seats, automatic transmission, petrol
-- Price: from 5,517 CZK (≈ €226) a day (special offer, normally 6,490 CZK (≈ €266)), 12 hours 5,262 CZK (≈ €215), weekend 11,034 CZK (≈ €452)
-- Daily price by rental length: 1–3 days 5,517 CZK (≈ €226), 4–10 days 5,241 CZK (≈ €214), 11–21 days 4,965 CZK (≈ €203), 22–30 days 4,689 CZK (≈ €192), 31+ days 4,413 CZK (≈ €181)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Price: from 5,517 CZK (≈ €225) a day (special offer, normally 6,490 CZK (≈ €265)), 12 hours 5,262 CZK (≈ €215), weekend 11,034 CZK (≈ €451)
+- Daily price by rental length: 1–3 days 5,517 CZK (≈ €225), 4–10 days 5,241 CZK (≈ €214), 11–21 days 4,965 CZK (≈ €203), 22–30 days 4,689 CZK (≈ €192), 31+ days 4,413 CZK (≈ €180)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 50 km a day, extra km 34 CZK
 - Good for: photo & video shoots, birthdays
 
@@ -475,9 +475,9 @@ URL: https://aurorarent.cz/en/cars/bmw-x6/
 - Year: 2024
 - Power: 298 hp, 0–100 km/h in 6.1 s
 - 5 seats, automatic transmission, diesel
-- Price: from 5,990 CZK (≈ €245) a day, 12 hours 5,490 CZK (≈ €225), weekend 11,980 CZK (≈ €490)
-- Daily price by rental length: 1–3 days 5,990 CZK (≈ €245), 4–10 days 5,691 CZK (≈ €233), 11–21 days 5,391 CZK (≈ €221), 22–30 days 5,092 CZK (≈ €208), 31+ days 4,792 CZK (≈ €196)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Price: from 5,990 CZK (≈ €245) a day, 12 hours 5,490 CZK (≈ €224), weekend 11,980 CZK (≈ €490)
+- Daily price by rental length: 1–3 days 5,990 CZK (≈ €245), 4–10 days 5,691 CZK (≈ €233), 11–21 days 5,391 CZK (≈ €220), 22–30 days 5,092 CZK (≈ €208), 31+ days 4,792 CZK (≈ €196)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 100 km a day, extra km 50 CZK
 - Good for: weddings, corporate events, photo & video shoots
 
@@ -495,8 +495,8 @@ URL: https://aurorarent.cz/en/cars/bmw-x6-30d/
 - Power: 298 hp, 0–100 km/h in 6.1 s
 - 5 seats, automatic transmission, diesel
 - Price: from 5,990 CZK (≈ €245) a day, 12 hours 5,690 CZK (≈ €233), weekend 11,980 CZK (≈ €490)
-- Daily price by rental length: 1–3 days 5,990 CZK (≈ €245), 4–10 days 5,691 CZK (≈ €233), 11–21 days 5,391 CZK (≈ €221), 22–30 days 5,092 CZK (≈ €208), 31+ days 4,792 CZK (≈ €196)
-- Deposit: 35,000 CZK (≈ €1,432)
+- Daily price by rental length: 1–3 days 5,990 CZK (≈ €245), 4–10 days 5,691 CZK (≈ €233), 11–21 days 5,391 CZK (≈ €220), 22–30 days 5,092 CZK (≈ €208), 31+ days 4,792 CZK (≈ €196)
+- Deposit: 35,000 CZK (≈ €1,430)
 - Included: 100 km a day, extra km 31 CZK
 - Good for: corporate events, weddings
 
@@ -510,7 +510,7 @@ A BMW X6 30d rental is a good choice when you are going to a corporate event or 
 ### Sports Car Rental in Prague
 URL: https://aurorarent.cz/en/sports-car-rental-prague/
 From the Dodge Challenger to the 727 hp BMW M5. Two-seat Audi R8 and Porsche GT4, AMG saloons for four and the RS6 estate. By the day, the weekend or the month.
-Cars: BMW M5 (from 9,990 CZK (≈ €409)), Mercedes-AMG C63 S E Performance (from 6,490 CZK (≈ €266)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €266)), Audi RS6 Avant (from 10,990 CZK (≈ €450)), Audi R8 (from 7,990 CZK (≈ €327)), BMW M3 Competition (from 6,990 CZK (≈ €286)), Mercedes-AMG C63 (from 4,990 CZK (≈ €204)), BMW M2 (from 3,990 CZK (≈ €163)), Porsche Cayman GT4 MR (from 7,990 CZK (≈ €327)), Audi RS3 (from 6,490 CZK (≈ €266)), Dodge Challenger (from 3,490 CZK (≈ €143)), Volkswagen Golf R (from 3,990 CZK (≈ €163)), Mercedes-AMG A35 (from 5,990 CZK (≈ €245)), Alpine A110 GTS (from 5,517 CZK (≈ €226))
+Cars: BMW M5 (from 9,990 CZK (≈ €408)), Mercedes-AMG C63 S E Performance (from 6,490 CZK (≈ €265)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €265)), Audi RS6 Avant (from 10,990 CZK (≈ €449)), Audi R8 (from 7,990 CZK (≈ €327)), BMW M3 Competition (from 6,990 CZK (≈ €286)), Mercedes-AMG C63 (from 4,990 CZK (≈ €204)), BMW M2 (from 3,990 CZK (≈ €163)), Porsche Cayman GT4 MR (from 7,990 CZK (≈ €327)), Audi RS3 (from 6,490 CZK (≈ €265)), Dodge Challenger (from 3,490 CZK (≈ €143)), Volkswagen Golf R (from 3,990 CZK (≈ €163)), Mercedes-AMG A35 (from 5,990 CZK (≈ €245)), Alpine A110 GTS (from 5,517 CZK (≈ €225))
 
 Two seats or five: The Audi R8, Porsche Cayman GT4 MR and Alpine A110 GTS have two seats; they are drivers' cars. If there are four or five of you, take the BMW M3, M5, Mercedes-AMG C63 or GT 63 S.
 
@@ -524,7 +524,7 @@ A: A category B (car) licence and being 18 or over is enough. If your licence wa
 ### Convertible Car Hire in Prague
 URL: https://aurorarent.cz/en/convertible-rental-prague/
 The BMW M4 Cabrio and the yellow Mercedes-AMG SL43. Roof down, four seats and wedding photos nobody will miss.
-Cars: BMW M4 Cabrio (from 5,990 CZK (≈ €245)), Mercedes-AMG SL43 (from 5,590 CZK (≈ €229))
+Cars: BMW M4 Cabrio (from 5,990 CZK (≈ €245)), Mercedes-AMG SL43 (from 5,590 CZK (≈ €228))
 
 For a wedding: The SL43 also does weddings with a chauffeur. A chauffeur in a suit for the whole day, fuel, delivery in Prague and ribbons are included.
 
@@ -536,10 +536,10 @@ Q: Can I hire a convertible with a chauffeur?
 A: Yes. For weddings the SL43 comes with a chauffeur from €241, including a chauffeur in a suit, fuel, delivery in Prague and ribbons.
 
 Q: Which convertible is better, the M4 or the SL43?
-A: The BMW M4 Cabrio has 510 hp, reaches 100 km/h in 3.7 s and costs from €245 a day and €490 for a weekend. The Mercedes-AMG SL43 has 381 hp, is calmer and bright yellow, and costs from €229 a day and €458 for a weekend. Take the M4 for driving and the SL43 for weddings and photos.
+A: The BMW M4 Cabrio has 510 hp, reaches 100 km/h in 3.7 s and costs from €245 a day and €490 for a weekend. The Mercedes-AMG SL43 has 381 hp, is calmer and bright yellow, and costs from €228 a day and €457 for a weekend. Take the M4 for driving and the SL43 for weddings and photos.
 
 Q: Can I rent a convertible for a few hours?
-A: Yes, the shortest rental is 12 hours. The M4 Cabrio costs €225 for that time and the SL43 €208.
+A: Yes, the shortest rental is 12 hours. The M4 Cabrio costs €224 for that time and the SL43 €208.
 
 Q: Where can I go from Prague with the roof down?
 A: For an afternoon, the Vltava loop via Štěchovice and Slapy is about 90 km and fits within the kilometres included. Křivoklát Castle and the Berounka valley make a loop of about 120 km and just over two hours of driving, so give it a full day.
@@ -547,22 +547,22 @@ A: For an afternoon, the Vltava loop via Štěchovice and Slapy is about 90 km a
 ### Luxury SUV Rental in Prague
 URL: https://aurorarent.cz/en/suv-rental-prague/
 Lamborghini Urus, Mercedes-AMG G63, BMW X5 M and two BMW X6s. Five seats, a big boot and a car that looks right outside a wedding venue or a hotel.
-Cars: Lamborghini Urus (from 12,990 CZK (≈ €532)), BMW X5 M Competition (from 5,590 CZK (≈ €229)), Mercedes-AMG G63 (from 9,990 CZK (≈ €409)), BMW X6 (from 5,990 CZK (≈ €245)), BMW X6 30d (from 5,990 CZK (≈ €245))
+Cars: Lamborghini Urus (from 12,990 CZK (≈ €531)), BMW X5 M Competition (from 5,590 CZK (≈ €228)), Mercedes-AMG G63 (from 9,990 CZK (≈ €408)), BMW X6 (from 5,990 CZK (≈ €245)), BMW X6 30d (from 5,990 CZK (≈ €245))
 
-Urus and G63 for a grand arrival: The Lamborghini Urus has 650 hp, the boxy G63 585 hp, and the whole street turns to look. For weddings the G63 also comes with a chauffeur from €340.
+Urus and G63 for a grand arrival: The Lamborghini Urus has 650 hp, the boxy G63 585 hp, and the whole street turns to look. For weddings the G63 also comes with a chauffeur from €339.
 
 X6 for longer trips: The BMW X6 30d is a diesel SUV coupé for five, comfortable for a weekend away from Prague too.
 
 For families and companies: Every SUV has five seats. They suit a family celebration, ferrying guests or a corporate event.
 
 Q: Why is the deposit higher for the Urus and G63?
-A: The Urus and G63 are among the most expensive cars in the fleet, so their deposit is €4,092. For the BMW X5 M and X6 it is €1,432. We refund the deposit after the car is returned.
+A: The Urus and G63 are among the most expensive cars in the fleet, so their deposit is €4,087. For the BMW X5 M and X6 it is €1,430. We refund the deposit after the car is returned.
 
 Q: Which SUV is the fastest?
-A: The Lamborghini Urus: 650 hp and 0 to 100 km/h in 3.6 s. The BMW X5 M Competition is close behind with 625 hp and 3.8 s, for less than half the price: from €229 a day and €458 for a weekend.
+A: The Lamborghini Urus: 650 hp and 0 to 100 km/h in 3.6 s. The BMW X5 M Competition is close behind with 625 hp and 3.8 s, for less than half the price: from €228 a day and €457 for a weekend.
 
 Q: How much does it cost to rent a Mercedes G63 in Prague?
-A: The G63 costs from €409 a day and €818 for a weekend. That includes 100 km a day and comprehensive insurance.
+A: The G63 costs from €408 a day and €817 for a weekend. That includes 100 km a day and comprehensive insurance.
 
 Q: Do you have a diesel SUV?
 A: Yes, both BMW X6s are diesels. They have 298 hp and five seats, and cost from €245 a day and €490 for a weekend.
@@ -570,11 +570,11 @@ A: Yes, both BMW X6s are diesels. They have 298 hp and five seats, and cost from
 ### Limousine Hire in Prague with Chauffeur
 URL: https://aurorarent.cz/en/limousine-rental-prague/
 The Mercedes S-Class and CLS 400d, elegant saloons for five. For a wedding, a business transfer or an evening in the city.
-Cars: Mercedes CLS 400d (from 4,990 CZK (≈ €204)), Mercedes S 350d (from 5,999 CZK (≈ €246))
+Cars: Mercedes CLS 400d (from 4,990 CZK (≈ €204)), Mercedes S 350d (from 5,999 CZK (≈ €245))
 
 For a wedding with a chauffeur: The CLS with a chauffeur costs from €225 for a wedding. A chauffeur in a suit for the whole day, fuel, delivery in Prague and ribbons are included.
 
-For business: Picking up a business partner, a director or event guests, from Václav Havel Airport or a hotel; delivery in Prague costs €41, outside Prague €1.64 per km. Longer rentals can be arranged too.
+For business: Picking up a business partner, a director or event guests, from Václav Havel Airport or a hotel; delivery in Prague costs €41, outside Prague an extra €1.23 to €3.88 per km, depending on the car. Longer rentals can be arranged too.
 
 A quiet ride: No loud exhaust, a quiet diesel and five seats. The S-Class also has air suspension and lounge-like room in the back; for a long journey we have nothing more comfortable.
 
@@ -582,10 +582,10 @@ Q: How much is a CLS with a chauffeur for a wedding?
 A: From €225. The price includes a chauffeur in a suit for the whole day, fuel, delivery in Prague and ribbons.
 
 Q: S-Class or CLS?
-A: The S-Class is bigger and has the most room in the back, so it suits anyone being driven. The CLS is lower and sportier and looks better in wedding photos. The S-Class costs from €246 a day and €491 for a weekend, the CLS from €204 a day and €408 for a weekend.
+A: The S-Class is bigger and has the most room in the back, so it suits anyone being driven. The CLS is lower and sportier and looks better in wedding photos. The S-Class costs from €245 a day and €490 for a weekend, the CLS from €204 a day and €408 for a weekend.
 
 Q: Can I drive the limousine myself?
-A: Yes. You need to be 18, hold a category B licence and leave a deposit of €1,432, which we return after the car comes back.
+A: Yes. You need to be 18, hold a category B licence and leave a deposit of €1,430, which we return after the car comes back.
 
 Q: Can a limousine pick us up at Prague Airport?
 A: Yes, we deliver to Václav Havel Airport for €41. If you want a chauffeur too, put the time and destination in your inquiry and we tell you the price in advance.
@@ -593,7 +593,7 @@ A: Yes, we deliver to Václav Havel Airport for €41. If you want a chauffeur t
 ### Rent a Tesla Cybertruck in Prague
 URL: https://aurorarent.cz/en/electric-car-rental-prague/
 A stainless-steel pickup with 603 hp and five seats. For photo shoots, videos and events where everyone should turn around.
-Cars: Tesla Cybertruck (from 10,990 CZK (≈ €450))
+Cars: Tesla Cybertruck (from 10,990 CZK (≈ €449))
 
 For photo and video shoots: Angular stainless steel never gets lost in a photo. Photographers, video makers and brands hire the Cybertruck for shoots and product events.
 
@@ -602,13 +602,13 @@ Five seats and a bed: Five people fit inside, and the bed at the back takes your
 Quiet but quick: 603 hp and almost no sound. You feel the acceleration more than you hear it.
 
 Q: How much does it cost to rent a Tesla Cybertruck for a weekend?
-A: A weekend costs €900, one day €450 and 12 hours €427.
+A: A weekend costs €898, one day €449 and 12 hours €427.
 
 Q: How fast is the Cybertruck?
 A: It has 603 hp and goes from 0 to 100 km/h in 3.8 s, quicker than many sports cars.
 
 Q: Can we hire the Cybertruck for filming or a company event?
-A: Yes. Tell us the place, the day and how long you need it. We deliver in Prague for €41 and outside Prague for €1.64 per km, and if you'd rather not drive, we send a chauffeur.
+A: Yes. Tell us the place, the day and how long you need it. We deliver in Prague for €41 and outside Prague for an extra €1.23 to €3.88 per km, depending on the car, and if you'd rather not drive, we send a chauffeur.
 
 Q: Do you have other electric cars?
 A: The Cybertruck is the only fully electric car for now. Some of our sports cars, such as the BMW M5, are hybrids.
@@ -616,16 +616,16 @@ A: The Cybertruck is the only fully electric car for now. Some of our sports car
 ### Supercar Rental in Prague
 URL: https://aurorarent.cz/en/supercar-rental-prague/
 Audi R8 V10, a track-focused Porsche Cayman GT4 MR and fast cars for five. For 12 hours, a day or a weekend.
-Cars: Audi R8 (from 7,990 CZK (≈ €327)), Porsche Cayman GT4 MR (from 7,990 CZK (≈ €327)), Lamborghini Urus (from 12,990 CZK (≈ €532)), BMW M5 (from 9,990 CZK (≈ €409)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €266)), Audi RS6 Avant (from 10,990 CZK (≈ €450))
+Cars: Audi R8 (from 7,990 CZK (≈ €327)), Porsche Cayman GT4 MR (from 7,990 CZK (≈ €327)), Lamborghini Urus (from 12,990 CZK (≈ €531)), BMW M5 (from 9,990 CZK (≈ €408)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €265)), Audi RS6 Avant (from 10,990 CZK (≈ €449))
 
-The real supercar: The Audi R8 has a V10 behind the seats, 570 hp and two seats. It costs from €327 a day and €654 for a weekend.
+The real supercar: The Audi R8 has a V10 behind the seats, 570 hp and two seats. It costs from €327 a day and €653 for a weekend.
 
-A Porsche for corners: The Cayman GT4 with the Manthey package has a naturally aspirated flat-six, 420 hp and a manual gearbox. It costs from €327 a day and €654 for a weekend.
+A Porsche for corners: The Cayman GT4 with the Manthey package has a naturally aspirated flat-six, 420 hp and a manual gearbox. It costs from €327 a day and €653 for a weekend.
 
 Just as fast with five: The BMW M5 has 727 hp and the Lamborghini Urus reaches 100 km/h in 3.6 s. On paper they aren't supercars, but your friends fit in too.
 
 Q: How much does it cost to rent a supercar in Prague for a day?
-A: The Audi R8 costs €327, the Porsche Cayman GT4 MR €327, the BMW M5 €409 and the Lamborghini Urus €532. A weekend counts as two days.
+A: The Audi R8 costs €327, the Porsche Cayman GT4 MR €327, the BMW M5 €408 and the Lamborghini Urus €531. A weekend counts as two days.
 
 Q: Can I rent a Ferrari or a Lamborghini Huracán?
 A: They are not in our fleet; the Lamborghini we have is the Urus. We source exotic cars on request: send us your dates and the model, and we tell you whether it is possible and for how much.
@@ -642,7 +642,7 @@ A: Yes, liability and collision insurance are included. If there is damage, you 
 ### Luxury Car Rental in Prague
 URL: https://aurorarent.cz/en/luxury-car-rental-prague/
 Lamborghini Urus, Mercedes-AMG G63, S-Class, Audi R8 and more. Drive it yourself or have us send a chauffeur.
-Cars: Lamborghini Urus (from 12,990 CZK (≈ €532)), Mercedes-AMG G63 (from 9,990 CZK (≈ €409)), Mercedes S 350d (from 5,999 CZK (≈ €246)), Mercedes CLS 400d (from 4,990 CZK (≈ €204)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €266)), Mercedes-AMG SL43 (from 5,590 CZK (≈ €229)), Audi R8 (from 7,990 CZK (≈ €327)), BMW M5 (from 9,990 CZK (≈ €409)), Audi RS6 Avant (from 10,990 CZK (≈ €450))
+Cars: Lamborghini Urus (from 12,990 CZK (≈ €531)), Mercedes-AMG G63 (from 9,990 CZK (≈ €408)), Mercedes S 350d (from 5,999 CZK (≈ €245)), Mercedes CLS 400d (from 4,990 CZK (≈ €204)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €265)), Mercedes-AMG SL43 (from 5,590 CZK (≈ €228)), Audi R8 (from 7,990 CZK (≈ €327)), BMW M5 (from 9,990 CZK (≈ €408)), Audi RS6 Avant (from 10,990 CZK (≈ €449))
 
 Be driven: For a wedding, a dinner or a business partner, take the Mercedes S-Class or the CLS 400d. We can send a chauffeur with any car; for weddings the suit, ribbons, fuel and delivery in Prague are included.
 
@@ -659,11 +659,11 @@ A: We can arrange exotic cars such as a Ferrari or another Lamborghini on reques
 ### American Car Rental in Prague
 URL: https://aurorarent.cz/en/american-car-rental-prague/
 A Dodge Challenger with a HEMI V8 and a Tesla Cybertruck. Two American cars you won't see on every corner in Prague.
-Cars: Dodge Challenger (from 3,490 CZK (≈ €143)), Tesla Cybertruck (from 10,990 CZK (≈ €450))
+Cars: Dodge Challenger (from 3,490 CZK (≈ €143)), Tesla Cybertruck (from 10,990 CZK (≈ €449))
 
-Challenger, the muscle car: A HEMI V8, red paint, an automatic gearbox and four seats. It is also the most affordable car we have, from €143 a day and €286 for a weekend.
+Challenger, the muscle car: A HEMI V8, red paint, an automatic gearbox and four seats. It is also the most affordable car we have, from €143 a day and €285 for a weekend.
 
-Cybertruck, the electric pickup: 603 hp, 0 to 100 km/h in 3.8 s and five seats. It costs from €450 a day and €900 for a weekend. It suits a music video, a company event or simply a try-out.
+Cybertruck, the electric pickup: 603 hp, 0 to 100 km/h in 3.8 s and five seats. It costs from €449 a day and €898 for a weekend. It suits a music video, a company event or simply a try-out.
 
 For a party or a photo shoot: An American car does half the work in photos. Tell us what you are planning and we suggest which of the two fits better.
 
@@ -671,7 +671,7 @@ Q: Can I rent a Ford Mustang in Prague?
 A: We don't have a Mustang. The closest car is our Dodge Challenger: a two-door V8 coupé with 375 hp, from €143 a day.
 
 Q: How much does it cost to rent a Tesla Cybertruck?
-A: The Cybertruck costs from €450 a day and €900 for a weekend. We don't have any other Tesla.
+A: The Cybertruck costs from €449 a day and €898 for a weekend. We don't have any other Tesla.
 
 Q: Is an American car hard to drive?
 A: No. The Challenger has an automatic gearbox and a category B licence is enough. We show you the car when you pick it up.
@@ -682,7 +682,7 @@ A: Yes. We can send a chauffeur with any car and tell you the price in advance, 
 ### BMW M Rental in Prague
 URL: https://aurorarent.cz/en/bmw-rental-prague/
 Rent a BMW M2, M3 Competition, M4 Convertible, M5, X5 M or X6 in Prague. From a small rear-wheel-drive coupé to a 727 hp saloon.
-Cars: BMW M2 (from 3,990 CZK (≈ €163)), BMW X5 M Competition (from 5,590 CZK (≈ €229)), BMW M4 Cabrio (from 5,990 CZK (≈ €245)), BMW X6 (from 5,990 CZK (≈ €245)), BMW X6 30d (from 5,990 CZK (≈ €245)), BMW M3 Competition (from 6,990 CZK (≈ €286)), BMW M5 (from 9,990 CZK (≈ €409))
+Cars: BMW M2 (from 3,990 CZK (≈ €163)), BMW X5 M Competition (from 5,590 CZK (≈ €228)), BMW M4 Cabrio (from 5,990 CZK (≈ €245)), BMW X6 (from 5,990 CZK (≈ €245)), BMW X6 30d (from 5,990 CZK (≈ €245)), BMW M3 Competition (from 6,990 CZK (≈ €286)), BMW M5 (from 9,990 CZK (≈ €408))
 
 M2 or M3: The M2 is smaller, has 460 hp and sends all of it to the rear wheels. The M3 Competition has 530 hp, an Akrapovič exhaust and more room for adults in the back. The M2 is the cheapest BMW we rent, from €163 a day.
 
@@ -699,7 +699,7 @@ A: Yes. You need to be 18 or over and hold a category B driving licence.
 ### Mercedes & AMG Rental in Prague
 URL: https://aurorarent.cz/en/mercedes-rental-prague/
 Rent a Mercedes-AMG C63, GT 63 S, G63 G-Wagon, SL43 or A35. For a quiet ride, take the S-Class or CLS, with a chauffeur if you like.
-Cars: Mercedes-AMG C63 (from 4,990 CZK (≈ €204)), Mercedes CLS 400d (from 4,990 CZK (≈ €204)), Mercedes-AMG SL43 (from 5,590 CZK (≈ €229)), Mercedes-AMG A35 (from 5,990 CZK (≈ €245)), Mercedes S 350d (from 5,999 CZK (≈ €246)), Mercedes-AMG C63 S E Performance (from 6,490 CZK (≈ €266)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €266)), Mercedes-AMG G63 (from 9,990 CZK (≈ €409))
+Cars: Mercedes-AMG C63 (from 4,990 CZK (≈ €204)), Mercedes CLS 400d (from 4,990 CZK (≈ €204)), Mercedes-AMG SL43 (from 5,590 CZK (≈ €228)), Mercedes-AMG A35 (from 5,990 CZK (≈ €245)), Mercedes S 350d (from 5,999 CZK (≈ €245)), Mercedes-AMG C63 S E Performance (from 6,490 CZK (≈ €265)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €265)), Mercedes-AMG G63 (from 9,990 CZK (≈ €408))
 
 Two different C63s: The older C63 has a twin-turbo V8, 476 hp and rear-wheel drive. The newer C63 S E Performance is a hybrid with 680 hp and all-wheel drive. Rent the first for the sound, the second for the acceleration.
 
@@ -708,7 +708,7 @@ GT 63 S and the G-Wagon: The four-door GT 63 S has 639 hp and seats five. The bo
 S-Class and CLS with a chauffeur: Both run on a quiet diesel. The S-Class has the most comfortable back seats we offer, and the CLS is our wedding car with a chauffeur in a suit.
 
 Q: How much does it cost to rent a G-Wagon in Prague?
-A: The Mercedes-AMG G63 costs from €409 a day. For a wedding with a chauffeur it starts at €340, including a chauffeur in a suit, fuel, delivery in Prague and ribbons.
+A: The Mercedes-AMG G63 costs from €408 a day. For a wedding with a chauffeur it starts at €339, including a chauffeur in a suit, fuel, delivery in Prague and ribbons.
 
 Q: Is your GT 63 S a coupé or a four-door?
 A: A four-door with five seats and a proper boot. We don't have the two-door AMG GT.
@@ -716,7 +716,7 @@ A: A four-door with five seats and a proper boot. We don't have the two-door AMG
 ### Audi R8, RS3 & RS6 Rental in Prague
 URL: https://aurorarent.cz/en/audi-rental-prague/
 Rent an Audi R8 with a V10, the five-cylinder RS3 or the RS6 Avant, a family estate that keeps up with supercars.
-Cars: Audi RS3 (from 6,490 CZK (≈ €266)), Audi R8 (from 7,990 CZK (≈ €327)), Audi RS6 Avant (from 10,990 CZK (≈ €450))
+Cars: Audi RS3 (from 6,490 CZK (≈ €265)), Audi R8 (from 7,990 CZK (≈ €327)), Audi RS6 Avant (from 10,990 CZK (≈ €449))
 
 R8: two seats, ten cylinders: A naturally aspirated 5.2-litre V10, 570 hp and rear-wheel drive, with the engine right behind your back. Nothing else we rent sounds like it.
 
@@ -733,7 +733,7 @@ A: The shortest rental is 12 hours. You'll find the half-day price on the car's 
 ### Car Rental Prague: Sports & Luxury Cars
 URL: https://aurorarent.cz/en/car-rental-prague/
 Sports and luxury car rental in the centre of Prague. 24 cars by the day, weekend or month, self-drive or with a chauffeur.
-Cars: BMW M5 (from 9,990 CZK (≈ €409)), Mercedes-AMG C63 S E Performance (from 6,490 CZK (≈ €266)), Lamborghini Urus (from 12,990 CZK (≈ €532)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €266)), Audi RS6 Avant (from 10,990 CZK (≈ €450)), BMW X5 M Competition (from 5,590 CZK (≈ €229)), Tesla Cybertruck (from 10,990 CZK (≈ €450)), Mercedes-AMG G63 (from 9,990 CZK (≈ €409)), Audi R8 (from 7,990 CZK (≈ €327)), BMW M3 Competition (from 6,990 CZK (≈ €286)), BMW M4 Cabrio (from 5,990 CZK (≈ €245)), Mercedes-AMG C63 (from 4,990 CZK (≈ €204)), BMW M2 (from 3,990 CZK (≈ €163)), Porsche Cayman GT4 MR (from 7,990 CZK (≈ €327)), Audi RS3 (from 6,490 CZK (≈ €266)), Mercedes-AMG SL43 (from 5,590 CZK (≈ €229)), Dodge Challenger (from 3,490 CZK (≈ €143)), Mercedes CLS 400d (from 4,990 CZK (≈ €204)), Volkswagen Golf R (from 3,990 CZK (≈ €163)), Mercedes S 350d (from 5,999 CZK (≈ €246)), Mercedes-AMG A35 (from 5,990 CZK (≈ €245)), Alpine A110 GTS (from 5,517 CZK (≈ €226)), BMW X6 (from 5,990 CZK (≈ €245)), BMW X6 30d (from 5,990 CZK (≈ €245))
+Cars: BMW M5 (from 9,990 CZK (≈ €408)), Mercedes-AMG C63 S E Performance (from 6,490 CZK (≈ €265)), Lamborghini Urus (from 12,990 CZK (≈ €531)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €265)), Audi RS6 Avant (from 10,990 CZK (≈ €449)), BMW X5 M Competition (from 5,590 CZK (≈ €228)), Tesla Cybertruck (from 10,990 CZK (≈ €449)), Mercedes-AMG G63 (from 9,990 CZK (≈ €408)), Audi R8 (from 7,990 CZK (≈ €327)), BMW M3 Competition (from 6,990 CZK (≈ €286)), BMW M4 Cabrio (from 5,990 CZK (≈ €245)), Mercedes-AMG C63 (from 4,990 CZK (≈ €204)), BMW M2 (from 3,990 CZK (≈ €163)), Porsche Cayman GT4 MR (from 7,990 CZK (≈ €327)), Audi RS3 (from 6,490 CZK (≈ €265)), Mercedes-AMG SL43 (from 5,590 CZK (≈ €228)), Dodge Challenger (from 3,490 CZK (≈ €143)), Mercedes CLS 400d (from 4,990 CZK (≈ €204)), Volkswagen Golf R (from 3,990 CZK (≈ €163)), Mercedes S 350d (from 5,999 CZK (≈ €245)), Mercedes-AMG A35 (from 5,990 CZK (≈ €245)), Alpine A110 GTS (from 5,517 CZK (≈ €225)), BMW X6 (from 5,990 CZK (≈ €245)), BMW X6 30d (from 5,990 CZK (≈ €245))
 
 What we have: Sports cars, convertibles, SUVs, limousines and a Tesla Cybertruck. Rent one for a birthday, a wedding, a weekend or a business trip.
 
@@ -763,7 +763,7 @@ Wedding car hire in Prague with a chauffeur in a suit, ribbons, fuel and deliver
 
 How to choose a wedding car: It comes down to how many people ride and the style of the day. For the couple alone, an SL43 or M4 Cabrio is plenty, and an open roof looks best in photos. If the witnesses or parents ride too, take the four-door GT 63 S or the CLS. The G63 is for weddings where the car is meant to be the backdrop.
 
-What a chauffeur-driven wedding car includes: A chauffeur in a suit for the whole day, fuel, delivery in Prague and wedding ribbons. Prices with a chauffeur: CLS 400d from €225, SL43 and GT 63 S from €241, G63 from €340. Outside Prague, delivery is €1.64 per km.
+What a chauffeur-driven wedding car includes: A chauffeur in a suit for the whole day, fuel, delivery in Prague and wedding ribbons. Prices with a chauffeur: CLS 400d from €225, SL43 and GT 63 S from €241, G63 from €339. Outside Prague, delivery is €1.63 per km.
 
 Book with no advance payment: We hold your date for 14 days with nothing to pay, and a wedding with a chauffeur needs no security deposit. Summer Saturdays (May to September) go quickly, so those we hold for 7 days, then only with a 25% advance payment.
 
@@ -791,7 +791,7 @@ How many hours: The shortest rental is 12 hours, typically the afternoon and eve
 
 Which car to choose: For the arrival, the R8 or Challenger; for the drive itself, the Porsche GT4 or M2; for a group, the GT 63 S or RS6. Not sure? Tell us what the birthday person likes and we'll recommend one.
 
-Give it in advance as a gift: Don't want to choose the date for them? Buy a gift voucher from €20 to €8,185. It is valid for 12 months and they pick the date themselves.
+Give it in advance as a gift: Don't want to choose the date for them? Buy a gift voucher from €20 to €8,173. It is valid for 12 months and they pick the date themselves.
 
 Q: Can someone who has just turned 18 drive?
 A: Yes. The driver must be at least 18 and hold a valid driving licence.
@@ -800,7 +800,7 @@ Q: Can you deliver the car as a surprise?
 A: Yes. We agree the time and place, the driver arrives and hands the keys straight to the birthday person.
 
 Q: How much does delivery cost?
-A: Anywhere in Prague for €41, hotels and Václav Havel Airport included; outside Prague we add €1.64 per km.
+A: Anywhere in Prague for €41, hotels and Václav Havel Airport included; outside Prague we add €1.23 to €3.88 per km, depending on the car.
 
 ### Prom & Ball Car Rental in Prague with Driver
 URL: https://aurorarent.cz/en/occasions/prom-and-ball-car-rental-prague/
@@ -824,7 +824,7 @@ Hire a sports car for a photo shoot, music video or campaign in Prague: Cybertru
 
 Colours that work on camera: Lime green M4 Cabrio, yellow SL43 and Porsche GT4, red R8 and M2, blue Alpine and M5. For dark, minimalist shots, the stainless-steel Cybertruck or the black GT 63 S.
 
-On location: We bring the car anywhere: €41 in Prague, plus €1.64 per km outside Prague. If the car shouldn't be driven on set, it comes with a driver who positions it exactly where the camera operator wants it.
+On location: We bring the car anywhere: €41 in Prague, plus €1.23 to €3.88 per km outside Prague, depending on the car. If the car shouldn't be driven on set, it comes with a driver who positions it exactly where the camera operator wants it.
 
 For music videos and brands: Shooting a music video, a campaign or brand content? Tell us the scope of the shoot and how many cars you need in your enquiry, and we'll put together an offer.
 
@@ -864,7 +864,7 @@ Q: How many km are included?
 A: 50–130 km a day, depending on the car. Extra km are charged according to the car's price list.
 
 Q: How much is the deposit?
-A: Usually €1,432; the Urus and G63 have €4,092. It is refunded after you return the car.
+A: Usually €1,430; the Urus and G63 have €4,087. It is refunded after you return the car.
 
 ## Car comparisons
 ### Audi R8 vs Porsche Cayman GT4 MR
@@ -878,7 +878,7 @@ Verdict: For a birthday surprise and photos, the R8. For an enthusiast who wants
 URL: https://aurorarent.cz/en/compare/bmw-m5-vs-mercedes-amg-gt-63-s/
 The two most powerful saloons for a group Both cars fit a group, both have over 600 hp and both reach 100 km/h in around 3.5 seconds. The M5 is newer and more powerful; the GT 63 S is lower, wider and looks more like a coupé.
 Choose the BMW M5: You want the most powerful car we have. The new M5 has a 727 hp hybrid V8 and is a comfortable five-seat saloon, ideal for a corporate event or a long trip.
-Choose the Mercedes-AMG GT 63 S: Looks and price matter to you. The GT 63 S looks more aggressive, does 0–100 km/h in 3.2 seconds and costs from €266, noticeably less than the M5. With a wedding chauffeur, from €241.
+Choose the Mercedes-AMG GT 63 S: Looks and price matter to you. The GT 63 S looks more aggressive, does 0–100 km/h in 3.2 seconds and costs from €265, noticeably less than the M5. With a wedding chauffeur, from €241.
 Verdict: For a prom or a wedding, the GT 63 S. For business and the feel of the latest tech, the M5.
 
 ### BMW M4 Cabrio vs Mercedes-AMG SL43
@@ -890,8 +890,8 @@ Verdict: For a wedding, the SL43. For a summer weekend of driving, the M4 Cabrio
 
 ### Mercedes-AMG G63 vs BMW X6
 URL: https://aurorarent.cz/en/compare/mercedes-amg-g63-vs-bmw-x6/
-A big SUV for a wedding or a VIP transfer Both seat five. The G63 is an icon that even the guests photograph; the X6 is a comfortable SUV coupé in emerald green and costs €164 less a day.
-Choose the Mercedes-AMG G63: The car should be the centrepiece. The G63 has a 585 hp V8 and a boxy shape everyone recognises. With a wedding chauffeur, from €340; if you drive it yourself, the deposit is €4,092.
+A big SUV for a wedding or a VIP transfer Both seat five. The G63 is an icon that even the guests photograph; the X6 is a comfortable SUV coupé in emerald green and costs €163 less a day.
+Choose the Mercedes-AMG G63: The car should be the centrepiece. The G63 has a 585 hp V8 and a boxy shape everyone recognises. With a wedding chauffeur, from €339; if you drive it yourself, the deposit is €4,087.
 Choose the BMW X6: You need comfort and space without spending as much. The X6 costs from €245 and works brilliantly as the second car in a wedding convoy.
 Verdict: The G63 as the main wedding car; the X6 as the second car or for a sensible budget.
 
@@ -933,7 +933,7 @@ Q: Will a day trip fit into the included mileage?
 A: The Vltava loop via Štěchovice and Slapy (about 90 km) fits for every car except the Alpine A110. The Křivoklát and Kokořín loops are 120 to 125 km, so they fit entirely in cars with 130 km a day, and in the others you pay for a few dozen extra kilometres. Bohemian Paradise (about 200 km) is best done over a weekend.
 
 Q: How much do extra kilometres cost?
-A: Between €1.23 and €3.89 per km depending on the car. On the Křivoklát loop in a BMW M4 Cabrio that comes to €41. You can add extra kilometres in advance in the booking inquiry.
+A: Between €1.23 and €3.88 per km depending on the car. On the Křivoklát loop in a BMW M4 Cabrio that comes to €41. You can add extra kilometres in advance in the booking inquiry.
 
 Q: Can I drive a rental sports car from Prague to Germany or Austria?
 A: Trips abroad are possible by arrangement. Mention in the inquiry where you are going and for how long, and we will tell you the conditions.
@@ -949,7 +949,7 @@ Q: What documents do I need to rent a sports car in Prague?
 A: A category B driving licence and an ID card or passport, and you must be at least 18. We need copies of both documents, front and back, from everyone who will drive the car. If your licence was issued outside the EU, mention it in the inquiry.
 
 Q: How much is the deposit and when do I get it back?
-A: €1,432 for most cars, €4,092 for the Lamborghini Urus and Mercedes-AMG G63. You get it back after the car is returned and checked; only damage, unpaid amounts or contractual penalties are deducted.
+A: €1,430 for most cars, €4,087 for the Lamborghini Urus and Mercedes-AMG G63. You get it back after the car is returned and checked; only damage, unpaid amounts or contractual penalties are deducted.
 
 Q: Do I have to return the car with a full tank?
 A: You return it with the same fuel level as when you collected it. Take a photo of the gauge at pickup.
@@ -968,14 +968,14 @@ Q: Can a student drive the car to the prom?
 A: Yes, if they are 18 or older and hold a full category B driving licence. For a prom or ball we still recommend a driver: there will be drinks and you will be heading home after midnight.
 
 Q: How much does a prom car cost per person?
-A: A Mercedes-AMG GT 63 S for the day plus delivery within Prague comes to €307. Split between five people, that is €61 each.
+A: A Mercedes-AMG GT 63 S for the day plus delivery within Prague comes to €306. Split between five people, that is €61 each.
 
 ### Wedding car in Prague: choose by the number of people, not the colour
 URL: https://aurorarent.cz/en/blog/wedding-car-by-number-of-guests/ (2026-11-08)
 Getting married in Prague? Choose the wedding car by who rides with you: a convertible for two, five seats for family, a convoy, and what a chauffeur includes.
 
 Q: What is included in a wedding car with a chauffeur?
-A: A chauffeur in a suit for the whole day, fuel, delivery within Prague and wedding ribbons. Outside Prague we charge €1.64 per kilometre.
+A: A chauffeur in a suit for the whole day, fuel, delivery within Prague and wedding ribbons. Outside Prague we charge €1.63 per kilometre.
 
 Q: Do we pay a deposit for a wedding car?
 A: No. With our chauffeur driving, there is no deposit, and we hold your date for 14 days without any advance payment.
@@ -996,7 +996,7 @@ Q: Can I rent a sports car at 18 in Prague?
 A: Yes. The driver must be at least 18 and hold a valid category B driving licence, plus an ID card or passport. If the licence was issued outside the EU, mention it in your inquiry.
 
 Q: How much is the deposit?
-A: Usually €1,432, or €4,092 for the Mercedes-AMG G63 and Lamborghini Urus. You get it back when you return the car in good order.
+A: Usually €1,430, or €4,087 for the Mercedes-AMG G63 and Lamborghini Urus. You get it back when you return the car in good order.
 
 Q: Can I book a car as a surprise for someone else?
 A: Yes. We can deliver the car to the door at an agreed time and hand the keys straight to the birthday person, or you can give a gift voucher and let them choose the date and the car.
@@ -1024,19 +1024,19 @@ Q: How old do I need to be?
 A: Drivers must be at least 18 and hold a valid driving licence.
 
 Q: How much is the deposit?
-A: Usually €1,432; the Urus and G63 have €4,092. We return it once the car is back. For a wedding with a chauffeur there is no deposit.
+A: Usually €1,430; the Urus and G63 have €4,087. We return it once the car is back. For a wedding with a chauffeur there is no deposit.
 
 Q: Is the car insured?
 A: Yes. Every car has comprehensive insurance with a 10% excess, at least €409.
 
 Q: How many kilometres are included?
-A: 50–130 km a day, depending on the car. Each extra kilometre costs €1.23–3.89, depending on the car; you will find the exact price on each car's page.
+A: 50–130 km a day, depending on the car. Each extra kilometre costs €1.23–3.88, depending on the car; you will find the exact price on each car's page.
 
 Q: How long can I rent a car for?
 A: From 12 hours up to a month. The longer you rent, the lower the daily price.
 
 Q: Do you deliver the car?
-A: Yes. Anywhere in Prague for €41; outside Prague, €1.64 for every extra kilometre.
+A: Yes. Anywhere in Prague for €41; outside Prague, an extra €1.23 to €3.88 per kilometre, depending on the car.
 
 Q: Can I have a chauffeur?
 A: Yes, you can book a chauffeur with any car. For weddings, a chauffeur in a suit is part of the package.
@@ -1045,7 +1045,7 @@ Q: How does booking work?
 A: You send a non-binding inquiry, our sales team calls you, usually within 30 minutes, and confirms the date is free. Nothing is paid on the website.
 
 Q: Do you sell gift vouchers?
-A: Yes, from €20 to €8,185, valid for 12 months. We send them by e-mail as a PDF.
+A: Yes, from €20 to €8,173, valid for 12 months. We send them by e-mail as a PDF.
 
 Q: What is Aurora Rent and where is it?
 A: Aurora Rent is a sports and luxury car rental company in Prague, Czech Republic. Cars are handed over at Kozí 9, Prague 1 (Old Town); call or message us on +420 604 121 824. It is run by AURORASALE s.r.o., company ID 29653002, and is not connected to rental companies with a similar name in other countries.

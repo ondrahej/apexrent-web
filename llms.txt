@@ -21,7 +21,7 @@ English version for foreign clients: https://aurorarent.cz/en/llms.txt
 - Kauce: obvykle 35 000 Kč, Urus a G63 mají 100 000 Kč; vrací se po vrácení auta, u svatby s řidičem se neplatí
 - Pojištění: havarijní pojištění u každého auta, spoluúčast 10 % (nejméně 10 000 Kč)
 - Kilometry v ceně: podle auta 50 až 130 km na den, kilometr navíc 30 až 95 Kč
-- Přistavení: po Praze 1 000 Kč, mimo Prahu 40 Kč za kilometr
+- Přistavení: po Praze 1 000 Kč, mimo Prahu navíc 30 až 95 Kč za kilometr podle auta
 - Platba: při převzetí hotově, kartou, převodem nebo kryptoměnou; na webu se nic neplatí
 - Rezervace: nezávazná poptávka na webu, obchodník zavolá obvykle do 30 minut a potvrdí termín
 - Řidič na přání: k jakémukoli autu
@@ -101,7 +101,7 @@ English version for foreign clients: https://aurorarent.cz/en/llms.txt
 - Je auto pojištěné? Ano, každé auto má havarijní pojištění se spoluúčastí 10 %, nejméně 10 000 Kč.
 - Kolik kilometrů je v ceně? Podle auta 50 až 130 km na den. Kilometr navíc stojí podle auta 30 až 95 Kč, přesnou cenu najdeš u každého auta.
 - Na jak dlouho si můžu auto půjčit? Od 12 hodin do měsíce. Čím déle, tím nižší cena za den.
-- Přivezete auto? Ano. Po Praze za 1 000 Kč, mimo Prahu za 40 Kč za každý kilometr navíc.
+- Přivezete auto? Ano. Po Praze za 1 000 Kč, mimo Prahu navíc 30 až 95 Kč za kilometr podle auta.
 - Jde to i s řidičem? Ano, řidiče objednáš k jakémukoli autu. Na svatby je řidič v obleku součástí balíčku.
 - Jak probíhá rezervace? Pošleš nezávaznou poptávku, obchodník ti zavolá, obvykle do 30 minut, a potvrdí volný termín. Na webu se nic neplatí.
 - Máte dárkové poukazy? Ano, od 500 Kč do 200 000 Kč s platností 12 měsíců. Pošleme je e-mailem jako PDF.

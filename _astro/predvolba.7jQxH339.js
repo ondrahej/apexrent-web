@@ -1,0 +1,1 @@
+var e=e=>new URLSearchParams(location.search).get(e)??new URLSearchParams(location.hash.slice(1)).get(e);export{e as t};
