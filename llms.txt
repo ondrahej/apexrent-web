@@ -61,6 +61,7 @@ English version for foreign clients: https://aurorarent.cz/en/llms.txt
 - [SUV](https://aurorarent.cz/pronajem-suv/): Urus, G63 a BMW pro pět lidí, 5 aut, od 5 590 Kč za den
 - [Limuzíny](https://aurorarent.cz/pronajem-limuziny/): Klidný odvoz s řidičem, 2 auta, od 4 990 Kč za den
 - [Elektro](https://aurorarent.cz/pronajem-elektroauta/): Cybertruck, nerez a 603 koní, 1 auto, od 10 990 Kč za den
+- [Luxusní auta](https://aurorarent.cz/pronajem-luxusnich-aut/): Urus, G63, třída S a další, 9 aut, od 4 990 Kč za den
 
 ## Auto na akci
 - [Auto na svatbu](https://aurorarent.cz/akce/auto-na-svatbu/): Kabriolet na focení, G63 s řidičem na odvoz
@@ -98,6 +99,7 @@ English version for foreign clients: https://aurorarent.cz/en/llms.txt
 - Jde to i s řidičem? Ano, řidiče objednáš k jakémukoli autu. Na svatby je řidič v obleku součástí balíčku.
 - Jak probíhá rezervace? Pošleš nezávaznou poptávku, obchodník ti zavolá, obvykle do 30 minut, a potvrdí volný termín. Na webu se nic neplatí.
 - Máte dárkové poukazy? Ano, od 500 Kč do 200 000 Kč s platností 12 měsíců. Pošleme je e-mailem jako PDF.
+- Co je Aurora Rent a kde ji najdu? Aurora Rent je pražská půjčovna sportovních a luxusních aut. Auta vydáváme v Kozí 9 na Praze 1, voláme a píšeme si na čísle +420 604 121 824. Provozuje ji AURORASALE s.r.o., IČO 29653002. Se stejně pojmenovanými půjčovnami v zahraničí nemáme nic společného.
 - Máte i jiná auta, než jsou na webu? Na vyžádání zajistíme i exotická auta, třeba Ferrari nebo Lamborghini. Napiš, co hledáš.
 
 ## Další stránky
@@ -105,6 +107,7 @@ English version for foreign clients: https://aurorarent.cz/en/llms.txt
 - [Jak pronájem funguje](https://aurorarent.cz/jak-to-funguje/)
 - [Časté otázky](https://aurorarent.cz/caste-otazky/)
 - [Dlouhodobý pronájem](https://aurorarent.cz/dlouhodoby-pronajem/)
+- [Přistavení na letiště Praha](https://aurorarent.cz/pronajem-auta-letiste-praha/)
 - [Pro firmy](https://aurorarent.cz/pro-firmy/)
 - [Dárkové poukazy](https://aurorarent.cz/darkove-poukazy/)
 - [O nás](https://aurorarent.cz/o-nas/)

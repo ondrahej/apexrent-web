@@ -63,6 +63,7 @@ Czech version: https://aurorarent.cz/llms.txt
 - [Luxury SUV Rental in Prague](https://aurorarent.cz/en/suv-rental-prague/): 5 cars, from 5,590 CZK (≈ €229) a day
 - [Limousine Hire in Prague with Chauffeur](https://aurorarent.cz/en/limousine-rental-prague/): 2 cars, from 4,990 CZK (≈ €204) a day
 - [Rent a Tesla Cybertruck in Prague](https://aurorarent.cz/en/electric-car-rental-prague/): 1 car, from 10,990 CZK (≈ €450) a day
+- [Luxury Car Rental in Prague](https://aurorarent.cz/en/luxury-car-rental-prague/): 9 cars, from 4,990 CZK (≈ €204) a day
 
 ## Cars for occasions
 - [Wedding Car Hire in Prague with Chauffeur](https://aurorarent.cz/en/occasions/wedding-car-hire-prague/): A convertible for photos, a G63 with chauffeur for the couple
@@ -106,11 +107,13 @@ Czech version: https://aurorarent.cz/llms.txt
 - Can I have a chauffeur? Yes, you can book a chauffeur with any car. For weddings, a chauffeur in a suit is part of the package.
 - How does booking work? You send a non-binding inquiry, our sales team calls you, usually within 30 minutes, and confirms the date is free. Nothing is paid on the website.
 - Do you sell gift vouchers? Yes, from €20 to €8,185, valid for 12 months. We send them by e-mail as a PDF.
+- What is Aurora Rent and where is it? Aurora Rent is a sports and luxury car rental company in Prague, Czech Republic. Cars are handed over at Kozí 9, Prague 1 (Old Town); call or message us on +420 604 121 824. It is run by AURORASALE s.r.o., company ID 29653002, and is not connected to rental companies with a similar name in other countries.
 - Do you have cars other than those on the website? On request we can also arrange exotic cars, such as a Ferrari or a Lamborghini. Tell us what you are looking for.
 
 ## Other pages
 - [Prices of all cars](https://aurorarent.cz/en/prices/)
 - [How renting works](https://aurorarent.cz/en/how-it-works/)
+- [Prague Airport delivery](https://aurorarent.cz/en/prague-airport-car-rental/)
 - [FAQ](https://aurorarent.cz/en/faq/)
 - [Long-term rental](https://aurorarent.cz/en/long-term-rental/)
 - [For companies](https://aurorarent.cz/en/business/)
