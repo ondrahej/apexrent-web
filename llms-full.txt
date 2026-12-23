@@ -32,6 +32,7 @@ Ceny jsou v Kč za den včetně havarijního pojištění. Stav ke dni sestaven�
 ### BMW M5
 URL: https://aurorarent.cz/auta/bmw-m5/
 - Typ: Sportovní, nejsilnější auto ve flotile
+- Jiné názvy: M5, BMW M5 Hybrid
 - Rok: 2025
 - Výkon: 727 koní, 0–100 km/h za 3,5 s
 - 5 míst, převodovka automat, palivo hybrid
@@ -48,6 +49,7 @@ Na ples nebo firemní večer je to auto, ze kterého se dobře vystupuje v oblek
 ### Mercedes-AMG C63 S E Performance
 URL: https://aurorarent.cz/auta/mercedes-amg-c63-s-e-performance/
 - Typ: Sportovní, hybrid s technikou z formule 1
+- Jiné názvy: C63 S, C63S AMG, Mercedes C63 S E Performance
 - Rok: 2023
 - Výkon: 680 koní, 0–100 km/h za 3,4 s
 - 5 míst, převodovka automat, palivo benzín
@@ -64,6 +66,7 @@ Mercedes-AMG C63 S E Performance k pronájmu potěší na narozeniny člověka, 
 ### Lamborghini Urus
 URL: https://aurorarent.cz/auta/lamborghini-urus/
 - Typ: SUV, supersport pro pět lidí
+- Jiné názvy: Urus, Lambo Urus
 - Rok: 2019
 - Výkon: 650 koní, 0–100 km/h za 3,6 s
 - 5 míst, převodovka automat, palivo benzín
@@ -80,6 +83,7 @@ Na svatbě řeší Urus to, co u supersportů nejde: nevěsta, ženich i oba sv�
 ### Mercedes-AMG GT 63 S
 URL: https://aurorarent.cz/auta/mercedes-amg-gt-63-s/
 - Typ: Sportovní, supersport se čtyřmi dveřmi
+- Jiné názvy: GT63, GT 63, GT63S, GT63 AMG, Mercedes GT63 S, AMG GT 63 S 4dveřové kupé
 - Rok: 2019
 - Výkon: 639 koní, 0–100 km/h za 3,2 s
 - 5 míst, převodovka automat, palivo benzín
@@ -96,6 +100,7 @@ Na svatbu nebo ples je to auto, ve kterém se veze pár i se svědky a nikdo nes
 ### Audi RS6 Avant
 URL: https://aurorarent.cz/auta/audi-rs6-avant/
 - Typ: Sportovní, rodinný kombík, který jede jako supersport
+- Jiné názvy: RS6, RS 6, Audi RS6, Audi RS 6 Avant
 - Rok: 2025
 - Výkon: 630 koní, 0–100 km/h za 3,4 s
 - 5 míst, převodovka automat, palivo benzín
@@ -112,6 +117,7 @@ Audi RS6 Avant k pronájmu je náš tip na rozlučku se svobodou, kdy jede pět 
 ### BMW X5 M Competition
 URL: https://aurorarent.cz/auta/bmw-x5-m-competition/
 - Typ: SUV, velké suv s výkonem sporťáku
+- Jiné názvy: X5M, X5 M, BMW X5M
 - Rok: 2020
 - Výkon: 625 koní, 0–100 km/h za 3,8 s
 - 5 míst, převodovka automat, palivo benzín
@@ -128,6 +134,7 @@ BMW X5 M Competition k pronájmu se hodí na firemní akci mimo Prahu, kdy jede 
 ### Tesla Cybertruck
 URL: https://aurorarent.cz/auta/tesla-cybertruck/
 - Typ: Elektromobil, nerezový pick-up na elektřinu
+- Jiné názvy: Cybertruck
 - Rok: 2024
 - Výkon: 603 koní, 0–100 km/h za 3,8 s
 - 5 míst, převodovka automat, palivo elektro
@@ -144,6 +151,7 @@ Tesla Cybertruck k pronájmu je auto, které se fotí samo: hranatý nerezový t
 ### Mercedes-AMG G63
 URL: https://aurorarent.cz/auta/mercedes-amg-g63/
 - Typ: SUV, ikona mezi suv
+- Jiné názvy: G63, G63 AMG, Mercedes G63, Mercedes třídy G, G-Wagon, géčko
 - Rok: 2025
 - Výkon: 585 koní, 0–100 km/h za 4,4 s
 - 5 míst, převodovka automat, palivo benzín
@@ -160,6 +168,7 @@ Pronájem Mercedes-AMG G63 v Praze dává na svatbě smysl hlavně kvůli vzhled
 ### Audi R8
 URL: https://aurorarent.cz/auta/audi-r8/
 - Typ: Sportovní, atmosférický desetiválec
+- Jiné názvy: R8, Audi R8 V10
 - Rok: 2024
 - Výkon: 570 koní, 0–100 km/h za 3,7 s
 - 2 místa, převodovka automat, palivo benzín
@@ -176,6 +185,7 @@ Na svatbu je R8 auto pro novomanžele, kteří chtějí od obřadu odjet ve dvou
 ### BMW M3 Competition
 URL: https://aurorarent.cz/auta/bmw-m3-competition/
 - Typ: Sportovní, závodní sedan pro čtyři
+- Jiné názvy: M3, BMW M3, M3 Competition
 - Rok: 2024
 - Výkon: 530 koní, 0–100 km/h za 3,5 s
 - 4 místa, převodovka automat, palivo benzín
@@ -192,6 +202,7 @@ Pronájem BMW M3 Competition v Praze zvládne narozeniny i ples, protože odveze
 ### BMW M4 Cabrio
 URL: https://aurorarent.cz/auta/bmw-m4-cabrio/
 - Typ: Kabriolet, střecha dolů, stovka pod 4 s
+- Jiné názvy: M4, BMW M4, M4 Cabrio, BMW M4 Convertible
 - Rok: 2025
 - Výkon: 510 koní, 0–100 km/h za 3,7 s
 - 4 místa, převodovka automat, palivo benzín
@@ -208,6 +219,7 @@ Pronájem BMW M4 Cabrio v Praze je jasná volba na letní svatbu: novomanželé 
 ### Mercedes-AMG C63
 URL: https://aurorarent.cz/auta/mercedes-amg-c63/
 - Typ: Sportovní, klasické v8 biturbo
+- Jiné názvy: C63, C63 AMG, Mercedes C63 AMG
 - Rok: 2017
 - Výkon: 476 koní, 0–100 km/h za 4,1 s
 - 5 míst, převodovka automat, palivo benzín
@@ -224,6 +236,7 @@ Kdo hledá pronájem Mercedes-AMG C63 v Praze, má dobrou volbu na narozeniny ne
 ### BMW M2
 URL: https://aurorarent.cz/auta/bmw-m2/
 - Typ: Sportovní, malé kupé, zadní pohon
+- Jiné názvy: M2, BMW M2 Coupé
 - Rok: 2024
 - Výkon: 460 koní, 0–100 km/h za 3,7 s
 - 4 místa, převodovka automat, palivo benzín
@@ -240,6 +253,7 @@ Pronájem BMW M2 v Praze dává největší smysl jako dárek k narozeninám neb
 ### Porsche Cayman GT4 MR
 URL: https://aurorarent.cz/auta/porsche-cayman-gt4-manthey/
 - Typ: Sportovní, manthey racing, manuál
+- Jiné názvy: Porsche Cayman GT4, 718 Cayman GT4, Cayman GT4 Manthey
 - Rok: 2020
 - Výkon: 420 koní, 0–100 km/h za 4,4 s
 - 2 místa, převodovka manuál, palivo benzín
@@ -256,6 +270,7 @@ Porsche Cayman GT4 MR k pronájmu je dárek k narozeninám pro řidiče, který 
 ### Audi RS3
 URL: https://aurorarent.cz/auta/audi-rs3/
 - Typ: Sportovní, pětiválec v kompaktu
+- Jiné názvy: RS3, RS 3, Audi RS 3
 - Rok: 2023
 - Výkon: 400 koní, 0–100 km/h za 3,8 s
 - 5 míst, převodovka automat, palivo benzín
@@ -272,6 +287,7 @@ Pronájem Audi RS3 v Praze dává smysl na narozeniny nebo rozlučku, kde chceš
 ### Mercedes-AMG SL43
 URL: https://aurorarent.cz/auta/mercedes-amg-sl43/
 - Typ: Kabriolet, žlutý kabriolet
+- Jiné názvy: SL43, SL 43 AMG, Mercedes SL
 - Rok: 2026
 - Výkon: 381 koní, 0–100 km/h za 4,9 s
 - 4 místa, převodovka automat, palivo benzín
@@ -288,6 +304,7 @@ Na svatbě v ní novomanželé odjíždějí od obřadu s otevřenou střechou a
 ### Dodge Challenger
 URL: https://aurorarent.cz/auta/dodge-challenger/
 - Typ: Sportovní, americký muscle car s v8
+- Jiné názvy: Challenger
 - Rok: 2015
 - Výkon: 375 koní, 0–100 km/h za 5,3 s
 - 4 místa, převodovka automat, palivo benzín
@@ -304,6 +321,7 @@ Pronájem Dodge Challenger v Praze je trefa na rozlučku ve čtyřech nebo na na
 ### Mercedes CLS 400d
 URL: https://aurorarent.cz/auta/mercedes-cls-400d/
 - Typ: Limuzína, elegantní kupé-sedan
+- Jiné názvy: CLS, CLS 400d, Mercedes CLS
 - Rok: 2022
 - Výkon: 340 koní, 0–100 km/h za 5,2 s
 - 5 míst, převodovka automat, palivo nafta
@@ -320,6 +338,7 @@ Mercedes CLS 400d k pronájmu doporučujeme na svatbu, kde má auto ladit k šat
 ### Volkswagen Golf R
 URL: https://aurorarent.cz/auta/volkswagen-golf-r/
 - Typ: Sportovní, nenápadný hot hatch na všechny čtyři
+- Jiné názvy: Golf R, VW Golf R
 - Rok: 2024
 - Výkon: 333 koní, 0–100 km/h za 4,6 s
 - 5 míst, převodovka automat, palivo benzín
@@ -336,6 +355,7 @@ Pronájem Golfu R v Praze dává smysl na narozeniny, kdy chceš jet rychle, ale
 ### Mercedes S 350d
 URL: https://aurorarent.cz/auta/mercedes-s-350d/
 - Typ: Limuzína, limuzína třídy s
+- Jiné názvy: Mercedes třídy S, Mercedes S-Class, S 350d
 - Rok: 2021
 - Výkon: 330 koní, 0–100 km/h za 5,4 s
 - 5 míst, převodovka automat, palivo nafta
@@ -352,6 +372,7 @@ Pronájem Mercedesu třídy S v Praze se hodí na svatbu, kde mají rodiče nev�
 ### Mercedes-AMG A35
 URL: https://aurorarent.cz/auta/mercedes-amg-a35/
 - Typ: Sportovní, kompakt s amg výkonem
+- Jiné názvy: A35, A35 AMG, Mercedes A35 AMG
 - Rok: 2020
 - Výkon: 306 koní, 0–100 km/h za 4,7 s
 - 5 míst, převodovka automat, palivo benzín
@@ -368,6 +389,7 @@ Pronájem Mercedes-AMG A35 v Praze dává smysl na narozeniny pro někoho, kdo c
 ### Alpine A110 GTS
 URL: https://aurorarent.cz/auta/alpine-a110-gts/
 - Typ: Sportovní, lehká francouzská střela
+- Jiné názvy: Alpine A110, A110 GTS
 - Rok: 2024
 - Výkon: 300 koní, 0–100 km/h za 4,2 s
 - 2 místa, převodovka automat, palivo benzín
@@ -384,6 +406,7 @@ Pronájem Alpine A110 GTS v Praze doporučujeme na narozeniny pro člověka, kte
 ### BMW X6
 URL: https://aurorarent.cz/auta/bmw-x6/
 - Typ: SUV, suv kupé ve smaragdové
+- Jiné názvy: X6
 - Rok: 2024
 - Výkon: 298 koní, 0–100 km/h za 6,1 s
 - 5 míst, převodovka automat, palivo nafta
@@ -400,6 +423,7 @@ Pronájem BMW X6 v Praze dává smysl na svatbu, kde potřebuješ odvézt rodič
 ### BMW X6 30d
 URL: https://aurorarent.cz/auta/bmw-x6-30d/
 - Typ: SUV, suv kupé na dlouhé trasy
+- Jiné názvy: X6 30d, BMW X6 xDrive30d
 - Rok: 2024
 - Výkon: 298 koní, 0–100 km/h za 6,1 s
 - 5 míst, převodovka automat, palivo nafta
@@ -442,6 +466,15 @@ Kolik se vás vejde: Obě auta mají čtyři místa. Vzadu je méně prostoru, n
 Otázka: Jde kabriolet půjčit s řidičem?
 Odpověď: Ano. Na svatbu jezdí SL43 s řidičem od 5 900 Kč, v ceně je řidič v obleku, palivo, přistavení po Praze a stuhy.
 
+Otázka: Který kabriolet je lepší, M4 nebo SL43?
+Odpověď: BMW M4 Cabrio má 510 koní a na stovce je za 3,7 s, stojí od 5 990 Kč za den a 11 980 Kč za víkend. Mercedes-AMG SL43 má 381 koní a je klidnější, zato žlutý, stojí od 5 590 Kč za den a 11 180 Kč za víkend. Na ježdění ber M4, na svatbu a fotky SL43.
+
+Otázka: Půjčíte kabriolet i na pár hodin?
+Odpověď: Ano, nejkratší pronájem je 12 hodin. M4 Cabrio na tu dobu stojí 5 490 Kč a SL43 5 090 Kč.
+
+Otázka: Kam s kabrioletem na výlet z Prahy?
+Odpověď: Na odpoledne podél Vltavy přes Štěchovice a Slapy, okruh má asi 90 km a vejdeš se do kilometrů v ceně. Na Křivoklát a údolím Berounky je to asi 120 km a čisté jízdy něco přes dvě hodiny, tam si nech celý den.
+
 ### Pronájem SUV v Praze
 URL: https://aurorarent.cz/pronajem-suv/
 Lamborghini Urus, Mercedes-AMG G63, BMW X5 M a dvě BMW X6. Pět míst, velký kufr a auto, které vypadá dobře před obřadní síní i před hotelem.
@@ -455,6 +488,15 @@ Pro rodinu i firmu: Všechna SUV mají pět míst. Hodí se na rodinnou oslavu, 
 
 Otázka: Proč je u Urusu a G63 vyšší kauce?
 Odpověď: Urus a G63 patří k nejdražším autům ve flotile, proto je u nich kauce 100 000 Kč. U BMW X5 M a X6 je 35 000 Kč. Kauci vracíme po vrácení auta.
+
+Otázka: Které SUV je nejrychlejší?
+Odpověď: Lamborghini Urus: 650 koní a stovka za 3,6 s. Hned za ním je BMW X5 M Competition se 625 koňmi a 3,8 s, a stojí míň než polovinu, od 5 590 Kč za den a 11 180 Kč za víkend.
+
+Otázka: Kolik stojí půjčit Mercedes G63 v Praze?
+Odpověď: G63 půjčujeme od 9 990 Kč za den a 19 980 Kč za víkend. V ceně je 100 km na den a havarijní pojištění.
+
+Otázka: Máte SUV na naftu?
+Odpověď: Ano, obě BMW X6 jezdí na naftu. Mají 298 koní, pět míst a stojí od 5 990 Kč za den a 11 980 Kč za víkend.
 
 ### Pronájem limuzíny v Praze
 URL: https://aurorarent.cz/pronajem-limuziny/
@@ -470,6 +512,15 @@ Klidná jízda: Žádný hlasitý výfuk, tichý diesel a pět míst. Třída S 
 Otázka: Kolik stojí CLS s řidičem na svatbu?
 Odpověď: Od 5 500 Kč. V ceně je řidič v obleku na celý den, palivo, přistavení po Praze a stuhy.
 
+Otázka: Třída S, nebo CLS?
+Odpověď: Třída S je větší a vzadu má nejvíc místa, hodí se pro toho, kdo se nechá vozit. CLS je nižší, vypadá sportovněji a jde líp na svatební fotky. Třída S stojí od 5 999 Kč za den a 11 998 Kč za víkend, CLS od 4 990 Kč za den a 9 980 Kč za víkend.
+
+Otázka: Můžu limuzínu řídit sám?
+Odpověď: Ano. Stačí 18 let, řidičák skupiny B a kauce 35 000 Kč, kterou ti po vrácení auta vrátíme.
+
+Otázka: Vyzvedne nás limuzína na letišti?
+Odpověď: Ano, na letiště Václava Havla auto přistavíme za 1 000 Kč. Když chceš i řidiče, napiš do poptávky čas a kam jedete, cenu ti řekneme předem.
+
 ### Pronájem elektroauta: Tesla Cybertruck
 URL: https://aurorarent.cz/pronajem-elektroauta/
 Nerezový pickup se 603 koňmi a pěti místy. Na focení, video a akce, kde se mají všichni otočit.
@@ -481,6 +532,17 @@ Pět míst a korba: Uvnitř se vejde pět lidí, vzadu je korba na vybavení.
 
 Tichý, ale rychlý: 603 koní a skoro žádný zvuk. Zrychlení cítíš víc, než ho slyšíš.
 
+Otázka: Kolik stojí půjčit Teslu Cybertruck na víkend?
+Odpověď: Víkend vyjde na 21 980 Kč, jeden den na 10 990 Kč a 12 hodin na 10 440 Kč.
+
+Otázka: Jak rychlý je Cybertruck?
+Odpověď: Má 603 koní a na stovku zrychlí za 3,8 s, takže u semaforu nechá za sebou leckterý sporťák.
+
+Otázka: Dá se Cybertruck půjčit na natáčení nebo firemní akci?
+Odpověď: Ano. Napiš nám místo, den a jak dlouho ho budete potřebovat. Přistavíme ho po Praze za 1 000 Kč, mimo Prahu za 40 Kč za kilometr, a když nechcete řídit, pošleme i řidiče.
+
+Otázka: Máte i jiná elektroauta?
+Odpověď: Čistě elektrický je zatím jen Cybertruck. Mezi sporťáky ale najdeš hybridy, třeba BMW M5.
 
 ### Pronájem luxusních aut v Praze
 URL: https://aurorarent.cz/pronajem-luxusnich-aut/
@@ -501,6 +563,95 @@ Odpověď: Ano. Přistavení po Praze stojí 1 000 Kč, mimo Prahu 40 Kč za kil
 
 Otázka: Máte i jiná luxusní auta, než jsou na webu?
 Odpověď: Exotická auta, třeba Ferrari nebo další Lamborghini, zajistíme na vyžádání. Napiš nám termín a co hledáš.
+
+### Pronájem BMW v Praze
+URL: https://aurorarent.cz/pronajem-bmw/
+Půjč si BMW M2, M3 Competition, M4 Cabrio, M5, X5 M nebo X6. Od malého kupé na zadní pohon po hybridní sedan se 727 koňmi.
+Auta: BMW M2 (od 3 990 Kč), BMW X5 M Competition (od 5 590 Kč), BMW M4 Cabrio (od 5 990 Kč), BMW X6 (od 5 990 Kč), BMW X6 30d (od 5 990 Kč), BMW M3 Competition (od 6 990 Kč), BMW M5 (od 9 990 Kč)
+
+M2, nebo M3: M2 je menší, má 460 koní a hraje si se zadními koly. M3 Competition má 530 koní, výfuk Akrapovič a dospělí se do ní vzadu posadí pohodlněji. M2 je z celé nabídky BMW nejlevnější, od 3 990 Kč na den.
+
+M4 bez střechy: M4 Cabrio má 510 koní a pohon všech kol. V létě na svatbu nebo projížďku ve dvou je to jasná volba.
+
+M5, X5 M a X6 pro pět: M5 je nejsilnější auto, které půjčujeme, má 727 koní. X5 M veze pět lidí a zavazadla stejně rychle jako sporťák. Naftové X6 se hodí, když máš před sebou stovky kilometrů.
+
+Otázka: Které BMW M si půjčit poprvé?
+Odpověď: Na první jízdu doporučujeme M4 Cabrio s pohonem všech kol nebo M2, která je menší a dobře se s ní parkuje. M2 má zadní pohon, takže na mokru přidávej s citem.
+
+Otázka: Půjčíte BMW M i v osmnácti?
+Odpověď: Ano. Stačí věk 18 let a řidičák skupiny B.
+
+Otázka: Máte BMW s řidičem?
+Odpověď: Ano, řidiče pošleme k jakémukoli autu. Na firemní odvoz nebo ples se nejčastěji hodí M5 nebo X6.
+
+### Pronájem Mercedesu v Praze
+URL: https://aurorarent.cz/pronajem-mercedes/
+Půjč si Mercedes-AMG C63, GT 63 S, G63, SL43 nebo A35. Na klidnou cestu máme třídu S a CLS, i s řidičem.
+Auta: Mercedes-AMG C63 (od 4 990 Kč), Mercedes CLS 400d (od 4 990 Kč), Mercedes-AMG SL43 (od 5 590 Kč), Mercedes-AMG A35 (od 5 990 Kč), Mercedes S 350d (od 5 999 Kč), Mercedes-AMG C63 S E Performance (od 6 490 Kč), Mercedes-AMG GT 63 S (od 6 490 Kč), Mercedes-AMG G63 (od 9 990 Kč)
+
+C63 dvakrát jinak: Starší C63 má osmiválec biturbo, 476 koní a zadní pohon. Novější C63 S E Performance je hybrid s 680 koňmi a pohonem všech kol. První si půjč kvůli zvuku, druhou kvůli zrychlení.
+
+GT 63 S a G63: Čtyřdveřové GT 63 S má 639 koní a pět lidí sveze jako limuzína. Hranaté géčko G63 si lidé půjčují na svatby, klipy a velké příjezdy.
+
+Třída S a CLS s řidičem: Oba jezdí na tichý diesel. Třída S má vzadu nejvíc pohodlí, CLS jezdí na svatby s řidičem v obleku.
+
+Otázka: Kolik stojí půjčit Mercedes G63, tedy géčko?
+Odpověď: Od 9 990 Kč za den. Na svatbu jezdí G63 i s řidičem od 8 300 Kč, v ceně je řidič v obleku, palivo, přistavení po Praze a stuhy.
+
+Otázka: Je vaše GT 63 S kupé, nebo čtyřdveřové?
+Odpověď: Čtyřdveřové, s pěti místy a kufrem. Dvoudveřové AMG GT v nabídce nemáme.
+
+Otázka: Půjčíte Mercedes na svatbu?
+Odpověď: Ano. S řidičem jezdí CLS od 5 500 Kč, SL43 a GT 63 S od 5 900 Kč a G63 od 8 300 Kč. Nebo si auto půjčíš bez řidiče a řídíš sám.
+
+### Pronájem Audi v Praze
+URL: https://aurorarent.cz/pronajem-audi/
+Půjč si Audi R8 s desetiválcem, RS3 s pětiválcem nebo rodinný kombík RS6 Avant, který jede jako supersport.
+Auta: Audi RS3 (od 6 490 Kč), Audi R8 (od 7 990 Kč), Audi RS6 Avant (od 10 990 Kč)
+
+R8: ve dvou a nahlas: Desetiválec 5,2 litru bez turba, 570 koní a zadní pohon. Motor máš hned za zády. Druhé takové auto v nabídce nemáme.
+
+RS3: malá a ostrá: Pětiválec, 400 koní a quattro v autě, se kterým zaparkuješ i v centru. Sveze pět lidí a stojí nejmíň ze všech tří.
+
+RS6: pro celou partu: Kombík s 630 koňmi. Vejde se pět lidí i bagáž na víkend, takže je to častá volba na rozlučku.
+
+Otázka: Má Audi R8 pohon všech kol?
+Odpověď: Ne, naše R8 má pohon zadních kol. Když chceš quattro, ber RS3 nebo RS6 Avant.
+
+Otázka: Můžu si půjčit Audi R8 jen na pár hodin?
+Odpověď: Nejkratší pronájem je 12 hodin. Cenu na půl dne najdeš na stránce auta.
+
+Otázka: Které Audi je na delší cestu?
+Odpověď: RS6 Avant. Má pět míst, velký kufr a po dálnici jede v klidu.
+
+### Autopůjčovna Praha
+URL: https://aurorarent.cz/autopujcovna-praha/
+Půjčovna sportovních a luxusních aut v centru Prahy. 24 aut na den, víkend i měsíc, s řidičem i bez.
+Auta: BMW M5 (od 9 990 Kč), Mercedes-AMG C63 S E Performance (od 6 490 Kč), Lamborghini Urus (od 12 990 Kč), Mercedes-AMG GT 63 S (od 6 490 Kč), Audi RS6 Avant (od 10 990 Kč), BMW X5 M Competition (od 5 590 Kč), Tesla Cybertruck (od 10 990 Kč), Mercedes-AMG G63 (od 9 990 Kč), Audi R8 (od 7 990 Kč), BMW M3 Competition (od 6 990 Kč), BMW M4 Cabrio (od 5 990 Kč), Mercedes-AMG C63 (od 4 990 Kč), BMW M2 (od 3 990 Kč), Porsche Cayman GT4 MR (od 7 990 Kč), Audi RS3 (od 6 490 Kč), Mercedes-AMG SL43 (od 5 590 Kč), Dodge Challenger (od 3 490 Kč), Mercedes CLS 400d (od 4 990 Kč), Volkswagen Golf R (od 3 990 Kč), Mercedes S 350d (od 5 999 Kč), Mercedes-AMG A35 (od 5 990 Kč), Alpine A110 GTS (od 5 517 Kč), BMW X6 (od 5 990 Kč), BMW X6 30d (od 5 990 Kč)
+
+Co u nás najdeš: Sporťáky, kabriolety, SUV, limuzíny a jednu Teslu Cybertruck. Půjčíš si je na oslavu, svatbu, víkend i služební cestu.
+
+Vybíráš auto, ne kategorii: Žádné „nebo podobný vůz“. Každé auto tu má vlastní fotky, ceník a kalendář a poptáváš přímo je.
+
+Kde nás najdeš: Klíčky předáváme v Kozí 9 na Praze 1, pár minut od Staroměstského náměstí. Auto ti přivezeme i domů, k hotelu nebo na letiště.
+
+Otázka: Máte i levná auta na běžné ježdění?
+Odpověď: Malá městská auta nepůjčujeme. Nejlevnější je Dodge Challenger za 3 490 Kč na den, hned po něm BMW M2 a Volkswagen Golf R od 3 990 Kč.
+
+Otázka: Co potřebuju k půjčení auta v Praze?
+Odpověď: Věk aspoň 18 let, platný řidičák skupiny B a občanku nebo pas. K tomu kauci, kterou po vrácení auta vracíme.
+
+Otázka: Přistavíte auto domů, k hotelu nebo na letiště?
+Odpověď: Ano. Po Praze včetně letiště za 1 000 Kč, mimo Prahu navíc 40 Kč za kilometr. Vyzvednutí v Kozí 9 je bez příplatku.
+
+Otázka: Můžu si auto půjčit i s řidičem?
+Odpověď: Ano, řidiče pošleme k jakémukoli autu. Domluvíme se po telefonu podle času a trasy.
+
+Otázka: Jak rychle auto dostanu?
+Odpověď: Volné auto obvykle potvrdíme do 30 minut od poptávky a klíčky můžeš mít ještě ten den. Na sezonní víkend se ozvi radši dřív.
+
+Otázka: Jak se platí?
+Odpověď: Až při převzetí: kartou, hotově, převodem nebo v krypto. Na webu nic neplatíš.
 
 ## Auto na akci
 ### Auto na svatbu v Praze i s řidičem
@@ -651,6 +802,22 @@ Nejlevnější cesta k osmiválci Obě auta mají V8 a stojí do 5 000 Kč na de
 Pro Dodge Challenger: Chceš styl a zvuk za nejnižší cenu ve flotile. Challenger stojí od 3 490 Kč a vypadá jako z filmu.
 Pro Mercedes-AMG C63: Chceš víc výkonu a pět míst. C63 má 476 koní a je o dost rychlejší.
 Verdikt: Na rozlučku a fotky Challenger, na jízdu C63.
+
+## Pronájem auta s řidičem
+URL: https://aurorarent.cz/pronajem-auta-s-ridicem/
+Řidiče pošleme k jakémukoli autu. Cenu řekneme předem podle času a trasy, u svateb je pevná (viz podmínky výše).
+
+## Praha a střední Čechy
+URL: https://aurorarent.cz/pronajem-auta-stredni-cechy/
+Přistavení po Praze včetně letiště stojí 1 000 Kč, mimo Prahu 40 Kč za kilometr. Vyzvednutí v Kozí 9 na Praze 1 je bez příplatku.
+
+## Web v dalších jazycích
+- [Deutsch](https://aurorarent.cz/de/)
+- [Polski](https://aurorarent.cz/pl/)
+- [Slovenčina](https://aurorarent.cz/sk/)
+- [Italiano](https://aurorarent.cz/it/)
+- [Français](https://aurorarent.cz/fr/)
+- [Español](https://aurorarent.cz/es/)
 
 ## Magazín
 ### Půjčuješ si sporťák poprvé? Co čekat od převzetí po vrácení

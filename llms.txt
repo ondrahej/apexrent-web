@@ -30,30 +30,30 @@ English version for foreign clients: https://aurorarent.cz/en/llms.txt
 - Exotická auta (Ferrari, Lamborghini a další) zajistí na vyžádání
 
 ## Auta
-- [BMW M5](https://aurorarent.cz/auta/bmw-m5/): sportovní, 2025, 727 koní, 0–100 km/h za 3,5 s, 5 míst, od 9 990 Kč za den, kauce 35 000 Kč
-- [Mercedes-AMG C63 S E Performance](https://aurorarent.cz/auta/mercedes-amg-c63-s-e-performance/): sportovní, 2023, 680 koní, 0–100 km/h za 3,4 s, 5 míst, od 6 490 Kč za den, kauce 35 000 Kč
-- [Lamborghini Urus](https://aurorarent.cz/auta/lamborghini-urus/): SUV, 2019, 650 koní, 0–100 km/h za 3,6 s, 5 míst, od 12 990 Kč za den, kauce 100 000 Kč
-- [Mercedes-AMG GT 63 S](https://aurorarent.cz/auta/mercedes-amg-gt-63-s/): sportovní, 2019, 639 koní, 0–100 km/h za 3,2 s, 5 míst, od 6 490 Kč za den, kauce 35 000 Kč
-- [Audi RS6 Avant](https://aurorarent.cz/auta/audi-rs6-avant/): sportovní, 2025, 630 koní, 0–100 km/h za 3,4 s, 5 míst, od 10 990 Kč za den, kauce 35 000 Kč
-- [BMW X5 M Competition](https://aurorarent.cz/auta/bmw-x5-m-competition/): SUV, 2020, 625 koní, 0–100 km/h za 3,8 s, 5 míst, od 5 590 Kč za den, kauce 35 000 Kč
-- [Tesla Cybertruck](https://aurorarent.cz/auta/tesla-cybertruck/): elektromobil, 2024, 603 koní, 0–100 km/h za 3,8 s, 5 míst, od 10 990 Kč za den, kauce 35 000 Kč
-- [Mercedes-AMG G63](https://aurorarent.cz/auta/mercedes-amg-g63/): SUV, 2025, 585 koní, 0–100 km/h za 4,4 s, 5 míst, od 9 990 Kč za den, kauce 100 000 Kč
-- [Audi R8](https://aurorarent.cz/auta/audi-r8/): sportovní, 2024, 570 koní, 0–100 km/h za 3,7 s, 2 místa, od 7 990 Kč za den, kauce 35 000 Kč
-- [BMW M3 Competition](https://aurorarent.cz/auta/bmw-m3-competition/): sportovní, 2024, 530 koní, 0–100 km/h za 3,5 s, 4 místa, od 6 990 Kč za den, kauce 35 000 Kč
-- [BMW M4 Cabrio](https://aurorarent.cz/auta/bmw-m4-cabrio/): kabriolet, 2025, 510 koní, 0–100 km/h za 3,7 s, 4 místa, od 5 990 Kč za den, kauce 35 000 Kč
-- [Mercedes-AMG C63](https://aurorarent.cz/auta/mercedes-amg-c63/): sportovní, 2017, 476 koní, 0–100 km/h za 4,1 s, 5 míst, od 4 990 Kč za den, kauce 35 000 Kč
-- [BMW M2](https://aurorarent.cz/auta/bmw-m2/): sportovní, 2024, 460 koní, 0–100 km/h za 3,7 s, 4 místa, od 3 990 Kč za den, kauce 35 000 Kč
-- [Porsche Cayman GT4 MR](https://aurorarent.cz/auta/porsche-cayman-gt4-manthey/): sportovní, 2020, 420 koní, 0–100 km/h za 4,4 s, 2 místa, od 7 990 Kč za den, kauce 35 000 Kč
-- [Audi RS3](https://aurorarent.cz/auta/audi-rs3/): sportovní, 2023, 400 koní, 0–100 km/h za 3,8 s, 5 míst, od 6 490 Kč za den, kauce 35 000 Kč
-- [Mercedes-AMG SL43](https://aurorarent.cz/auta/mercedes-amg-sl43/): kabriolet, 2026, 381 koní, 0–100 km/h za 4,9 s, 4 místa, od 5 590 Kč za den, kauce 35 000 Kč
-- [Dodge Challenger](https://aurorarent.cz/auta/dodge-challenger/): sportovní, 2015, 375 koní, 0–100 km/h za 5,3 s, 4 místa, od 3 490 Kč za den, kauce 35 000 Kč
-- [Mercedes CLS 400d](https://aurorarent.cz/auta/mercedes-cls-400d/): limuzína, 2022, 340 koní, 0–100 km/h za 5,2 s, 5 míst, od 4 990 Kč za den, kauce 35 000 Kč
-- [Volkswagen Golf R](https://aurorarent.cz/auta/volkswagen-golf-r/): sportovní, 2024, 333 koní, 0–100 km/h za 4,6 s, 5 míst, od 3 990 Kč za den, kauce 35 000 Kč
-- [Mercedes S 350d](https://aurorarent.cz/auta/mercedes-s-350d/): limuzína, 2021, 330 koní, 0–100 km/h za 5,4 s, 5 míst, od 5 999 Kč za den, kauce 35 000 Kč
-- [Mercedes-AMG A35](https://aurorarent.cz/auta/mercedes-amg-a35/): sportovní, 2020, 306 koní, 0–100 km/h za 4,7 s, 5 míst, od 5 990 Kč za den, kauce 35 000 Kč
-- [Alpine A110 GTS](https://aurorarent.cz/auta/alpine-a110-gts/): sportovní, 2024, 300 koní, 0–100 km/h za 4,2 s, 2 místa, od 5 517 Kč za den, kauce 35 000 Kč
-- [BMW X6](https://aurorarent.cz/auta/bmw-x6/): SUV, 2024, 298 koní, 0–100 km/h za 6,1 s, 5 míst, od 5 990 Kč za den, kauce 35 000 Kč
-- [BMW X6 30d](https://aurorarent.cz/auta/bmw-x6-30d/): SUV, 2024, 298 koní, 0–100 km/h za 6,1 s, 5 míst, od 5 990 Kč za den, kauce 35 000 Kč
+- [BMW M5](https://aurorarent.cz/auta/bmw-m5/) (hledá se i jako M5, BMW M5 Hybrid): sportovní, 2025, 727 koní, 0–100 km/h za 3,5 s, 5 míst, od 9 990 Kč za den, kauce 35 000 Kč
+- [Mercedes-AMG C63 S E Performance](https://aurorarent.cz/auta/mercedes-amg-c63-s-e-performance/) (hledá se i jako C63 S, C63S AMG, Mercedes C63 S E Performance): sportovní, 2023, 680 koní, 0–100 km/h za 3,4 s, 5 míst, od 6 490 Kč za den, kauce 35 000 Kč
+- [Lamborghini Urus](https://aurorarent.cz/auta/lamborghini-urus/) (hledá se i jako Urus, Lambo Urus): SUV, 2019, 650 koní, 0–100 km/h za 3,6 s, 5 míst, od 12 990 Kč za den, kauce 100 000 Kč
+- [Mercedes-AMG GT 63 S](https://aurorarent.cz/auta/mercedes-amg-gt-63-s/) (hledá se i jako GT63, GT 63, GT63S, GT63 AMG, Mercedes GT63 S, AMG GT 63 S 4dveřové kupé): sportovní, 2019, 639 koní, 0–100 km/h za 3,2 s, 5 míst, od 6 490 Kč za den, kauce 35 000 Kč
+- [Audi RS6 Avant](https://aurorarent.cz/auta/audi-rs6-avant/) (hledá se i jako RS6, RS 6, Audi RS6, Audi RS 6 Avant): sportovní, 2025, 630 koní, 0–100 km/h za 3,4 s, 5 míst, od 10 990 Kč za den, kauce 35 000 Kč
+- [BMW X5 M Competition](https://aurorarent.cz/auta/bmw-x5-m-competition/) (hledá se i jako X5M, X5 M, BMW X5M): SUV, 2020, 625 koní, 0–100 km/h za 3,8 s, 5 míst, od 5 590 Kč za den, kauce 35 000 Kč
+- [Tesla Cybertruck](https://aurorarent.cz/auta/tesla-cybertruck/) (hledá se i jako Cybertruck): elektromobil, 2024, 603 koní, 0–100 km/h za 3,8 s, 5 míst, od 10 990 Kč za den, kauce 35 000 Kč
+- [Mercedes-AMG G63](https://aurorarent.cz/auta/mercedes-amg-g63/) (hledá se i jako G63, G63 AMG, Mercedes G63, Mercedes třídy G, G-Wagon, géčko): SUV, 2025, 585 koní, 0–100 km/h za 4,4 s, 5 míst, od 9 990 Kč za den, kauce 100 000 Kč
+- [Audi R8](https://aurorarent.cz/auta/audi-r8/) (hledá se i jako R8, Audi R8 V10): sportovní, 2024, 570 koní, 0–100 km/h za 3,7 s, 2 místa, od 7 990 Kč za den, kauce 35 000 Kč
+- [BMW M3 Competition](https://aurorarent.cz/auta/bmw-m3-competition/) (hledá se i jako M3, BMW M3, M3 Competition): sportovní, 2024, 530 koní, 0–100 km/h za 3,5 s, 4 místa, od 6 990 Kč za den, kauce 35 000 Kč
+- [BMW M4 Cabrio](https://aurorarent.cz/auta/bmw-m4-cabrio/) (hledá se i jako M4, BMW M4, M4 Cabrio, BMW M4 Convertible): kabriolet, 2025, 510 koní, 0–100 km/h za 3,7 s, 4 místa, od 5 990 Kč za den, kauce 35 000 Kč
+- [Mercedes-AMG C63](https://aurorarent.cz/auta/mercedes-amg-c63/) (hledá se i jako C63, C63 AMG, Mercedes C63 AMG): sportovní, 2017, 476 koní, 0–100 km/h za 4,1 s, 5 míst, od 4 990 Kč za den, kauce 35 000 Kč
+- [BMW M2](https://aurorarent.cz/auta/bmw-m2/) (hledá se i jako M2, BMW M2 Coupé): sportovní, 2024, 460 koní, 0–100 km/h za 3,7 s, 4 místa, od 3 990 Kč za den, kauce 35 000 Kč
+- [Porsche Cayman GT4 MR](https://aurorarent.cz/auta/porsche-cayman-gt4-manthey/) (hledá se i jako Porsche Cayman GT4, 718 Cayman GT4, Cayman GT4 Manthey): sportovní, 2020, 420 koní, 0–100 km/h za 4,4 s, 2 místa, od 7 990 Kč za den, kauce 35 000 Kč
+- [Audi RS3](https://aurorarent.cz/auta/audi-rs3/) (hledá se i jako RS3, RS 3, Audi RS 3): sportovní, 2023, 400 koní, 0–100 km/h za 3,8 s, 5 míst, od 6 490 Kč za den, kauce 35 000 Kč
+- [Mercedes-AMG SL43](https://aurorarent.cz/auta/mercedes-amg-sl43/) (hledá se i jako SL43, SL 43 AMG, Mercedes SL): kabriolet, 2026, 381 koní, 0–100 km/h za 4,9 s, 4 místa, od 5 590 Kč za den, kauce 35 000 Kč
+- [Dodge Challenger](https://aurorarent.cz/auta/dodge-challenger/) (hledá se i jako Challenger): sportovní, 2015, 375 koní, 0–100 km/h za 5,3 s, 4 místa, od 3 490 Kč za den, kauce 35 000 Kč
+- [Mercedes CLS 400d](https://aurorarent.cz/auta/mercedes-cls-400d/) (hledá se i jako CLS, CLS 400d, Mercedes CLS): limuzína, 2022, 340 koní, 0–100 km/h za 5,2 s, 5 míst, od 4 990 Kč za den, kauce 35 000 Kč
+- [Volkswagen Golf R](https://aurorarent.cz/auta/volkswagen-golf-r/) (hledá se i jako Golf R, VW Golf R): sportovní, 2024, 333 koní, 0–100 km/h za 4,6 s, 5 míst, od 3 990 Kč za den, kauce 35 000 Kč
+- [Mercedes S 350d](https://aurorarent.cz/auta/mercedes-s-350d/) (hledá se i jako Mercedes třídy S, Mercedes S-Class, S 350d): limuzína, 2021, 330 koní, 0–100 km/h za 5,4 s, 5 míst, od 5 999 Kč za den, kauce 35 000 Kč
+- [Mercedes-AMG A35](https://aurorarent.cz/auta/mercedes-amg-a35/) (hledá se i jako A35, A35 AMG, Mercedes A35 AMG): sportovní, 2020, 306 koní, 0–100 km/h za 4,7 s, 5 míst, od 5 990 Kč za den, kauce 35 000 Kč
+- [Alpine A110 GTS](https://aurorarent.cz/auta/alpine-a110-gts/) (hledá se i jako Alpine A110, A110 GTS): sportovní, 2024, 300 koní, 0–100 km/h za 4,2 s, 2 místa, od 5 517 Kč za den, kauce 35 000 Kč
+- [BMW X6](https://aurorarent.cz/auta/bmw-x6/) (hledá se i jako X6): SUV, 2024, 298 koní, 0–100 km/h za 6,1 s, 5 míst, od 5 990 Kč za den, kauce 35 000 Kč
+- [BMW X6 30d](https://aurorarent.cz/auta/bmw-x6-30d/) (hledá se i jako X6 30d, BMW X6 xDrive30d): SUV, 2024, 298 koní, 0–100 km/h za 6,1 s, 5 míst, od 5 990 Kč za den, kauce 35 000 Kč
 
 ## Typy aut
 - [Sportovní auta](https://aurorarent.cz/pronajem-sportovnich-aut/): Kupé a sedany od 300 koní, 14 aut, od 3 490 Kč za den
@@ -62,6 +62,10 @@ English version for foreign clients: https://aurorarent.cz/en/llms.txt
 - [Limuzíny](https://aurorarent.cz/pronajem-limuziny/): Klidný odvoz s řidičem, 2 auta, od 4 990 Kč za den
 - [Elektro](https://aurorarent.cz/pronajem-elektroauta/): Cybertruck, nerez a 603 koní, 1 auto, od 10 990 Kč za den
 - [Luxusní auta](https://aurorarent.cz/pronajem-luxusnich-aut/): Urus, G63, třída S a další, 9 aut, od 4 990 Kč za den
+- [BMW](https://aurorarent.cz/pronajem-bmw/): M2, M3, M4, M5 a velká SUV, 7 aut, od 3 990 Kč za den
+- [Mercedes](https://aurorarent.cz/pronajem-mercedes/): AMG, G63, třída S a CLS, 8 aut, od 4 990 Kč za den
+- [Audi](https://aurorarent.cz/pronajem-audi/): R8, RS3 a RS6 Avant, 3 auta, od 6 490 Kč za den
+- [Autopůjčovna Praha](https://aurorarent.cz/autopujcovna-praha/): Všechna auta na jednom místě, 24 aut, od 3 490 Kč za den
 
 ## Auto na akci
 - [Auto na svatbu](https://aurorarent.cz/akce/auto-na-svatbu/): Kabriolet na focení, G63 s řidičem na odvoz
@@ -107,9 +111,19 @@ English version for foreign clients: https://aurorarent.cz/en/llms.txt
 - [Jak pronájem funguje](https://aurorarent.cz/jak-to-funguje/)
 - [Časté otázky](https://aurorarent.cz/caste-otazky/)
 - [Dlouhodobý pronájem](https://aurorarent.cz/dlouhodoby-pronajem/)
+- [Pronájem auta s řidičem](https://aurorarent.cz/pronajem-auta-s-ridicem/): řidič k jakémukoli autu, na svatbu, letiště i firemní cestu
+- [Přistavení po středních Čechách](https://aurorarent.cz/pronajem-auta-stredni-cechy/): cena dopravy do Kladna, Mladé Boleslavi, Benešova a dalších měst
 - [Přistavení na letiště Praha](https://aurorarent.cz/pronajem-auta-letiste-praha/)
 - [Pro firmy](https://aurorarent.cz/pro-firmy/)
 - [Dárkové poukazy](https://aurorarent.cz/darkove-poukazy/)
 - [O nás](https://aurorarent.cz/o-nas/)
 - [Kontakt](https://aurorarent.cz/kontakt/)
 - [Obchodní podmínky](https://aurorarent.cz/obchodni-podminky/)
+
+## Web v dalších jazycích
+- [Deutsch](https://aurorarent.cz/de/)
+- [Polski](https://aurorarent.cz/pl/)
+- [Slovenčina](https://aurorarent.cz/sk/)
+- [Italiano](https://aurorarent.cz/it/)
+- [Français](https://aurorarent.cz/fr/)
+- [Español](https://aurorarent.cz/es/)

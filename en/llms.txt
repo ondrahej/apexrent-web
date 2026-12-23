@@ -32,30 +32,30 @@ Czech version: https://aurorarent.cz/llms.txt
 - Prices are set and paid in Czech koruna (CZK). Euro amounts are approximate, converted at the Czech National Bank rate of 22 Dec 2026 (1 EUR = 24.435 CZK); the live website shows euros at the current ČNB rate.
 
 ## Cars
-- [BMW M5](https://aurorarent.cz/en/cars/bmw-m5/): the most powerful car in our fleet; sports, 2025, 727 hp, 0–100 km/h in 3.5 s, 5 seats, from 9,990 CZK (≈ €409) a day, deposit 35,000 CZK (≈ €1,432)
-- [Mercedes-AMG C63 S E Performance](https://aurorarent.cz/en/cars/mercedes-amg-c63-s-e-performance/): hybrid technology from formula 1; sports, 2023, 680 hp, 0–100 km/h in 3.4 s, 5 seats, from 6,490 CZK (≈ €266) a day, deposit 35,000 CZK (≈ €1,432)
-- [Lamborghini Urus](https://aurorarent.cz/en/cars/lamborghini-urus/): a supercar for five; suv, 2019, 650 hp, 0–100 km/h in 3.6 s, 5 seats, from 12,990 CZK (≈ €532) a day, deposit 100,000 CZK (≈ €4,092)
-- [Mercedes-AMG GT 63 S](https://aurorarent.cz/en/cars/mercedes-amg-gt-63-s/): a four-door supercar; sports, 2019, 639 hp, 0–100 km/h in 3.2 s, 5 seats, from 6,490 CZK (≈ €266) a day, deposit 35,000 CZK (≈ €1,432)
-- [Audi RS6 Avant](https://aurorarent.cz/en/cars/audi-rs6-avant/): a family estate that drives like a supercar; sports, 2025, 630 hp, 0–100 km/h in 3.4 s, 5 seats, from 10,990 CZK (≈ €450) a day, deposit 35,000 CZK (≈ €1,432)
-- [BMW X5 M Competition](https://aurorarent.cz/en/cars/bmw-x5-m-competition/): a big suv with sports car performance; suv, 2020, 625 hp, 0–100 km/h in 3.8 s, 5 seats, from 5,590 CZK (≈ €229) a day, deposit 35,000 CZK (≈ €1,432)
-- [Tesla Cybertruck](https://aurorarent.cz/en/cars/tesla-cybertruck/): a stainless-steel electric pick-up; electric, 2024, 603 hp, 0–100 km/h in 3.8 s, 5 seats, from 10,990 CZK (≈ €450) a day, deposit 35,000 CZK (≈ €1,432)
-- [Mercedes-AMG G63](https://aurorarent.cz/en/cars/mercedes-amg-g63/): the icon among suvs; suv, 2025, 585 hp, 0–100 km/h in 4.4 s, 5 seats, from 9,990 CZK (≈ €409) a day, deposit 100,000 CZK (≈ €4,092)
-- [Audi R8](https://aurorarent.cz/en/cars/audi-r8/): a naturally aspirated v10; sports, 2024, 570 hp, 0–100 km/h in 3.7 s, 2 seats, from 7,990 CZK (≈ €327) a day, deposit 35,000 CZK (≈ €1,432)
-- [BMW M3 Competition](https://aurorarent.cz/en/cars/bmw-m3-competition/): a racing saloon for four; sports, 2024, 530 hp, 0–100 km/h in 3.5 s, 4 seats, from 6,990 CZK (≈ €286) a day, deposit 35,000 CZK (≈ €1,432)
-- [BMW M4 Cabrio](https://aurorarent.cz/en/cars/bmw-m4-cabrio/): roof down, 0–100 under 4 s; convertible, 2025, 510 hp, 0–100 km/h in 3.7 s, 4 seats, from 5,990 CZK (≈ €245) a day, deposit 35,000 CZK (≈ €1,432)
-- [Mercedes-AMG C63](https://aurorarent.cz/en/cars/mercedes-amg-c63/): a classic twin-turbo v8; sports, 2017, 476 hp, 0–100 km/h in 4.1 s, 5 seats, from 4,990 CZK (≈ €204) a day, deposit 35,000 CZK (≈ €1,432)
-- [BMW M2](https://aurorarent.cz/en/cars/bmw-m2/): small coupé, rear-wheel drive; sports, 2024, 460 hp, 0–100 km/h in 3.7 s, 4 seats, from 3,990 CZK (≈ €163) a day, deposit 35,000 CZK (≈ €1,432)
-- [Porsche Cayman GT4 MR](https://aurorarent.cz/en/cars/porsche-cayman-gt4-manthey/): manthey racing, manual gearbox; sports, 2020, 420 hp, 0–100 km/h in 4.4 s, 2 seats, from 7,990 CZK (≈ €327) a day, deposit 35,000 CZK (≈ €1,432)
-- [Audi RS3](https://aurorarent.cz/en/cars/audi-rs3/): a five-cylinder in a compact; sports, 2023, 400 hp, 0–100 km/h in 3.8 s, 5 seats, from 6,490 CZK (≈ €266) a day, deposit 35,000 CZK (≈ €1,432)
-- [Mercedes-AMG SL43](https://aurorarent.cz/en/cars/mercedes-amg-sl43/): a yellow convertible; convertible, 2026, 381 hp, 0–100 km/h in 4.9 s, 4 seats, from 5,590 CZK (≈ €229) a day, deposit 35,000 CZK (≈ €1,432)
-- [Dodge Challenger](https://aurorarent.cz/en/cars/dodge-challenger/): an american muscle car with a v8; sports, 2015, 375 hp, 0–100 km/h in 5.3 s, 4 seats, from 3,490 CZK (≈ €143) a day, deposit 35,000 CZK (≈ €1,432)
-- [Mercedes CLS 400d](https://aurorarent.cz/en/cars/mercedes-cls-400d/): an elegant four-door coupé; limousine, 2022, 340 hp, 0–100 km/h in 5.2 s, 5 seats, from 4,990 CZK (≈ €204) a day, deposit 35,000 CZK (≈ €1,432)
-- [Volkswagen Golf R](https://aurorarent.cz/en/cars/volkswagen-golf-r/): an understated all-wheel-drive hot hatch; sports, 2024, 333 hp, 0–100 km/h in 4.6 s, 5 seats, from 3,990 CZK (≈ €163) a day, deposit 35,000 CZK (≈ €1,432)
-- [Mercedes S 350d](https://aurorarent.cz/en/cars/mercedes-s-350d/): an s-class limousine; limousine, 2021, 330 hp, 0–100 km/h in 5.4 s, 5 seats, from 5,999 CZK (≈ €246) a day, deposit 35,000 CZK (≈ €1,432)
-- [Mercedes-AMG A35](https://aurorarent.cz/en/cars/mercedes-amg-a35/): a compact with amg power; sports, 2020, 306 hp, 0–100 km/h in 4.7 s, 5 seats, from 5,990 CZK (≈ €245) a day, deposit 35,000 CZK (≈ €1,432)
-- [Alpine A110 GTS](https://aurorarent.cz/en/cars/alpine-a110-gts/): a light french missile; sports, 2024, 300 hp, 0–100 km/h in 4.2 s, 2 seats, from 5,517 CZK (≈ €226) a day, deposit 35,000 CZK (≈ €1,432)
-- [BMW X6](https://aurorarent.cz/en/cars/bmw-x6/): an suv coupé in emerald green; suv, 2024, 298 hp, 0–100 km/h in 6.1 s, 5 seats, from 5,990 CZK (≈ €245) a day, deposit 35,000 CZK (≈ €1,432)
-- [BMW X6 30d](https://aurorarent.cz/en/cars/bmw-x6-30d/): an suv coupé for long trips; suv, 2024, 298 hp, 0–100 km/h in 6.1 s, 5 seats, from 5,990 CZK (≈ €245) a day, deposit 35,000 CZK (≈ €1,432)
+- [BMW M5](https://aurorarent.cz/en/cars/bmw-m5/) (also searched as M5, BMW M5 Hybrid): the most powerful car in our fleet; sports, 2025, 727 hp, 0–100 km/h in 3.5 s, 5 seats, from 9,990 CZK (≈ €409) a day, deposit 35,000 CZK (≈ €1,432)
+- [Mercedes-AMG C63 S E Performance](https://aurorarent.cz/en/cars/mercedes-amg-c63-s-e-performance/) (also searched as C63 S, C63S AMG, Mercedes C63 S E Performance): hybrid technology from formula 1; sports, 2023, 680 hp, 0–100 km/h in 3.4 s, 5 seats, from 6,490 CZK (≈ €266) a day, deposit 35,000 CZK (≈ €1,432)
+- [Lamborghini Urus](https://aurorarent.cz/en/cars/lamborghini-urus/) (also searched as Urus, Lambo Urus): a supercar for five; suv, 2019, 650 hp, 0–100 km/h in 3.6 s, 5 seats, from 12,990 CZK (≈ €532) a day, deposit 100,000 CZK (≈ €4,092)
+- [Mercedes-AMG GT 63 S](https://aurorarent.cz/en/cars/mercedes-amg-gt-63-s/) (also searched as GT63, GT 63, GT63S, GT63 AMG, Mercedes GT63 S): a four-door supercar; sports, 2019, 639 hp, 0–100 km/h in 3.2 s, 5 seats, from 6,490 CZK (≈ €266) a day, deposit 35,000 CZK (≈ €1,432)
+- [Audi RS6 Avant](https://aurorarent.cz/en/cars/audi-rs6-avant/) (also searched as RS6, RS 6, Audi RS6, Audi RS 6 Avant): a family estate that drives like a supercar; sports, 2025, 630 hp, 0–100 km/h in 3.4 s, 5 seats, from 10,990 CZK (≈ €450) a day, deposit 35,000 CZK (≈ €1,432)
+- [BMW X5 M Competition](https://aurorarent.cz/en/cars/bmw-x5-m-competition/) (also searched as X5M, X5 M, BMW X5M): a big suv with sports car performance; suv, 2020, 625 hp, 0–100 km/h in 3.8 s, 5 seats, from 5,590 CZK (≈ €229) a day, deposit 35,000 CZK (≈ €1,432)
+- [Tesla Cybertruck](https://aurorarent.cz/en/cars/tesla-cybertruck/) (also searched as Cybertruck): a stainless-steel electric pick-up; electric, 2024, 603 hp, 0–100 km/h in 3.8 s, 5 seats, from 10,990 CZK (≈ €450) a day, deposit 35,000 CZK (≈ €1,432)
+- [Mercedes-AMG G63](https://aurorarent.cz/en/cars/mercedes-amg-g63/) (also searched as G63, G63 AMG, Mercedes G63, G-Wagon): the icon among suvs; suv, 2025, 585 hp, 0–100 km/h in 4.4 s, 5 seats, from 9,990 CZK (≈ €409) a day, deposit 100,000 CZK (≈ €4,092)
+- [Audi R8](https://aurorarent.cz/en/cars/audi-r8/) (also searched as R8, Audi R8 V10): a naturally aspirated v10; sports, 2024, 570 hp, 0–100 km/h in 3.7 s, 2 seats, from 7,990 CZK (≈ €327) a day, deposit 35,000 CZK (≈ €1,432)
+- [BMW M3 Competition](https://aurorarent.cz/en/cars/bmw-m3-competition/) (also searched as M3, BMW M3, M3 Competition): a racing saloon for four; sports, 2024, 530 hp, 0–100 km/h in 3.5 s, 4 seats, from 6,990 CZK (≈ €286) a day, deposit 35,000 CZK (≈ €1,432)
+- [BMW M4 Cabrio](https://aurorarent.cz/en/cars/bmw-m4-cabrio/) (also searched as M4, BMW M4, M4 Cabrio, BMW M4 Convertible): roof down, 0–100 under 4 s; convertible, 2025, 510 hp, 0–100 km/h in 3.7 s, 4 seats, from 5,990 CZK (≈ €245) a day, deposit 35,000 CZK (≈ €1,432)
+- [Mercedes-AMG C63](https://aurorarent.cz/en/cars/mercedes-amg-c63/) (also searched as C63, C63 AMG, Mercedes C63 AMG): a classic twin-turbo v8; sports, 2017, 476 hp, 0–100 km/h in 4.1 s, 5 seats, from 4,990 CZK (≈ €204) a day, deposit 35,000 CZK (≈ €1,432)
+- [BMW M2](https://aurorarent.cz/en/cars/bmw-m2/) (also searched as M2): small coupé, rear-wheel drive; sports, 2024, 460 hp, 0–100 km/h in 3.7 s, 4 seats, from 3,990 CZK (≈ €163) a day, deposit 35,000 CZK (≈ €1,432)
+- [Porsche Cayman GT4 MR](https://aurorarent.cz/en/cars/porsche-cayman-gt4-manthey/) (also searched as Porsche Cayman GT4, 718 Cayman GT4, Cayman GT4 Manthey): manthey racing, manual gearbox; sports, 2020, 420 hp, 0–100 km/h in 4.4 s, 2 seats, from 7,990 CZK (≈ €327) a day, deposit 35,000 CZK (≈ €1,432)
+- [Audi RS3](https://aurorarent.cz/en/cars/audi-rs3/) (also searched as RS3, RS 3, Audi RS 3): a five-cylinder in a compact; sports, 2023, 400 hp, 0–100 km/h in 3.8 s, 5 seats, from 6,490 CZK (≈ €266) a day, deposit 35,000 CZK (≈ €1,432)
+- [Mercedes-AMG SL43](https://aurorarent.cz/en/cars/mercedes-amg-sl43/) (also searched as SL43, SL 43 AMG, Mercedes SL): a yellow convertible; convertible, 2026, 381 hp, 0–100 km/h in 4.9 s, 4 seats, from 5,590 CZK (≈ €229) a day, deposit 35,000 CZK (≈ €1,432)
+- [Dodge Challenger](https://aurorarent.cz/en/cars/dodge-challenger/) (also searched as Challenger): an american muscle car with a v8; sports, 2015, 375 hp, 0–100 km/h in 5.3 s, 4 seats, from 3,490 CZK (≈ €143) a day, deposit 35,000 CZK (≈ €1,432)
+- [Mercedes CLS 400d](https://aurorarent.cz/en/cars/mercedes-cls-400d/) (also searched as CLS, CLS 400d, Mercedes CLS): an elegant four-door coupé; limousine, 2022, 340 hp, 0–100 km/h in 5.2 s, 5 seats, from 4,990 CZK (≈ €204) a day, deposit 35,000 CZK (≈ €1,432)
+- [Volkswagen Golf R](https://aurorarent.cz/en/cars/volkswagen-golf-r/) (also searched as Golf R, VW Golf R): an understated all-wheel-drive hot hatch; sports, 2024, 333 hp, 0–100 km/h in 4.6 s, 5 seats, from 3,990 CZK (≈ €163) a day, deposit 35,000 CZK (≈ €1,432)
+- [Mercedes S 350d](https://aurorarent.cz/en/cars/mercedes-s-350d/) (also searched as Mercedes S-Class, S 350d): an s-class limousine; limousine, 2021, 330 hp, 0–100 km/h in 5.4 s, 5 seats, from 5,999 CZK (≈ €246) a day, deposit 35,000 CZK (≈ €1,432)
+- [Mercedes-AMG A35](https://aurorarent.cz/en/cars/mercedes-amg-a35/) (also searched as A35, A35 AMG, Mercedes A35 AMG): a compact with amg power; sports, 2020, 306 hp, 0–100 km/h in 4.7 s, 5 seats, from 5,990 CZK (≈ €245) a day, deposit 35,000 CZK (≈ €1,432)
+- [Alpine A110 GTS](https://aurorarent.cz/en/cars/alpine-a110-gts/) (also searched as Alpine A110, A110 GTS): a light french missile; sports, 2024, 300 hp, 0–100 km/h in 4.2 s, 2 seats, from 5,517 CZK (≈ €226) a day, deposit 35,000 CZK (≈ €1,432)
+- [BMW X6](https://aurorarent.cz/en/cars/bmw-x6/) (also searched as X6): an suv coupé in emerald green; suv, 2024, 298 hp, 0–100 km/h in 6.1 s, 5 seats, from 5,990 CZK (≈ €245) a day, deposit 35,000 CZK (≈ €1,432)
+- [BMW X6 30d](https://aurorarent.cz/en/cars/bmw-x6-30d/) (also searched as X6 30d, BMW X6 xDrive30d): an suv coupé for long trips; suv, 2024, 298 hp, 0–100 km/h in 6.1 s, 5 seats, from 5,990 CZK (≈ €245) a day, deposit 35,000 CZK (≈ €1,432)
 
 ## Car types
 - [Sports Car Rental in Prague](https://aurorarent.cz/en/sports-car-rental-prague/): 14 cars, from 3,490 CZK (≈ €143) a day
@@ -64,6 +64,10 @@ Czech version: https://aurorarent.cz/llms.txt
 - [Limousine Hire in Prague with Chauffeur](https://aurorarent.cz/en/limousine-rental-prague/): 2 cars, from 4,990 CZK (≈ €204) a day
 - [Rent a Tesla Cybertruck in Prague](https://aurorarent.cz/en/electric-car-rental-prague/): 1 car, from 10,990 CZK (≈ €450) a day
 - [Luxury Car Rental in Prague](https://aurorarent.cz/en/luxury-car-rental-prague/): 9 cars, from 4,990 CZK (≈ €204) a day
+- [BMW M Rental in Prague](https://aurorarent.cz/en/bmw-rental-prague/): 7 cars, from 3,990 CZK (≈ €163) a day
+- [Mercedes & AMG Rental in Prague](https://aurorarent.cz/en/mercedes-rental-prague/): 8 cars, from 4,990 CZK (≈ €204) a day
+- [Audi R8, RS3 & RS6 Rental in Prague](https://aurorarent.cz/en/audi-rental-prague/): 3 cars, from 6,490 CZK (≈ €266) a day
+- [Car Rental Prague: Sports & Luxury Cars](https://aurorarent.cz/en/car-rental-prague/): 24 cars, from 3,490 CZK (≈ €143) a day
 
 ## Cars for occasions
 - [Wedding Car Hire in Prague with Chauffeur](https://aurorarent.cz/en/occasions/wedding-car-hire-prague/): A convertible for photos, a G63 with chauffeur for the couple
@@ -113,6 +117,7 @@ Czech version: https://aurorarent.cz/llms.txt
 ## Other pages
 - [Prices of all cars](https://aurorarent.cz/en/prices/)
 - [How renting works](https://aurorarent.cz/en/how-it-works/)
+- [Chauffeur car hire in Prague](https://aurorarent.cz/en/chauffeur-car-hire-prague/): a chauffeur with any car, for weddings, airport transfers and business trips
 - [Prague Airport delivery](https://aurorarent.cz/en/prague-airport-car-rental/)
 - [FAQ](https://aurorarent.cz/en/faq/)
 - [Long-term rental](https://aurorarent.cz/en/long-term-rental/)
@@ -121,3 +126,11 @@ Czech version: https://aurorarent.cz/llms.txt
 - [About us](https://aurorarent.cz/en/about/)
 - [Contact](https://aurorarent.cz/en/contact/)
 - [Rental terms](https://aurorarent.cz/en/terms/)
+
+## Website in other languages
+- [Deutsch](https://aurorarent.cz/de/)
+- [Polski](https://aurorarent.cz/pl/)
+- [Slovenčina](https://aurorarent.cz/sk/)
+- [Italiano](https://aurorarent.cz/it/)
+- [Français](https://aurorarent.cz/fr/)
+- [Español](https://aurorarent.cz/es/)

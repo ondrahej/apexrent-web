@@ -53,6 +53,7 @@ A: You pay when you pick up the car: by card, in crypto, in cash or by bank tran
 ### BMW M5
 URL: https://aurorarent.cz/en/cars/bmw-m5/
 - Type: Sports, the most powerful car in our fleet
+- Also known as: M5, BMW M5 Hybrid
 - Year: 2025
 - Power: 727 hp, 0–100 km/h in 3.5 s
 - 5 seats, automatic transmission, hybrid
@@ -71,6 +72,7 @@ For a ball or a corporate evening, this is a car you can step out of gracefully 
 ### Mercedes-AMG C63 S E Performance
 URL: https://aurorarent.cz/en/cars/mercedes-amg-c63-s-e-performance/
 - Type: Sports, hybrid technology from formula 1
+- Also known as: C63 S, C63S AMG, Mercedes C63 S E Performance
 - Year: 2023
 - Power: 680 hp, 0–100 km/h in 3.4 s
 - 5 seats, automatic transmission, petrol
@@ -89,6 +91,7 @@ Renting the Mercedes-AMG C63 S E Performance is a treat for the birthday of some
 ### Lamborghini Urus
 URL: https://aurorarent.cz/en/cars/lamborghini-urus/
 - Type: SUV, a supercar for five
+- Also known as: Urus, Lambo Urus
 - Year: 2019
 - Power: 650 hp, 0–100 km/h in 3.6 s
 - 5 seats, automatic transmission, petrol
@@ -107,6 +110,7 @@ At a wedding, the Urus solves what supercars can't: the bride, the groom and bot
 ### Mercedes-AMG GT 63 S
 URL: https://aurorarent.cz/en/cars/mercedes-amg-gt-63-s/
 - Type: Sports, a four-door supercar
+- Also known as: GT63, GT 63, GT63S, GT63 AMG, Mercedes GT63 S
 - Year: 2019
 - Power: 639 hp, 0–100 km/h in 3.2 s
 - 5 seats, automatic transmission, petrol
@@ -125,6 +129,7 @@ For a wedding or a ball, this is the car that carries the couple and the witness
 ### Audi RS6 Avant
 URL: https://aurorarent.cz/en/cars/audi-rs6-avant/
 - Type: Sports, a family estate that drives like a supercar
+- Also known as: RS6, RS 6, Audi RS6, Audi RS 6 Avant
 - Year: 2025
 - Power: 630 hp, 0–100 km/h in 3.4 s
 - 5 seats, automatic transmission, petrol
@@ -143,6 +148,7 @@ An Audi RS6 Avant rental is our tip for a bachelor party when five friends head 
 ### BMW X5 M Competition
 URL: https://aurorarent.cz/en/cars/bmw-x5-m-competition/
 - Type: SUV, a big suv with sports car performance
+- Also known as: X5M, X5 M, BMW X5M
 - Year: 2020
 - Power: 625 hp, 0–100 km/h in 3.8 s
 - 5 seats, automatic transmission, petrol
@@ -161,6 +167,7 @@ A BMW X5 M Competition rental suits a corporate event outside Prague when five c
 ### Tesla Cybertruck
 URL: https://aurorarent.cz/en/cars/tesla-cybertruck/
 - Type: Electric, a stainless-steel electric pick-up
+- Also known as: Cybertruck
 - Year: 2024
 - Power: 603 hp, 0–100 km/h in 3.8 s
 - 5 seats, automatic transmission, electric
@@ -179,6 +186,7 @@ A Tesla Cybertruck rental is a car that photographs itself: the angular stainles
 ### Mercedes-AMG G63
 URL: https://aurorarent.cz/en/cars/mercedes-amg-g63/
 - Type: SUV, the icon among suvs
+- Also known as: G63, G63 AMG, Mercedes G63, G-Wagon
 - Year: 2025
 - Power: 585 hp, 0–100 km/h in 4.4 s
 - 5 seats, automatic transmission, petrol
@@ -197,6 +205,7 @@ Renting a Mercedes-AMG G63 in Prague makes sense at a wedding mainly for the loo
 ### Audi R8
 URL: https://aurorarent.cz/en/cars/audi-r8/
 - Type: Sports, a naturally aspirated v10
+- Also known as: R8, Audi R8 V10
 - Year: 2024
 - Power: 570 hp, 0–100 km/h in 3.7 s
 - 2 seats, automatic transmission, petrol
@@ -215,6 +224,7 @@ At a wedding, the R8 is the car for newlyweds who want to leave the ceremony as 
 ### BMW M3 Competition
 URL: https://aurorarent.cz/en/cars/bmw-m3-competition/
 - Type: Sports, a racing saloon for four
+- Also known as: M3, BMW M3, M3 Competition
 - Year: 2024
 - Power: 530 hp, 0–100 km/h in 3.5 s
 - 4 seats, automatic transmission, petrol
@@ -233,6 +243,7 @@ Renting a BMW M3 Competition in Prague covers a birthday or a ball, because it c
 ### BMW M4 Cabrio
 URL: https://aurorarent.cz/en/cars/bmw-m4-cabrio/
 - Type: Convertible, roof down, 0–100 under 4 s
+- Also known as: M4, BMW M4, M4 Cabrio, BMW M4 Convertible
 - Year: 2025
 - Power: 510 hp, 0–100 km/h in 3.7 s
 - 4 seats, automatic transmission, petrol
@@ -251,6 +262,7 @@ Renting a BMW M4 Cabrio in Prague is the obvious choice for a summer wedding: th
 ### Mercedes-AMG C63
 URL: https://aurorarent.cz/en/cars/mercedes-amg-c63/
 - Type: Sports, a classic twin-turbo v8
+- Also known as: C63, C63 AMG, Mercedes C63 AMG
 - Year: 2017
 - Power: 476 hp, 0–100 km/h in 4.1 s
 - 5 seats, automatic transmission, petrol
@@ -269,6 +281,7 @@ If you are looking to rent a Mercedes-AMG C63 in Prague, it is a good choice for
 ### BMW M2
 URL: https://aurorarent.cz/en/cars/bmw-m2/
 - Type: Sports, small coupé, rear-wheel drive
+- Also known as: M2
 - Year: 2024
 - Power: 460 hp, 0–100 km/h in 3.7 s
 - 4 seats, automatic transmission, petrol
@@ -287,6 +300,7 @@ Renting a BMW M2 in Prague makes the most sense as a birthday present or for a b
 ### Porsche Cayman GT4 MR
 URL: https://aurorarent.cz/en/cars/porsche-cayman-gt4-manthey/
 - Type: Sports, manthey racing, manual gearbox
+- Also known as: Porsche Cayman GT4, 718 Cayman GT4, Cayman GT4 Manthey
 - Year: 2020
 - Power: 420 hp, 0–100 km/h in 4.4 s
 - 2 seats, manual transmission, petrol
@@ -305,6 +319,7 @@ A Porsche Cayman GT4 MR rental is a birthday present for a driver who can change
 ### Audi RS3
 URL: https://aurorarent.cz/en/cars/audi-rs3/
 - Type: Sports, a five-cylinder in a compact
+- Also known as: RS3, RS 3, Audi RS 3
 - Year: 2023
 - Power: 400 hp, 0–100 km/h in 3.8 s
 - 5 seats, automatic transmission, petrol
@@ -323,6 +338,7 @@ Renting an Audi RS3 in Prague makes sense for a birthday or a bachelor party whe
 ### Mercedes-AMG SL43
 URL: https://aurorarent.cz/en/cars/mercedes-amg-sl43/
 - Type: Convertible, a yellow convertible
+- Also known as: SL43, SL 43 AMG, Mercedes SL
 - Year: 2026
 - Power: 381 hp, 0–100 km/h in 4.9 s
 - 4 seats, automatic transmission, petrol
@@ -341,6 +357,7 @@ At a wedding, the newlyweds leave the ceremony with the roof down and the guests
 ### Dodge Challenger
 URL: https://aurorarent.cz/en/cars/dodge-challenger/
 - Type: Sports, an american muscle car with a v8
+- Also known as: Challenger
 - Year: 2015
 - Power: 375 hp, 0–100 km/h in 5.3 s
 - 4 seats, automatic transmission, petrol
@@ -359,6 +376,7 @@ Renting a Dodge Challenger in Prague hits the mark for a bachelor party with fou
 ### Mercedes CLS 400d
 URL: https://aurorarent.cz/en/cars/mercedes-cls-400d/
 - Type: Limousine, an elegant four-door coupé
+- Also known as: CLS, CLS 400d, Mercedes CLS
 - Year: 2022
 - Power: 340 hp, 0–100 km/h in 5.2 s
 - 5 seats, automatic transmission, diesel
@@ -377,6 +395,7 @@ We recommend the Mercedes CLS 400d for a wedding where the car should complement
 ### Volkswagen Golf R
 URL: https://aurorarent.cz/en/cars/volkswagen-golf-r/
 - Type: Sports, an understated all-wheel-drive hot hatch
+- Also known as: Golf R, VW Golf R
 - Year: 2024
 - Power: 333 hp, 0–100 km/h in 4.6 s
 - 5 seats, automatic transmission, petrol
@@ -395,6 +414,7 @@ Renting a Golf R in Prague makes sense for a birthday when you want to go fast w
 ### Mercedes S 350d
 URL: https://aurorarent.cz/en/cars/mercedes-s-350d/
 - Type: Limousine, an s-class limousine
+- Also known as: Mercedes S-Class, S 350d
 - Year: 2021
 - Power: 330 hp, 0–100 km/h in 5.4 s
 - 5 seats, automatic transmission, diesel
@@ -413,6 +433,7 @@ Renting a Mercedes S-Class in Prague suits a wedding where the bride's parents s
 ### Mercedes-AMG A35
 URL: https://aurorarent.cz/en/cars/mercedes-amg-a35/
 - Type: Sports, a compact with amg power
+- Also known as: A35, A35 AMG, Mercedes A35 AMG
 - Year: 2020
 - Power: 306 hp, 0–100 km/h in 4.7 s
 - 5 seats, automatic transmission, petrol
@@ -431,6 +452,7 @@ Renting a Mercedes-AMG A35 in Prague makes sense as a birthday present for someo
 ### Alpine A110 GTS
 URL: https://aurorarent.cz/en/cars/alpine-a110-gts/
 - Type: Sports, a light french missile
+- Also known as: Alpine A110, A110 GTS
 - Year: 2024
 - Power: 300 hp, 0–100 km/h in 4.2 s
 - 2 seats, automatic transmission, petrol
@@ -449,6 +471,7 @@ We recommend renting the Alpine A110 GTS in Prague as a birthday present for som
 ### BMW X6
 URL: https://aurorarent.cz/en/cars/bmw-x6/
 - Type: SUV, an suv coupé in emerald green
+- Also known as: X6
 - Year: 2024
 - Power: 298 hp, 0–100 km/h in 6.1 s
 - 5 seats, automatic transmission, diesel
@@ -467,6 +490,7 @@ Renting a BMW X6 in Prague makes sense for a wedding where you need to drive the
 ### BMW X6 30d
 URL: https://aurorarent.cz/en/cars/bmw-x6-30d/
 - Type: SUV, an suv coupé for long trips
+- Also known as: X6 30d, BMW X6 xDrive30d
 - Year: 2024
 - Power: 298 hp, 0–100 km/h in 6.1 s
 - 5 seats, automatic transmission, diesel
@@ -511,6 +535,15 @@ How many fit in: Both cars have four seats. There is less room in the back, but 
 Q: Can I hire a convertible with a chauffeur?
 A: Yes. For weddings the SL43 comes with a chauffeur from €241, including a chauffeur in a suit, fuel, delivery in Prague and ribbons.
 
+Q: Which convertible is better, the M4 or the SL43?
+A: The BMW M4 Cabrio has 510 hp, reaches 100 km/h in 3.7 s and costs from €245 a day and €490 for a weekend. The Mercedes-AMG SL43 has 381 hp, is calmer and bright yellow, and costs from €229 a day and €458 for a weekend. Take the M4 for driving and the SL43 for weddings and photos.
+
+Q: Can I rent a convertible for a few hours?
+A: Yes, the shortest rental is 12 hours. The M4 Cabrio costs €225 for that time and the SL43 €208.
+
+Q: Where can I go from Prague with the roof down?
+A: For an afternoon, the Vltava loop via Štěchovice and Slapy is about 90 km and fits within the kilometres included. Křivoklát Castle and the Berounka valley make a loop of about 120 km and just over two hours of driving, so give it a full day.
+
 ### Luxury SUV Rental in Prague
 URL: https://aurorarent.cz/en/suv-rental-prague/
 Lamborghini Urus, Mercedes-AMG G63, BMW X5 M and two BMW X6s. Five seats, a big boot and a car that looks right outside a wedding venue or a hotel.
@@ -524,6 +557,15 @@ For families and companies: Every SUV has five seats. They suit a family celebra
 
 Q: Why is the deposit higher for the Urus and G63?
 A: The Urus and G63 are among the most expensive cars in the fleet, so their deposit is €4,092. For the BMW X5 M and X6 it is €1,432. We refund the deposit after the car is returned.
+
+Q: Which SUV is the fastest?
+A: The Lamborghini Urus: 650 hp and 0 to 100 km/h in 3.6 s. The BMW X5 M Competition is close behind with 625 hp and 3.8 s, for less than half the price: from €229 a day and €458 for a weekend.
+
+Q: How much does it cost to rent a Mercedes G63 in Prague?
+A: The G63 costs from €409 a day and €818 for a weekend. That includes 100 km a day and comprehensive insurance.
+
+Q: Do you have a diesel SUV?
+A: Yes, both BMW X6s are diesels. They have 298 hp and five seats, and cost from €245 a day and €490 for a weekend.
 
 ### Limousine Hire in Prague with Chauffeur
 URL: https://aurorarent.cz/en/limousine-rental-prague/
@@ -539,6 +581,15 @@ A quiet ride: No loud exhaust, a quiet diesel and five seats. The S-Class also h
 Q: How much is a CLS with a chauffeur for a wedding?
 A: From €225. The price includes a chauffeur in a suit for the whole day, fuel, delivery in Prague and ribbons.
 
+Q: S-Class or CLS?
+A: The S-Class is bigger and has the most room in the back, so it suits anyone being driven. The CLS is lower and sportier and looks better in wedding photos. The S-Class costs from €246 a day and €491 for a weekend, the CLS from €204 a day and €408 for a weekend.
+
+Q: Can I drive the limousine myself?
+A: Yes. You need to be 18, hold a category B licence and leave a deposit of €1,432, which we return after the car comes back.
+
+Q: Can a limousine pick us up at Prague Airport?
+A: Yes, we deliver to Václav Havel Airport for €41. If you want a chauffeur too, put the time and destination in your inquiry and we tell you the price in advance.
+
 ### Rent a Tesla Cybertruck in Prague
 URL: https://aurorarent.cz/en/electric-car-rental-prague/
 A stainless-steel pickup with 603 hp and five seats. For photo shoots, videos and events where everyone should turn around.
@@ -550,6 +601,17 @@ Five seats and a bed: Five people fit inside, and the bed at the back takes your
 
 Quiet but quick: 603 hp and almost no sound. You feel the acceleration more than you hear it.
 
+Q: How much does it cost to rent a Tesla Cybertruck for a weekend?
+A: A weekend costs €900, one day €450 and 12 hours €427.
+
+Q: How fast is the Cybertruck?
+A: It has 603 hp and goes from 0 to 100 km/h in 3.8 s, quicker than many sports cars.
+
+Q: Can we hire the Cybertruck for filming or a company event?
+A: Yes. Tell us the place, the day and how long you need it. We deliver in Prague for €41 and outside Prague for €1.64 per km, and if you'd rather not drive, we send a chauffeur.
+
+Q: Do you have other electric cars?
+A: The Cybertruck is the only fully electric car for now. Some of our sports cars, such as the BMW M5, are hybrids.
 
 ### Luxury Car Rental in Prague
 URL: https://aurorarent.cz/en/luxury-car-rental-prague/
@@ -567,6 +629,83 @@ A: Yes, we can send a chauffeur with any car. A wedding with a chauffeur starts 
 
 Q: Do you have other luxury cars that aren't on the website?
 A: We can arrange exotic cars such as a Ferrari or another Lamborghini on request. Send us your dates and what you are looking for.
+
+### BMW M Rental in Prague
+URL: https://aurorarent.cz/en/bmw-rental-prague/
+Rent a BMW M2, M3 Competition, M4 Convertible, M5, X5 M or X6 in Prague. From a small rear-wheel-drive coupé to a 727 hp saloon.
+Cars: BMW M2 (from 3,990 CZK (≈ €163)), BMW X5 M Competition (from 5,590 CZK (≈ €229)), BMW M4 Cabrio (from 5,990 CZK (≈ €245)), BMW X6 (from 5,990 CZK (≈ €245)), BMW X6 30d (from 5,990 CZK (≈ €245)), BMW M3 Competition (from 6,990 CZK (≈ €286)), BMW M5 (from 9,990 CZK (≈ €409))
+
+M2 or M3: The M2 is smaller, has 460 hp and sends all of it to the rear wheels. The M3 Competition has 530 hp, an Akrapovič exhaust and more room for adults in the back. The M2 is the cheapest BMW we rent, from €163 a day.
+
+M4 with the roof down: The M4 Convertible has 510 hp and all-wheel drive. For a summer wedding or a drive for two, it is the obvious choice.
+
+M5, X5 M and X6 for five: The M5 is the most powerful car we rent, with 727 hp. The X5 M carries five people and their luggage at sports-car pace. The diesel X6 suits you if you have hundreds of kilometres ahead.
+
+Q: Which BMW M should I rent for the first time?
+A: We suggest the M4 Convertible with all-wheel drive, or the M2, which is smaller and easy to park. The M2 is rear-wheel drive, so be gentle with the throttle in the wet.
+
+Q: Can I rent a BMW M at 18?
+A: Yes. You need to be 18 or over and hold a category B driving licence.
+
+### Mercedes & AMG Rental in Prague
+URL: https://aurorarent.cz/en/mercedes-rental-prague/
+Rent a Mercedes-AMG C63, GT 63 S, G63 G-Wagon, SL43 or A35. For a quiet ride, take the S-Class or CLS, with a chauffeur if you like.
+Cars: Mercedes-AMG C63 (from 4,990 CZK (≈ €204)), Mercedes CLS 400d (from 4,990 CZK (≈ €204)), Mercedes-AMG SL43 (from 5,590 CZK (≈ €229)), Mercedes-AMG A35 (from 5,990 CZK (≈ €245)), Mercedes S 350d (from 5,999 CZK (≈ €246)), Mercedes-AMG C63 S E Performance (from 6,490 CZK (≈ €266)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €266)), Mercedes-AMG G63 (from 9,990 CZK (≈ €409))
+
+Two different C63s: The older C63 has a twin-turbo V8, 476 hp and rear-wheel drive. The newer C63 S E Performance is a hybrid with 680 hp and all-wheel drive. Rent the first for the sound, the second for the acceleration.
+
+GT 63 S and the G-Wagon: The four-door GT 63 S has 639 hp and seats five. The boxy G63 is the one people rent for weddings, music videos and big arrivals.
+
+S-Class and CLS with a chauffeur: Both run on a quiet diesel. The S-Class has the most comfortable back seats we offer, and the CLS is our wedding car with a chauffeur in a suit.
+
+Q: How much does it cost to rent a G-Wagon in Prague?
+A: The Mercedes-AMG G63 costs from €409 a day. For a wedding with a chauffeur it starts at €340, including a chauffeur in a suit, fuel, delivery in Prague and ribbons.
+
+Q: Is your GT 63 S a coupé or a four-door?
+A: A four-door with five seats and a proper boot. We don't have the two-door AMG GT.
+
+### Audi R8, RS3 & RS6 Rental in Prague
+URL: https://aurorarent.cz/en/audi-rental-prague/
+Rent an Audi R8 with a V10, the five-cylinder RS3 or the RS6 Avant, a family estate that keeps up with supercars.
+Cars: Audi RS3 (from 6,490 CZK (≈ €266)), Audi R8 (from 7,990 CZK (≈ €327)), Audi RS6 Avant (from 10,990 CZK (≈ €450))
+
+R8: two seats, ten cylinders: A naturally aspirated 5.2-litre V10, 570 hp and rear-wheel drive, with the engine right behind your back. Nothing else we rent sounds like it.
+
+RS3: small and sharp: Five cylinders, 400 hp and quattro in a car you can still park in the centre. It seats five and is the cheapest of the three.
+
+RS6: for the whole group: An estate with 630 hp. It takes five people and their weekend bags, which makes it a natural choice for a stag weekend.
+
+Q: Is the Audi R8 all-wheel drive?
+A: No, our R8 is rear-wheel drive. If you want quattro, take the RS3 or the RS6 Avant.
+
+Q: Can I rent the Audi R8 for a few hours?
+A: The shortest rental is 12 hours. You'll find the half-day price on the car's page.
+
+### Car Rental Prague: Sports & Luxury Cars
+URL: https://aurorarent.cz/en/car-rental-prague/
+Sports and luxury car rental in the centre of Prague. 24 cars by the day, weekend or month, self-drive or with a chauffeur.
+Cars: BMW M5 (from 9,990 CZK (≈ €409)), Mercedes-AMG C63 S E Performance (from 6,490 CZK (≈ €266)), Lamborghini Urus (from 12,990 CZK (≈ €532)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €266)), Audi RS6 Avant (from 10,990 CZK (≈ €450)), BMW X5 M Competition (from 5,590 CZK (≈ €229)), Tesla Cybertruck (from 10,990 CZK (≈ €450)), Mercedes-AMG G63 (from 9,990 CZK (≈ €409)), Audi R8 (from 7,990 CZK (≈ €327)), BMW M3 Competition (from 6,990 CZK (≈ €286)), BMW M4 Cabrio (from 5,990 CZK (≈ €245)), Mercedes-AMG C63 (from 4,990 CZK (≈ €204)), BMW M2 (from 3,990 CZK (≈ €163)), Porsche Cayman GT4 MR (from 7,990 CZK (≈ €327)), Audi RS3 (from 6,490 CZK (≈ €266)), Mercedes-AMG SL43 (from 5,590 CZK (≈ €229)), Dodge Challenger (from 3,490 CZK (≈ €143)), Mercedes CLS 400d (from 4,990 CZK (≈ €204)), Volkswagen Golf R (from 3,990 CZK (≈ €163)), Mercedes S 350d (from 5,999 CZK (≈ €246)), Mercedes-AMG A35 (from 5,990 CZK (≈ €245)), Alpine A110 GTS (from 5,517 CZK (≈ €226)), BMW X6 (from 5,990 CZK (≈ €245)), BMW X6 30d (from 5,990 CZK (≈ €245))
+
+What we have: Sports cars, convertibles, SUVs, limousines and a Tesla Cybertruck. Rent one for a birthday, a wedding, a weekend or a business trip.
+
+You pick a car, not a category: No “or similar”. Every car here has its own photos, price list and calendar, and that is the one you ask for.
+
+Where to find us: Keys are handed over at Kozí 9, Prague 1, a few minutes from Old Town Square. We also bring the car to your hotel, your flat or the airport.
+
+Q: Do you rent small or budget cars?
+A: No, we don't have small city cars. Our cheapest car is the Dodge Challenger at €143 a day, followed by the BMW M2 and Volkswagen Golf R from €163.
+
+Q: What do I need to rent a car in Prague?
+A: To be 18 or over, a valid category B driving licence and an ID card or passport. You also leave a deposit, which we refund after you return the car. If your licence was issued outside the EU, mention it in your enquiry.
+
+Q: Can I rent a car with a driver in Prague?
+A: Yes, we can send a chauffeur with any car. We agree on the price by phone, based on time and route.
+
+Q: How quickly can I get the car?
+A: We usually confirm a free car within 30 minutes, and you can often have the keys the same day. For weekends in season, write to us earlier.
+
+Q: Do I pay online?
+A: No. You pay when you pick up the car: by card, in cash, by bank transfer or in crypto.
 
 ## Cars for occasions
 ### Wedding Car Hire in Prague with Chauffeur
@@ -720,6 +859,18 @@ The cheapest way to a V8 Both cars have a V8 and cost no more than €204 a day.
 Choose the Dodge Challenger: You want style and sound for the lowest price in the fleet. The Challenger costs from €143 and looks straight out of a film.
 Choose the Mercedes-AMG C63: You want more power and five seats. The C63 has 476 hp and is a good deal quicker.
 Verdict: For a bachelor party and photos, the Challenger. For driving, the C63.
+
+## Chauffeur car hire in Prague
+URL: https://aurorarent.cz/en/chauffeur-car-hire-prague/
+A chauffeur can come with any car. The price depends on the time and route and is confirmed in advance; weddings have fixed starting prices (see the terms above).
+
+## Website in other languages
+- [Deutsch](https://aurorarent.cz/de/)
+- [Polski](https://aurorarent.cz/pl/)
+- [Slovenčina](https://aurorarent.cz/sk/)
+- [Italiano](https://aurorarent.cz/it/)
+- [Français](https://aurorarent.cz/fr/)
+- [Español](https://aurorarent.cz/es/)
 
 ## Blog
 ### Best driving routes from Prague: 4 day trips for a sports car
