@@ -1,6 +1,6 @@
 # Aurora Rent: kompletní informace
 
-> Aurora Rent je půjčovna sportovních a luxusních aut v Praze. Půjčuje 24 aut (Audi R8, Lamborghini Urus, Mercedes-AMG G63, BMW M5, Porsche Cayman GT4 a další) na den, víkend i měsíc, bez řidiče nebo s řidičem. Nejčastěji na svatby, narozeniny, maturitní plesy, focení a natáčení, firemní akce a rozlučky. Ceny od 3 490 Kč do 12 990 Kč za den.
+> Aurora Rent je půjčovna sportovních a luxusních aut v Praze. Půjčuje 23 aut (Audi R8, Lamborghini Urus, Mercedes-AMG G63, BMW M5, Porsche Cayman GT4 a další) na den, víkend i měsíc, bez řidiče nebo s řidičem. Nejčastěji na svatby, narozeniny, maturitní plesy, focení a natáčení, firemní akce a rozlučky. Ceny od 3 490 Kč do 12 990 Kč za den.
 
 Ceny jsou v Kč za den včetně havarijního pojištění. Stav ke dni sestavení webu, aktuální dostupnost potvrdí obchodník.
 
@@ -19,7 +19,7 @@ Ceny jsou v Kč za den včetně havarijního pojištění. Stav ke dni sestaven�
 - Délka pronájmu: od 12 hodin do měsíce, čím delší pronájem, tím nižší cena za den
 - Kauce: obvykle 35 000 Kč, Urus a G63 mají 100 000 Kč; vrací se po vrácení auta, u svatby s řidičem se neplatí
 - Pojištění: havarijní pojištění u každého auta, spoluúčast 10 % (nejméně 10 000 Kč)
-- Kilometry v ceně: podle auta 50 až 130 km na den, kilometr navíc 30 až 95 Kč
+- Kilometry v ceně: podle auta 100 až 130 km na den, kilometr navíc 30 až 95 Kč
 - Přistavení: po Praze 1 000 Kč, mimo Prahu navíc 30 až 95 Kč za kilometr podle auta
 - Platba: při převzetí hotově, kartou, převodem nebo kryptoměnou; na webu se nic neplatí
 - Rezervace: nezávazná poptávka na webu, obchodník zavolá obvykle do 30 minut a potvrdí termín
@@ -36,7 +36,7 @@ URL: https://aurorarent.cz/auta/bmw-m5/
 - Rok: 2025
 - Výkon: 727 koní, 0–100 km/h za 3,5 s
 - 5 míst, převodovka automat, palivo hybrid
-- Cena: od 9 990 Kč za den, 12 hodin 0 Kč, víkend 19 980 Kč
+- Cena: od 9 990 Kč za den, půjčujeme nejméně na celý den, víkend 19 980 Kč
 - Cena za den podle délky: 1–3 dny 9 990 Kč, 4–10 dní 9 790 Kč, 11–21 dní 9 490 Kč, 22–30 dní 8 492 Kč, 31 a více dní 7 992 Kč
 - Kauce: 35 000 Kč
 - V ceně 100 km na den, kilometr navíc 62 Kč
@@ -386,23 +386,6 @@ A35 má přeplňovaný čtyřválec s 306 koňmi a pohon všech kol 4MATIC. Sedm
 
 Pronájem Mercedes-AMG A35 v Praze dává smysl na narozeniny pro někoho, kdo chce poprvé zkusit AMG a nechce se celý den bát o každý obrubník. Na rozlučku pojme pět lidí a v centru zaparkuješ i tam, kde by velké auto kroužilo půl hodiny.
 
-### Alpine A110 GTS
-URL: https://aurorarent.cz/auta/alpine-a110-gts/
-- Typ: Sportovní, lehká francouzská střela
-- Jiné názvy: Alpine A110, A110 GTS
-- Rok: 2024
-- Výkon: 300 koní, 0–100 km/h za 4,2 s
-- 2 místa, převodovka automat, palivo benzín
-- Cena: od 5 517 Kč za den (akční, běžně 6 490 Kč), 12 hodin 5 262 Kč, víkend 11 034 Kč
-- Cena za den podle délky: 1–3 dny 5 517 Kč, 4–10 dní 5 241 Kč, 11–21 dní 4 965 Kč, 22–30 dní 4 689 Kč, 31 a více dní 4 413 Kč
-- Kauce: 35 000 Kč
-- V ceně 50 km na den, kilometr navíc 34 Kč
-- Hodí se na: focení, narozeniny
-
-Alpine A110 GTS pohání přeplňovaný čtyřválec 1,8 litru se 300 koňmi, řadí sedmistupňová dvouspojka. Na stovku je za 4,2 sekundy, ale čísla tu nejsou to hlavní. Auto je tak lehké, že reaguje na každý malý pohyb volantu, a z klikaté silnice za Prahou vystoupíš s úsměvem, který ti vydrží do večera.
-
-Pronájem Alpine A110 GTS v Praze doporučujeme na narozeniny pro člověka, který chce jízdu prožít sám za volantem. Na focení zase funguje nízká francouzská silueta: vypadá jinak než všechno ostatní na parkovišti, takže fotky nebudou jako od sousedů.
-
 ### BMW X6
 URL: https://aurorarent.cz/auta/bmw-x6/
 - Typ: SUV, suv kupé ve smaragdové
@@ -441,11 +424,11 @@ BMW X6 30d k pronájmu je dobrá volba, když jedete na firemní akci nebo svatb
 ### Pronájem sportovních aut v Praze
 URL: https://aurorarent.cz/pronajem-sportovnich-aut/
 Od Dodge Challengeru po BMW M5 se 727 koňmi. Dvoumístná Audi R8 a Porsche GT4, sedany AMG pro čtyři i kombík RS6. Na den, víkend i na měsíc.
-Auta: BMW M5 (od 9 990 Kč), Mercedes-AMG C63 S E Performance (od 6 490 Kč), Mercedes-AMG GT 63 S (od 6 490 Kč), Audi RS6 Avant (od 10 990 Kč), Audi R8 (od 7 990 Kč), BMW M3 Competition (od 6 990 Kč), Mercedes-AMG C63 (od 4 990 Kč), BMW M2 (od 3 990 Kč), Porsche Cayman GT4 MR (od 7 990 Kč), Audi RS3 (od 6 490 Kč), Dodge Challenger (od 3 490 Kč), Volkswagen Golf R (od 3 990 Kč), Mercedes-AMG A35 (od 5 990 Kč), Alpine A110 GTS (od 5 517 Kč)
+Auta: BMW M5 (od 9 990 Kč), Mercedes-AMG C63 S E Performance (od 6 490 Kč), Mercedes-AMG GT 63 S (od 6 490 Kč), Audi RS6 Avant (od 10 990 Kč), Audi R8 (od 7 990 Kč), BMW M3 Competition (od 6 990 Kč), Mercedes-AMG C63 (od 4 990 Kč), BMW M2 (od 3 990 Kč), Porsche Cayman GT4 MR (od 7 990 Kč), Audi RS3 (od 6 490 Kč), Dodge Challenger (od 3 490 Kč), Volkswagen Golf R (od 3 990 Kč), Mercedes-AMG A35 (od 5 990 Kč)
 
-Dvě místa, nebo pět: Audi R8, Porsche Cayman GT4 MR a Alpine A110 GTS mají dvě sedadla, jsou to auta pro řidiče. Když jedete ve čtyřech nebo v pěti, ber BMW M3, M5, Mercedes-AMG C63 nebo GT 63 S.
+Dvě místa, nebo pět: Audi R8 a Porsche Cayman GT4 MR mají dvě sedadla, jsou to auta pro řidiče. Když jedete ve čtyřech nebo v pěti, ber BMW M3, M5, Mercedes-AMG C63 nebo GT 63 S.
 
-Kolik koní stačí: Nejslabší je Alpine s 300 koňmi, jenže váží tak málo, že to nevadí. Nejsilnější je BMW M5 se 727 koňmi. Na focení a svatbu rozhoduje spíš barva a tvar než výkon.
+Kolik koní stačí: Na první jízdu stačí Mercedes-AMG A35 s 306 koňmi nebo Golf R s 333, oba mají pohon všech kol. Nejsilnější je BMW M5 se 727 koňmi. Na focení a svatbu rozhoduje spíš barva a tvar než výkon.
 
 Hlasité, nebo tiché: Kdo chce zvuk, bere V8 v Challengeru nebo C63, případně V10 v Audi R8. Na klidné svezení po městě stačí Golf R nebo A35.
 
@@ -675,8 +658,8 @@ Odpověď: RS6 Avant. Má pět míst, velký kufr a po dálnici jede v klidu.
 
 ### Autopůjčovna Praha
 URL: https://aurorarent.cz/autopujcovna-praha/
-Půjčovna sportovních a luxusních aut v centru Prahy. 24 aut na den, víkend i měsíc, s řidičem i bez.
-Auta: BMW M5 (od 9 990 Kč), Mercedes-AMG C63 S E Performance (od 6 490 Kč), Lamborghini Urus (od 12 990 Kč), Mercedes-AMG GT 63 S (od 6 490 Kč), Audi RS6 Avant (od 10 990 Kč), BMW X5 M Competition (od 5 590 Kč), Tesla Cybertruck (od 10 990 Kč), Mercedes-AMG G63 (od 9 990 Kč), Audi R8 (od 7 990 Kč), BMW M3 Competition (od 6 990 Kč), BMW M4 Cabrio (od 5 990 Kč), Mercedes-AMG C63 (od 4 990 Kč), BMW M2 (od 3 990 Kč), Porsche Cayman GT4 MR (od 7 990 Kč), Audi RS3 (od 6 490 Kč), Mercedes-AMG SL43 (od 5 590 Kč), Dodge Challenger (od 3 490 Kč), Mercedes CLS 400d (od 4 990 Kč), Volkswagen Golf R (od 3 990 Kč), Mercedes S 350d (od 5 999 Kč), Mercedes-AMG A35 (od 5 990 Kč), Alpine A110 GTS (od 5 517 Kč), BMW X6 (od 5 990 Kč), BMW X6 30d (od 5 990 Kč)
+Půjčovna sportovních a luxusních aut v centru Prahy. 23 aut na den, víkend i měsíc, s řidičem i bez.
+Auta: BMW M5 (od 9 990 Kč), Mercedes-AMG C63 S E Performance (od 6 490 Kč), Lamborghini Urus (od 12 990 Kč), Mercedes-AMG GT 63 S (od 6 490 Kč), Audi RS6 Avant (od 10 990 Kč), BMW X5 M Competition (od 5 590 Kč), Tesla Cybertruck (od 10 990 Kč), Mercedes-AMG G63 (od 9 990 Kč), Audi R8 (od 7 990 Kč), BMW M3 Competition (od 6 990 Kč), BMW M4 Cabrio (od 5 990 Kč), Mercedes-AMG C63 (od 4 990 Kč), BMW M2 (od 3 990 Kč), Porsche Cayman GT4 MR (od 7 990 Kč), Audi RS3 (od 6 490 Kč), Mercedes-AMG SL43 (od 5 590 Kč), Dodge Challenger (od 3 490 Kč), Mercedes CLS 400d (od 4 990 Kč), Volkswagen Golf R (od 3 990 Kč), Mercedes S 350d (od 5 999 Kč), Mercedes-AMG A35 (od 5 990 Kč), BMW X6 (od 5 990 Kč), BMW X6 30d (od 5 990 Kč)
 
 Co u nás najdeš: Sporťáky, kabriolety, SUV, limuzíny a jednu Teslu Cybertruck. Půjčíš si je na oslavu, svatbu, víkend i služební cestu.
 
@@ -768,7 +751,7 @@ Odpověď: Podle auta čtyři až pět. Nejvíc místa má G63, M5 a GT 63 S.
 URL: https://aurorarent.cz/akce/auto-na-foceni-a-klip/
 Půjč si sportovní auto na focení, videoklip nebo kampaň. Cybertruck, žlutá SL43, zelená M4, R8. Přistavíme na lokaci po Praze i mimo.
 
-Barvy, které fungují na kameru: Limetkově zelená M4 Cabrio, žlutá SL43 a Porsche GT4, červená R8 a M2, modrá Alpine a M5. Na tmavé a minimalistické záběry nerezový Cybertruck nebo černý GT 63 S.
+Barvy, které fungují na kameru: Limetkově zelená M4 Cabrio, žlutá SL43 a Porsche GT4, červená R8 a M2, modrá M5. Na tmavé a minimalistické záběry nerezový Cybertruck nebo černý GT 63 S.
 
 Na lokaci: Auto přistavíme kamkoli, po Praze za 1 000 Kč, mimo Prahu navíc 30 až 95 Kč za kilometr podle auta. Když se na place nemá jezdit, přijede s řidičem, který ho postaví přesně podle kameramana.
 
@@ -807,7 +790,7 @@ Na víkend: Víkendová cena se počítá jako dva dny. Auto přistavíme v pát
 Kdo řídí: Řídit smí každý od 18 let s řidičákem, kdo je uvedený ve smlouvě. Kdo pije, neřídí. Na večer si klidně objednejte řidiče.
 
 Otázka: Kolik kilometrů je v ceně?
-Odpověď: Podle auta 50 až 130 km za den. Kilometry navíc platíš podle ceníku auta.
+Odpověď: Podle auta 100 až 130 km za den. Kilometry navíc platíš podle ceníku auta.
 
 Otázka: Jak vysoká je kauce?
 Odpověď: Obvykle 35 000 Kč, Urus a G63 mají 100 000 Kč. Vracíme ji po vrácení auta.
@@ -899,7 +882,7 @@ Otázka: Jaká je nejhezčí trasa na projížďku sportovním autem kousek od P
 Odpověď: Na jeden den nejvíc nabídne okruh Křivoklátskem: z Prahy do Berouna, údolím Berounky přes Nižbor k hradu Křivoklát a lesy přes Lány zpátky. Má asi 120 km a za volantem strávíš přes dvě hodiny.
 
 Otázka: Vejde se celodenní výlet do kilometrů v ceně?
-Odpověď: Okruh kolem Vltavy přes Štěchovice a Slapy (asi 90 km) se vejde u všech aut kromě Alpine A110. Křivoklátsko a Kokořínsko mají 120 až 125 km, takže se celé vejdou u aut se 130 km na den, u ostatních doplatíš pár desítek kilometrů. Český ráj (asi 200 km) se vyplatí jako víkend.
+Odpověď: Okruh kolem Vltavy přes Štěchovice a Slapy (asi 90 km) se vejde u všech aut. Křivoklátsko a Kokořínsko mají 120 až 125 km, takže se celé vejdou u aut se 130 km na den, u ostatních doplatíš pár desítek kilometrů. Český ráj (asi 200 km) se vyplatí jako víkend.
 
 Otázka: Kolik stojí kilometry navíc?
 Odpověď: Podle auta 30 Kč až 95 Kč za kilometr. Na okruhu Křivoklátskem to u BMW M4 Cabrio dělá 1 000 Kč, kilometry si můžeš přikoupit předem ve formuláři poptávky.
@@ -968,7 +951,7 @@ Otázka: Je auto pojištěné?
 Odpověď: Ano, každé auto má havarijní pojištění se spoluúčastí 10 %, nejméně 10 000 Kč.
 
 Otázka: Kolik kilometrů je v ceně?
-Odpověď: Podle auta 50 až 130 km na den. Kilometr navíc stojí podle auta 30 až 95 Kč, přesnou cenu najdeš u každého auta.
+Odpověď: Podle auta 100 až 130 km na den. Kilometr navíc stojí podle auta 30 až 95 Kč, přesnou cenu najdeš u každého auta.
 
 Otázka: Na jak dlouho si můžu auto půjčit?
 Odpověď: Od 12 hodin do měsíce. Čím déle, tím nižší cena za den.

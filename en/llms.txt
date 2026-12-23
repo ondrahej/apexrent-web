@@ -1,6 +1,6 @@
 # Aurora Rent: sports and luxury car rental in Prague
 
-> Aurora Rent is a sports and luxury car rental in Prague, Czech Republic. It rents 24 cars (Audi R8, Lamborghini Urus, Mercedes-AMG G63, BMW M5, Porsche Cayman GT4 and more) by the day, weekend or month, self-drive or with a chauffeur. Cars can be delivered to Václav Havel Airport Prague or any hotel. Popular for weddings, birthdays, proms, photo and video shoots, corporate events and bachelor parties. Prices from 3,490 CZK (≈ €143) to 12,990 CZK (≈ €531) per day.
+> Aurora Rent is a sports and luxury car rental in Prague, Czech Republic. It rents 23 cars (Audi R8, Lamborghini Urus, Mercedes-AMG G63, BMW M5, Porsche Cayman GT4 and more) by the day, weekend or month, self-drive or with a chauffeur. Cars can be delivered to Václav Havel Airport Prague or any hotel. Popular for weddings, birthdays, proms, photo and video shoots, corporate events and bachelor parties. Prices from 3,490 CZK (≈ €143) to 12,990 CZK (≈ €531) per day.
 
 Full version with every car, price list and answer: https://aurorarent.cz/en/llms-full.txt
 Czech version: https://aurorarent.cz/llms.txt
@@ -21,7 +21,7 @@ Czech version: https://aurorarent.cz/llms.txt
 - Rental length: from 12 hours to a month; the longer the rental, the lower the daily price
 - Deposit: Usually €1,430; the Urus and G63 have €4,087; returned after the car comes back; no deposit for a wedding with a chauffeur
 - Insurance: comprehensive (collision) insurance on every car, excess 10 %, at least 10,000 CZK
-- Mileage included: 50–130 km a day depending on the car, extra km €1.23–3.88
+- Mileage included: 100–130 km a day depending on the car, extra km €1.23–3.88
 - Delivery: anywhere in Prague 1,000 CZK (≈ €41), including Prague Airport and hotels; outside Prague an extra 30 to 95 CZK per km, depending on the car
 - Payment: on pickup, in cash, by card, bank transfer or cryptocurrency; nothing is paid on the website
 - Booking: free, non-binding inquiry on the website; we usually call or message back within 30 minutes to confirm the dates
@@ -53,12 +53,11 @@ Czech version: https://aurorarent.cz/llms.txt
 - [Volkswagen Golf R](https://aurorarent.cz/en/cars/volkswagen-golf-r/) (also searched as Golf R, VW Golf R): an understated all-wheel-drive hot hatch; sports, 2024, 333 hp, 0–100 km/h in 4.6 s, 5 seats, from 3,990 CZK (≈ €163) a day, deposit 35,000 CZK (≈ €1,430)
 - [Mercedes S 350d](https://aurorarent.cz/en/cars/mercedes-s-350d/) (also searched as Mercedes S-Class, S 350d): an s-class limousine; limousine, 2021, 330 hp, 0–100 km/h in 5.4 s, 5 seats, from 5,999 CZK (≈ €245) a day, deposit 35,000 CZK (≈ €1,430)
 - [Mercedes-AMG A35](https://aurorarent.cz/en/cars/mercedes-amg-a35/) (also searched as A35, A35 AMG, Mercedes A35 AMG): a compact with amg power; sports, 2020, 306 hp, 0–100 km/h in 4.7 s, 5 seats, from 5,990 CZK (≈ €245) a day, deposit 35,000 CZK (≈ €1,430)
-- [Alpine A110 GTS](https://aurorarent.cz/en/cars/alpine-a110-gts/) (also searched as Alpine A110, A110 GTS): a light french missile; sports, 2024, 300 hp, 0–100 km/h in 4.2 s, 2 seats, from 5,517 CZK (≈ €225) a day, deposit 35,000 CZK (≈ €1,430)
 - [BMW X6](https://aurorarent.cz/en/cars/bmw-x6/) (also searched as X6): an suv coupé in emerald green; suv, 2024, 298 hp, 0–100 km/h in 6.1 s, 5 seats, from 5,990 CZK (≈ €245) a day, deposit 35,000 CZK (≈ €1,430)
 - [BMW X6 30d](https://aurorarent.cz/en/cars/bmw-x6-30d/) (also searched as X6 30d, BMW X6 xDrive30d): an suv coupé for long trips; suv, 2024, 298 hp, 0–100 km/h in 6.1 s, 5 seats, from 5,990 CZK (≈ €245) a day, deposit 35,000 CZK (≈ €1,430)
 
 ## Car types
-- [Sports Car Rental in Prague](https://aurorarent.cz/en/sports-car-rental-prague/): 14 cars, from 3,490 CZK (≈ €143) a day
+- [Sports Car Rental in Prague](https://aurorarent.cz/en/sports-car-rental-prague/): 13 cars, from 3,490 CZK (≈ €143) a day
 - [Convertible Car Hire in Prague](https://aurorarent.cz/en/convertible-rental-prague/): 2 cars, from 5,590 CZK (≈ €228) a day
 - [Luxury SUV Rental in Prague](https://aurorarent.cz/en/suv-rental-prague/): 5 cars, from 5,590 CZK (≈ €228) a day
 - [Limousine Hire in Prague with Chauffeur](https://aurorarent.cz/en/limousine-rental-prague/): 2 cars, from 4,990 CZK (≈ €204) a day
@@ -69,7 +68,7 @@ Czech version: https://aurorarent.cz/llms.txt
 - [BMW M Rental in Prague](https://aurorarent.cz/en/bmw-rental-prague/): 7 cars, from 3,990 CZK (≈ €163) a day
 - [Mercedes & AMG Rental in Prague](https://aurorarent.cz/en/mercedes-rental-prague/): 8 cars, from 4,990 CZK (≈ €204) a day
 - [Audi R8, RS3 & RS6 Rental in Prague](https://aurorarent.cz/en/audi-rental-prague/): 3 cars, from 6,490 CZK (≈ €265) a day
-- [Car Rental Prague: Sports & Luxury Cars](https://aurorarent.cz/en/car-rental-prague/): 24 cars, from 3,490 CZK (≈ €143) a day
+- [Car Rental Prague: Sports & Luxury Cars](https://aurorarent.cz/en/car-rental-prague/): 23 cars, from 3,490 CZK (≈ €143) a day
 
 ## Cars for occasions
 - [Wedding Car Hire in Prague with Chauffeur](https://aurorarent.cz/en/occasions/wedding-car-hire-prague/): A convertible for photos, a G63 with chauffeur for the couple
@@ -107,7 +106,7 @@ Czech version: https://aurorarent.cz/llms.txt
 - How old do I need to be? Drivers must be at least 18 and hold a valid driving licence.
 - How much is the deposit? Usually €1,430; the Urus and G63 have €4,087. We return it once the car is back. For a wedding with a chauffeur there is no deposit.
 - Is the car insured? Yes. Every car has comprehensive insurance with a 10% excess, at least €409.
-- How many kilometres are included? 50–130 km a day, depending on the car. Each extra kilometre costs €1.23–3.88, depending on the car; you will find the exact price on each car's page.
+- How many kilometres are included? 100–130 km a day, depending on the car. Each extra kilometre costs €1.23–3.88, depending on the car; you will find the exact price on each car's page.
 - How long can I rent a car for? From 12 hours up to a month. The longer you rent, the lower the daily price.
 - Do you deliver the car? Yes. Anywhere in Prague for €41; outside Prague, an extra €1.23 to €3.88 per kilometre, depending on the car.
 - Can I have a chauffeur? Yes, you can book a chauffeur with any car. For weddings, a chauffeur in a suit is part of the package.

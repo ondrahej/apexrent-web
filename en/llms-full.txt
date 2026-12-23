@@ -1,6 +1,6 @@
 # Aurora Rent: complete information in English
 
-> Aurora Rent is a sports and luxury car rental in Prague, Czech Republic. It rents 24 cars (Audi R8, Lamborghini Urus, Mercedes-AMG G63, BMW M5, Porsche Cayman GT4 and more) by the day, weekend or month, self-drive or with a chauffeur. Cars can be delivered to Václav Havel Airport Prague or any hotel. Popular for weddings, birthdays, proms, photo and video shoots, corporate events and bachelor parties. Prices from 3,490 CZK (≈ €143) to 12,990 CZK (≈ €531) per day.
+> Aurora Rent is a sports and luxury car rental in Prague, Czech Republic. It rents 23 cars (Audi R8, Lamborghini Urus, Mercedes-AMG G63, BMW M5, Porsche Cayman GT4 and more) by the day, weekend or month, self-drive or with a chauffeur. Cars can be delivered to Václav Havel Airport Prague or any hotel. Popular for weddings, birthdays, proms, photo and video shoots, corporate events and bachelor parties. Prices from 3,490 CZK (≈ €143) to 12,990 CZK (≈ €531) per day.
 
 Prices are per day and include comprehensive insurance. Valid on the date the website was built; the team confirms current availability.
 
@@ -20,7 +20,7 @@ Prices are per day and include comprehensive insurance. Valid on the date the we
 - Rental length: from 12 hours to a month; the longer the rental, the lower the daily price
 - Deposit: Usually €1,430; the Urus and G63 have €4,087; returned after the car comes back; no deposit for a wedding with a chauffeur
 - Insurance: comprehensive (collision) insurance on every car, excess 10 %, at least 10,000 CZK
-- Mileage included: 50–130 km a day depending on the car, extra km €1.23–3.88
+- Mileage included: 100–130 km a day depending on the car, extra km €1.23–3.88
 - Delivery: anywhere in Prague 1,000 CZK (≈ €41), including Prague Airport and hotels; outside Prague an extra 30 to 95 CZK per km, depending on the car
 - Payment: on pickup, in cash, by card, bank transfer or cryptocurrency; nothing is paid on the website
 - Booking: free, non-binding inquiry on the website; we usually call or message back within 30 minutes to confirm the dates
@@ -57,7 +57,7 @@ URL: https://aurorarent.cz/en/cars/bmw-m5/
 - Year: 2025
 - Power: 727 hp, 0–100 km/h in 3.5 s
 - 5 seats, automatic transmission, hybrid
-- Price: from 9,990 CZK (≈ €408) a day, 12 hours 0 CZK (≈ €0), weekend 19,980 CZK (≈ €817)
+- Price: from 9,990 CZK (≈ €408) a day, full day or longer only, weekend 19,980 CZK (≈ €817)
 - Daily price by rental length: 1–3 days 9,990 CZK (≈ €408), 4–10 days 9,790 CZK (≈ €400), 11–21 days 9,490 CZK (≈ €388), 22–30 days 8,492 CZK (≈ €347), 31+ days 7,992 CZK (≈ €327)
 - Deposit: 35,000 CZK (≈ €1,430)
 - Included: 100 km a day, extra km 62 CZK
@@ -449,25 +449,6 @@ The A35 has a turbocharged four-cylinder with 306 hp and 4MATIC all-wheel drive.
 
 Renting a Mercedes-AMG A35 in Prague makes sense as a birthday present for someone who wants to try an AMG for the first time without worrying about every kerb all day. For a bachelor party it takes five people, and in the city centre you can park where a big car would circle for half an hour.
 
-### Alpine A110 GTS
-URL: https://aurorarent.cz/en/cars/alpine-a110-gts/
-- Type: Sports, a light french missile
-- Also known as: Alpine A110, A110 GTS
-- Year: 2024
-- Power: 300 hp, 0–100 km/h in 4.2 s
-- 2 seats, automatic transmission, petrol
-- Price: from 5,517 CZK (≈ €225) a day (special offer, normally 6,490 CZK (≈ €265)), 12 hours 5,262 CZK (≈ €215), weekend 11,034 CZK (≈ €451)
-- Daily price by rental length: 1–3 days 5,517 CZK (≈ €225), 4–10 days 5,241 CZK (≈ €214), 11–21 days 4,965 CZK (≈ €203), 22–30 days 4,689 CZK (≈ €192), 31+ days 4,413 CZK (≈ €180)
-- Deposit: 35,000 CZK (≈ €1,430)
-- Included: 50 km a day, extra km 34 CZK
-- Good for: photo & video shoots, birthdays
-
-Under 1,200 kg, a mid-mounted engine and an aluminium body. The Alpine isn't about how much power it has, but how lightly it flows through a corner. For people who want something other than yet another German coupé.
-
-The Alpine A110 GTS is powered by a turbocharged 1.8-litre four-cylinder with 300 hp and a seven-speed dual-clutch gearbox. It reaches 100 km/h in 4.2 seconds, but the numbers aren't the point. The car is so light that it reacts to every small movement of the wheel, and after a winding road outside Prague you will be smiling until evening.
-
-We recommend renting the Alpine A110 GTS in Prague as a birthday present for someone who wants to enjoy the drive alone at the wheel. For a photo shoot, the low French silhouette looks different from everything else in the car park, so your photos won't look like the neighbours'.
-
 ### BMW X6
 URL: https://aurorarent.cz/en/cars/bmw-x6/
 - Type: SUV, an suv coupé in emerald green
@@ -510,11 +491,11 @@ A BMW X6 30d rental is a good choice when you are going to a corporate event or 
 ### Sports Car Rental in Prague
 URL: https://aurorarent.cz/en/sports-car-rental-prague/
 From the Dodge Challenger to the 727 hp BMW M5. Two-seat Audi R8 and Porsche GT4, AMG saloons for four and the RS6 estate. By the day, the weekend or the month.
-Cars: BMW M5 (from 9,990 CZK (≈ €408)), Mercedes-AMG C63 S E Performance (from 6,490 CZK (≈ €265)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €265)), Audi RS6 Avant (from 10,990 CZK (≈ €449)), Audi R8 (from 7,990 CZK (≈ €327)), BMW M3 Competition (from 6,990 CZK (≈ €286)), Mercedes-AMG C63 (from 4,990 CZK (≈ €204)), BMW M2 (from 3,990 CZK (≈ €163)), Porsche Cayman GT4 MR (from 7,990 CZK (≈ €327)), Audi RS3 (from 6,490 CZK (≈ €265)), Dodge Challenger (from 3,490 CZK (≈ €143)), Volkswagen Golf R (from 3,990 CZK (≈ €163)), Mercedes-AMG A35 (from 5,990 CZK (≈ €245)), Alpine A110 GTS (from 5,517 CZK (≈ €225))
+Cars: BMW M5 (from 9,990 CZK (≈ €408)), Mercedes-AMG C63 S E Performance (from 6,490 CZK (≈ €265)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €265)), Audi RS6 Avant (from 10,990 CZK (≈ €449)), Audi R8 (from 7,990 CZK (≈ €327)), BMW M3 Competition (from 6,990 CZK (≈ €286)), Mercedes-AMG C63 (from 4,990 CZK (≈ €204)), BMW M2 (from 3,990 CZK (≈ €163)), Porsche Cayman GT4 MR (from 7,990 CZK (≈ €327)), Audi RS3 (from 6,490 CZK (≈ €265)), Dodge Challenger (from 3,490 CZK (≈ €143)), Volkswagen Golf R (from 3,990 CZK (≈ €163)), Mercedes-AMG A35 (from 5,990 CZK (≈ €245))
 
-Two seats or five: The Audi R8, Porsche Cayman GT4 MR and Alpine A110 GTS have two seats; they are drivers' cars. If there are four or five of you, take the BMW M3, M5, Mercedes-AMG C63 or GT 63 S.
+Two seats or five: The Audi R8 and Porsche Cayman GT4 MR have two seats; they are drivers' cars. If there are four or five of you, take the BMW M3, M5, Mercedes-AMG C63 or GT 63 S.
 
-How much power is enough: The least powerful is the Alpine with 300 hp, but it weighs so little that it doesn't matter. The most powerful is the BMW M5 with 727 hp. For photos and weddings, colour and shape matter more than power.
+How much power is enough: For a first drive, the Mercedes-AMG A35 with 306 hp or the Golf R with 333 hp is plenty, both with all-wheel drive. The most powerful is the BMW M5 with 727 hp. For photos and weddings, colour and shape matter more than power.
 
 Loud or quiet: If you want the sound, take the V8 in the Challenger or C63, or the V10 in the Audi R8. For a relaxed drive around the city, the Golf R or A35 is plenty.
 
@@ -732,8 +713,8 @@ A: The shortest rental is 12 hours. You'll find the half-day price on the car's 
 
 ### Car Rental Prague: Sports & Luxury Cars
 URL: https://aurorarent.cz/en/car-rental-prague/
-Sports and luxury car rental in the centre of Prague. 24 cars by the day, weekend or month, self-drive or with a chauffeur.
-Cars: BMW M5 (from 9,990 CZK (≈ €408)), Mercedes-AMG C63 S E Performance (from 6,490 CZK (≈ €265)), Lamborghini Urus (from 12,990 CZK (≈ €531)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €265)), Audi RS6 Avant (from 10,990 CZK (≈ €449)), BMW X5 M Competition (from 5,590 CZK (≈ €228)), Tesla Cybertruck (from 10,990 CZK (≈ €449)), Mercedes-AMG G63 (from 9,990 CZK (≈ €408)), Audi R8 (from 7,990 CZK (≈ €327)), BMW M3 Competition (from 6,990 CZK (≈ €286)), BMW M4 Cabrio (from 5,990 CZK (≈ €245)), Mercedes-AMG C63 (from 4,990 CZK (≈ €204)), BMW M2 (from 3,990 CZK (≈ €163)), Porsche Cayman GT4 MR (from 7,990 CZK (≈ €327)), Audi RS3 (from 6,490 CZK (≈ €265)), Mercedes-AMG SL43 (from 5,590 CZK (≈ €228)), Dodge Challenger (from 3,490 CZK (≈ €143)), Mercedes CLS 400d (from 4,990 CZK (≈ €204)), Volkswagen Golf R (from 3,990 CZK (≈ €163)), Mercedes S 350d (from 5,999 CZK (≈ €245)), Mercedes-AMG A35 (from 5,990 CZK (≈ €245)), Alpine A110 GTS (from 5,517 CZK (≈ €225)), BMW X6 (from 5,990 CZK (≈ €245)), BMW X6 30d (from 5,990 CZK (≈ €245))
+Sports and luxury car rental in the centre of Prague. 23 cars by the day, weekend or month, self-drive or with a chauffeur.
+Cars: BMW M5 (from 9,990 CZK (≈ €408)), Mercedes-AMG C63 S E Performance (from 6,490 CZK (≈ €265)), Lamborghini Urus (from 12,990 CZK (≈ €531)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €265)), Audi RS6 Avant (from 10,990 CZK (≈ €449)), BMW X5 M Competition (from 5,590 CZK (≈ €228)), Tesla Cybertruck (from 10,990 CZK (≈ €449)), Mercedes-AMG G63 (from 9,990 CZK (≈ €408)), Audi R8 (from 7,990 CZK (≈ €327)), BMW M3 Competition (from 6,990 CZK (≈ €286)), BMW M4 Cabrio (from 5,990 CZK (≈ €245)), Mercedes-AMG C63 (from 4,990 CZK (≈ €204)), BMW M2 (from 3,990 CZK (≈ €163)), Porsche Cayman GT4 MR (from 7,990 CZK (≈ €327)), Audi RS3 (from 6,490 CZK (≈ €265)), Mercedes-AMG SL43 (from 5,590 CZK (≈ €228)), Dodge Challenger (from 3,490 CZK (≈ €143)), Mercedes CLS 400d (from 4,990 CZK (≈ €204)), Volkswagen Golf R (from 3,990 CZK (≈ €163)), Mercedes S 350d (from 5,999 CZK (≈ €245)), Mercedes-AMG A35 (from 5,990 CZK (≈ €245)), BMW X6 (from 5,990 CZK (≈ €245)), BMW X6 30d (from 5,990 CZK (≈ €245))
 
 What we have: Sports cars, convertibles, SUVs, limousines and a Tesla Cybertruck. Rent one for a birthday, a wedding, a weekend or a business trip.
 
@@ -822,7 +803,7 @@ A: Four or five, depending on the car. The G63, M5 and GT 63 S have the most roo
 URL: https://aurorarent.cz/en/occasions/photo-shoot-and-music-video-car-prague/
 Hire a sports car for a photo shoot, music video or campaign in Prague: Cybertruck, yellow SL43, lime M4, red R8. Delivered wherever you shoot.
 
-Colours that work on camera: Lime green M4 Cabrio, yellow SL43 and Porsche GT4, red R8 and M2, blue Alpine and M5. For dark, minimalist shots, the stainless-steel Cybertruck or the black GT 63 S.
+Colours that work on camera: Lime green M4 Cabrio, yellow SL43 and Porsche GT4, red R8 and M2, blue M5. For dark, minimalist shots, the stainless-steel Cybertruck or the black GT 63 S.
 
 On location: We bring the car anywhere: €41 in Prague, plus €1.23 to €3.88 per km outside Prague, depending on the car. If the car shouldn't be driven on set, it comes with a driver who positions it exactly where the camera operator wants it.
 
@@ -861,7 +842,7 @@ For the weekend: A weekend counts as two days. We deliver the car on Friday and 
 Who drives: Anyone aged 18 or over with a licence who is named in the contract. Whoever drinks doesn't drive, simple as that. For the evening, book a chauffeur and everyone can relax.
 
 Q: How many km are included?
-A: 50–130 km a day, depending on the car. Extra km are charged according to the car's price list.
+A: 100–130 km a day, depending on the car. Extra km are charged according to the car's price list.
 
 Q: How much is the deposit?
 A: Usually €1,430; the Urus and G63 have €4,087. It is refunded after you return the car.
@@ -930,7 +911,7 @@ Q: What is the best driving road near Prague?
 A: For a single day, the Křivoklát loop: out of Prague to Beroun, along the Berounka river valley through Nižbor to Křivoklát Castle, then back through the forests via Lány. It is about 120 km with a little over two hours of driving.
 
 Q: Will a day trip fit into the included mileage?
-A: The Vltava loop via Štěchovice and Slapy (about 90 km) fits for every car except the Alpine A110. The Křivoklát and Kokořín loops are 120 to 125 km, so they fit entirely in cars with 130 km a day, and in the others you pay for a few dozen extra kilometres. Bohemian Paradise (about 200 km) is best done over a weekend.
+A: The Vltava loop via Štěchovice and Slapy (about 90 km) fits for every car. The Křivoklát and Kokořín loops are 120 to 125 km, so they fit entirely in cars with 130 km a day, and in the others you pay for a few dozen extra kilometres. Bohemian Paradise (about 200 km) is best done over a weekend.
 
 Q: How much do extra kilometres cost?
 A: Between €1.23 and €3.88 per km depending on the car. On the Křivoklát loop in a BMW M4 Cabrio that comes to €41. You can add extra kilometres in advance in the booking inquiry.
@@ -1017,7 +998,7 @@ Q: What does a 10% excess mean?
 A: If there is damage, the comprehensive insurance covers 90% and the driver pays 10%, with a minimum of €409.
 
 Q: How many kilometres are included?
-A: Most cars include 100 km a day. Some include 110 or 130 km, and the Alpine A110 includes 50 km. On longer rentals the daily limits add up.
+A: Most cars include 100 km a day. Some include 110 or 130 km. On longer rentals the daily limits add up.
 
 ## Frequently asked questions
 Q: How old do I need to be?
@@ -1030,7 +1011,7 @@ Q: Is the car insured?
 A: Yes. Every car has comprehensive insurance with a 10% excess, at least €409.
 
 Q: How many kilometres are included?
-A: 50–130 km a day, depending on the car. Each extra kilometre costs €1.23–3.88, depending on the car; you will find the exact price on each car's page.
+A: 100–130 km a day, depending on the car. Each extra kilometre costs €1.23–3.88, depending on the car; you will find the exact price on each car's page.
 
 Q: How long can I rent a car for?
 A: From 12 hours up to a month. The longer you rent, the lower the daily price.
