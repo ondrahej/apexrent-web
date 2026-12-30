@@ -1,0 +1,1 @@
+const s=(t,e)=>{const n=t/e;return n<10?Math.round(n*100)/100:Math.round(n)},i=(t,e="en")=>{const n=/^(de|pl|sk|it|fr|es)$/.test(e),o=t.toLocaleString(n?e:"en-US",{minimumFractionDigits:t%1?2:0,maximumFractionDigits:2,useGrouping:"always"});return n?o.replace(/[\s\u202f]/g," ")+" €":"€"+o},r=(t,e)=>i(s(t,e),globalThis.document?.documentElement.lang);export{r as e};
