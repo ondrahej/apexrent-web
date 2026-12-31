@@ -57,8 +57,8 @@ URL: https://aurorarent.cz/en/cars/bmw-m5/
 - Year: 2025
 - Power: 727 hp, 0–100 km/h in 3.5 s
 - 5 seats, automatic transmission, hybrid
-- Price: from 9,990 CZK (≈ €408) a day, full day or longer only, weekend 19,980 CZK (≈ €816)
-- Daily price by rental length: 1–3 days 9,990 CZK (≈ €408), 4–10 days 9,790 CZK (≈ €400), 11–21 days 9,490 CZK (≈ €387), 22–30 days 8,492 CZK (≈ €347), 31+ days 7,992 CZK (≈ €326)
+- Price: from 5,990 CZK (≈ €244) a day (special offer, normally 9,990 CZK (≈ €408)), full day or longer only, weekend 11,980 CZK (≈ €489)
+- Daily price by rental length: 1–3 days 5,990 CZK (≈ €244), 4–10 days 5,870 CZK (≈ €240), 11–21 days 5,690 CZK (≈ €232), 22–30 days 5,092 CZK (≈ €208), 31+ days 4,792 CZK (≈ €196)
 - Deposit: 35,000 CZK (≈ €1,429)
 - Included: 100 km a day, extra km 62 CZK
 - Good for: corporate events, proms & balls, birthdays, weddings
@@ -133,8 +133,8 @@ URL: https://aurorarent.cz/en/cars/audi-rs6-avant/
 - Year: 2025
 - Power: 630 hp, 0–100 km/h in 3.4 s
 - 5 seats, automatic transmission, petrol
-- Price: from 10,990 CZK (≈ €449) a day, 12 hours 10,440 CZK (≈ €426), weekend 21,980 CZK (≈ €897)
-- Daily price by rental length: 1–3 days 10,990 CZK (≈ €449), 4–10 days 10,441 CZK (≈ €426), 11–21 days 9,891 CZK (≈ €404), 22–30 days 9,342 CZK (≈ €381), 31+ days 8,792 CZK (≈ €359)
+- Price: from 4,990 CZK (≈ €204) a day (special offer, normally 10,990 CZK (≈ €449)), 12 hours 4,740 CZK (≈ €193), weekend 9,980 CZK (≈ €407)
+- Daily price by rental length: 1–3 days 4,990 CZK (≈ €204), 4–10 days 4,741 CZK (≈ €194), 11–21 days 4,491 CZK (≈ €183), 22–30 days 4,242 CZK (≈ €173), 31+ days 3,992 CZK (≈ €163)
 - Deposit: 35,000 CZK (≈ €1,429)
 - Included: 100 km a day, extra km 75 CZK
 - Good for: bachelor parties, corporate events, birthdays
@@ -491,7 +491,7 @@ A BMW X6 30d rental is a good choice when you are going to a corporate event or 
 ### Sports Car Rental in Prague
 URL: https://aurorarent.cz/en/sports-car-rental-prague/
 From the Dodge Challenger to the 727 hp BMW M5. Two-seat Audi R8 and Porsche GT4, AMG saloons for four and the RS6 estate. By the day, the weekend or the month.
-Cars: BMW M5 (from 9,990 CZK (≈ €408)), Mercedes-AMG C63 S E Performance (from 6,490 CZK (≈ €265)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €265)), Audi RS6 Avant (from 10,990 CZK (≈ €449)), Audi R8 (from 3,990 CZK (≈ €163)), BMW M3 Competition (from 6,990 CZK (≈ €285)), Mercedes-AMG C63 (from 4,990 CZK (≈ €204)), BMW M2 (from 3,990 CZK (≈ €163)), Porsche Cayman GT4 MR (from 7,990 CZK (≈ €326)), Audi RS3 (from 6,490 CZK (≈ €265)), Dodge Challenger (from 3,490 CZK (≈ €142)), Volkswagen Golf R (from 3,990 CZK (≈ €163)), Mercedes-AMG A35 (from 5,990 CZK (≈ €244))
+Cars: BMW M5 (from 5,990 CZK (≈ €244)), Mercedes-AMG C63 S E Performance (from 6,490 CZK (≈ €265)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €265)), Audi RS6 Avant (from 4,990 CZK (≈ €204)), Audi R8 (from 3,990 CZK (≈ €163)), BMW M3 Competition (from 6,990 CZK (≈ €285)), Mercedes-AMG C63 (from 4,990 CZK (≈ €204)), BMW M2 (from 3,990 CZK (≈ €163)), Porsche Cayman GT4 MR (from 7,990 CZK (≈ €326)), Audi RS3 (from 6,490 CZK (≈ €265)), Dodge Challenger (from 3,490 CZK (≈ €142)), Volkswagen Golf R (from 3,990 CZK (≈ €163)), Mercedes-AMG A35 (from 5,990 CZK (≈ €244))
 
 Two seats or five: The Audi R8 and Porsche Cayman GT4 MR have two seats; they are drivers' cars. If there are four or five of you, take the BMW M3, M5, Mercedes-AMG C63 or GT 63 S.
 
@@ -597,7 +597,7 @@ A: The Cybertruck is the only fully electric car for now. Some of our sports car
 ### Supercar Rental in Prague
 URL: https://aurorarent.cz/en/supercar-rental-prague/
 Audi R8 V10, a track-focused Porsche Cayman GT4 MR and fast cars for five. For 12 hours, a day or a weekend.
-Cars: Audi R8 (from 3,990 CZK (≈ €163)), Porsche Cayman GT4 MR (from 7,990 CZK (≈ €326)), Lamborghini Urus (from 12,990 CZK (≈ €530)), BMW M5 (from 9,990 CZK (≈ €408)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €265)), Audi RS6 Avant (from 10,990 CZK (≈ €449))
+Cars: Audi R8 (from 3,990 CZK (≈ €163)), Porsche Cayman GT4 MR (from 7,990 CZK (≈ €326)), Lamborghini Urus (from 12,990 CZK (≈ €530)), BMW M5 (from 5,990 CZK (≈ €244)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €265)), Audi RS6 Avant (from 4,990 CZK (≈ €204))
 
 The real supercar: The Audi R8 has a V10 behind the seats, 570 hp and two seats. It costs from €163 a day and €326 for a weekend.
 
@@ -606,7 +606,7 @@ A Porsche for corners: The Cayman GT4 with the Manthey package has a naturally a
 Just as fast with five: The BMW M5 has 727 hp and the Lamborghini Urus reaches 100 km/h in 3.6 s. On paper they aren't supercars, but your friends fit in too.
 
 Q: How much does it cost to rent a supercar in Prague for a day?
-A: The Audi R8 costs €163, the Porsche Cayman GT4 MR €326, the BMW M5 €408 and the Lamborghini Urus €530. A weekend counts as two days.
+A: The Audi R8 costs €163, the Porsche Cayman GT4 MR €326, the BMW M5 €244 and the Lamborghini Urus €530. A weekend counts as two days.
 
 Q: Can I rent a Ferrari or a Lamborghini Huracán?
 A: They are not in our fleet; the Lamborghini we have is the Urus. We source exotic cars on request: send us your dates and the model, and we tell you whether it is possible and for how much.
@@ -623,7 +623,7 @@ A: Yes, liability and collision insurance are included. If there is damage, you 
 ### Luxury Car Rental in Prague
 URL: https://aurorarent.cz/en/luxury-car-rental-prague/
 Lamborghini Urus, Mercedes-AMG G63, S-Class, Audi R8 and more. Drive it yourself or have us send a chauffeur.
-Cars: Lamborghini Urus (from 12,990 CZK (≈ €530)), Mercedes-AMG G63 (from 9,990 CZK (≈ €408)), Mercedes S 350d (from 5,999 CZK (≈ €245)), Mercedes CLS 400d (from 4,990 CZK (≈ €204)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €265)), Mercedes-AMG SL43 (from 5,590 CZK (≈ €228)), Audi R8 (from 3,990 CZK (≈ €163)), BMW M5 (from 9,990 CZK (≈ €408)), Audi RS6 Avant (from 10,990 CZK (≈ €449))
+Cars: Lamborghini Urus (from 12,990 CZK (≈ €530)), Mercedes-AMG G63 (from 9,990 CZK (≈ €408)), Mercedes S 350d (from 5,999 CZK (≈ €245)), Mercedes CLS 400d (from 4,990 CZK (≈ €204)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €265)), Mercedes-AMG SL43 (from 5,590 CZK (≈ €228)), Audi R8 (from 3,990 CZK (≈ €163)), BMW M5 (from 5,990 CZK (≈ €244)), Audi RS6 Avant (from 4,990 CZK (≈ €204))
 
 Be driven: For a wedding, a dinner or a business partner, take the Mercedes S-Class or the CLS 400d. We can send a chauffeur with any car; for weddings the suit, ribbons, fuel and delivery in Prague are included.
 
@@ -663,7 +663,7 @@ A: Yes. We can send a chauffeur with any car and tell you the price in advance, 
 ### BMW M Rental in Prague
 URL: https://aurorarent.cz/en/bmw-rental-prague/
 Rent a BMW M2, M3 Competition, M4 Convertible, M5, X5 M or X6 in Prague. From a small rear-wheel-drive coupé to a 727 hp saloon.
-Cars: BMW M2 (from 3,990 CZK (≈ €163)), BMW X5 M Competition (from 5,590 CZK (≈ €228)), BMW M4 Cabrio (from 5,990 CZK (≈ €244)), BMW X6 (from 5,990 CZK (≈ €244)), BMW X6 30d (from 5,990 CZK (≈ €244)), BMW M3 Competition (from 6,990 CZK (≈ €285)), BMW M5 (from 9,990 CZK (≈ €408))
+Cars: BMW M2 (from 3,990 CZK (≈ €163)), BMW X5 M Competition (from 5,590 CZK (≈ €228)), BMW M5 (from 5,990 CZK (≈ €244)), BMW M4 Cabrio (from 5,990 CZK (≈ €244)), BMW X6 (from 5,990 CZK (≈ €244)), BMW X6 30d (from 5,990 CZK (≈ €244)), BMW M3 Competition (from 6,990 CZK (≈ €285))
 
 M2 or M3: The M2 is smaller, has 460 hp and sends all of it to the rear wheels. The M3 Competition has 530 hp, an Akrapovič exhaust and more room for adults in the back. The M2 is the cheapest BMW we rent, from €163 a day.
 
@@ -697,7 +697,7 @@ A: A four-door with five seats and a proper boot. We don't have the two-door AMG
 ### Audi R8, RS3 & RS6 Rental in Prague
 URL: https://aurorarent.cz/en/audi-rental-prague/
 Rent an Audi R8 with a V10, the five-cylinder RS3 or the RS6 Avant, a family estate that keeps up with supercars.
-Cars: Audi R8 (from 3,990 CZK (≈ €163)), Audi RS3 (from 6,490 CZK (≈ €265)), Audi RS6 Avant (from 10,990 CZK (≈ €449))
+Cars: Audi R8 (from 3,990 CZK (≈ €163)), Audi RS6 Avant (from 4,990 CZK (≈ €204)), Audi RS3 (from 6,490 CZK (≈ €265))
 
 R8: two seats, ten cylinders: A naturally aspirated 5.2-litre V10, 570 hp and rear-wheel drive, with the engine right behind your back. Nothing else we rent sounds like it.
 
@@ -714,7 +714,7 @@ A: The shortest rental is 12 hours. You'll find the half-day price on the car's 
 ### Car Rental Prague: Sports & Luxury Cars
 URL: https://aurorarent.cz/en/car-rental-prague/
 Sports and luxury car rental in the centre of Prague. 23 cars by the day, weekend or month, self-drive or with a chauffeur.
-Cars: BMW M5 (from 9,990 CZK (≈ €408)), Mercedes-AMG C63 S E Performance (from 6,490 CZK (≈ €265)), Lamborghini Urus (from 12,990 CZK (≈ €530)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €265)), Audi RS6 Avant (from 10,990 CZK (≈ €449)), BMW X5 M Competition (from 5,590 CZK (≈ €228)), Tesla Cybertruck (from 10,990 CZK (≈ €449)), Mercedes-AMG G63 (from 9,990 CZK (≈ €408)), Audi R8 (from 3,990 CZK (≈ €163)), BMW M3 Competition (from 6,990 CZK (≈ €285)), BMW M4 Cabrio (from 5,990 CZK (≈ €244)), Mercedes-AMG C63 (from 4,990 CZK (≈ €204)), BMW M2 (from 3,990 CZK (≈ €163)), Porsche Cayman GT4 MR (from 7,990 CZK (≈ €326)), Audi RS3 (from 6,490 CZK (≈ €265)), Mercedes-AMG SL43 (from 5,590 CZK (≈ €228)), Dodge Challenger (from 3,490 CZK (≈ €142)), Mercedes CLS 400d (from 4,990 CZK (≈ €204)), Volkswagen Golf R (from 3,990 CZK (≈ €163)), Mercedes S 350d (from 5,999 CZK (≈ €245)), Mercedes-AMG A35 (from 5,990 CZK (≈ €244)), BMW X6 (from 5,990 CZK (≈ €244)), BMW X6 30d (from 5,990 CZK (≈ €244))
+Cars: BMW M5 (from 5,990 CZK (≈ €244)), Mercedes-AMG C63 S E Performance (from 6,490 CZK (≈ €265)), Lamborghini Urus (from 12,990 CZK (≈ €530)), Mercedes-AMG GT 63 S (from 6,490 CZK (≈ €265)), Audi RS6 Avant (from 4,990 CZK (≈ €204)), BMW X5 M Competition (from 5,590 CZK (≈ €228)), Tesla Cybertruck (from 10,990 CZK (≈ €449)), Mercedes-AMG G63 (from 9,990 CZK (≈ €408)), Audi R8 (from 3,990 CZK (≈ €163)), BMW M3 Competition (from 6,990 CZK (≈ €285)), BMW M4 Cabrio (from 5,990 CZK (≈ €244)), Mercedes-AMG C63 (from 4,990 CZK (≈ €204)), BMW M2 (from 3,990 CZK (≈ €163)), Porsche Cayman GT4 MR (from 7,990 CZK (≈ €326)), Audi RS3 (from 6,490 CZK (≈ €265)), Mercedes-AMG SL43 (from 5,590 CZK (≈ €228)), Dodge Challenger (from 3,490 CZK (≈ €142)), Mercedes CLS 400d (from 4,990 CZK (≈ €204)), Volkswagen Golf R (from 3,990 CZK (≈ €163)), Mercedes S 350d (from 5,999 CZK (≈ €245)), Mercedes-AMG A35 (from 5,990 CZK (≈ €244)), BMW X6 (from 5,990 CZK (≈ €244)), BMW X6 30d (from 5,990 CZK (≈ €244))
 
 What we have: Sports cars, convertibles, SUVs, limousines and a Tesla Cybertruck. Rent one for a birthday, a wedding, a weekend or a business trip.
 
@@ -880,7 +880,7 @@ Verdict: The G63 as the main wedding car; the X6 as the second car or for a sens
 URL: https://aurorarent.cz/en/compare/audi-rs6-avant-vs-bmw-m3-competition/
 A fast car for a group weekend The RS6 is an estate for five with 630 hp; the M3 Competition is a saloon for four with 530 hp. Both handle a trip out of Prague or a bachelor party.
 Choose the Audi RS6 Avant: There are five of you and you have luggage. The RS6 is the most practical fast car we have.
-Choose the BMW M3 Competition: There are four of you and you want a car that is more about driving and sound. The M3 is 36% cheaper, and the exhaust note is made for a reel.
+Choose the BMW M3 Competition: There are four of you and you want a car that is more about driving and sound. The M3 is -40% cheaper, and the exhaust note is made for a reel.
 Verdict: For a weekend with suitcases, the RS6. For a day in and around Prague, the M3.
 
 ### Dodge Challenger vs Mercedes-AMG C63

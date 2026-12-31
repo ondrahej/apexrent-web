@@ -30,11 +30,11 @@ English version for foreign clients: https://aurorarent.cz/en/llms.txt
 - Exotická auta (Ferrari, Lamborghini a další) zajistí na vyžádání
 
 ## Auta
-- [BMW M5](https://aurorarent.cz/auta/bmw-m5/) (hledá se i jako M5, BMW M5 Hybrid): sportovní, 2025, 727 koní, 0–100 km/h za 3,5 s, 5 míst, od 9 990 Kč za den, kauce 35 000 Kč
+- [BMW M5](https://aurorarent.cz/auta/bmw-m5/) (hledá se i jako M5, BMW M5 Hybrid): sportovní, 2025, 727 koní, 0–100 km/h za 3,5 s, 5 míst, od 5 990 Kč za den, kauce 35 000 Kč
 - [Mercedes-AMG C63 S E Performance](https://aurorarent.cz/auta/mercedes-amg-c63-s-e-performance/) (hledá se i jako C63 S, C63S AMG, Mercedes C63 S E Performance): sportovní, 2023, 680 koní, 0–100 km/h za 3,4 s, 5 míst, od 6 490 Kč za den, kauce 35 000 Kč
 - [Lamborghini Urus](https://aurorarent.cz/auta/lamborghini-urus/) (hledá se i jako Urus, Lambo Urus): SUV, 2019, 650 koní, 0–100 km/h za 3,6 s, 5 míst, od 12 990 Kč za den, kauce 100 000 Kč
 - [Mercedes-AMG GT 63 S](https://aurorarent.cz/auta/mercedes-amg-gt-63-s/) (hledá se i jako GT63, GT 63, GT63S, GT63 AMG, Mercedes GT63 S, AMG GT 63 S 4dveřové kupé): sportovní, 2019, 639 koní, 0–100 km/h za 3,2 s, 5 míst, od 6 490 Kč za den, kauce 35 000 Kč
-- [Audi RS6 Avant](https://aurorarent.cz/auta/audi-rs6-avant/) (hledá se i jako RS6, RS 6, Audi RS6, Audi RS 6 Avant): sportovní, 2025, 630 koní, 0–100 km/h za 3,4 s, 5 míst, od 10 990 Kč za den, kauce 35 000 Kč
+- [Audi RS6 Avant](https://aurorarent.cz/auta/audi-rs6-avant/) (hledá se i jako RS6, RS 6, Audi RS6, Audi RS 6 Avant): sportovní, 2025, 630 koní, 0–100 km/h za 3,4 s, 5 míst, od 4 990 Kč za den, kauce 35 000 Kč
 - [BMW X5 M Competition](https://aurorarent.cz/auta/bmw-x5-m-competition/) (hledá se i jako X5M, X5 M, BMW X5M): SUV, 2020, 625 koní, 0–100 km/h za 3,8 s, 5 míst, od 5 590 Kč za den, kauce 35 000 Kč
 - [Tesla Cybertruck](https://aurorarent.cz/auta/tesla-cybertruck/) (hledá se i jako Cybertruck): elektromobil, 2024, 603 koní, 0–100 km/h za 3,8 s, 5 míst, od 10 990 Kč za den, kauce 35 000 Kč
 - [Mercedes-AMG G63](https://aurorarent.cz/auta/mercedes-amg-g63/) (hledá se i jako G63, G63 AMG, Mercedes G63, Mercedes třídy G, G-Wagon, géčko): SUV, 2025, 585 koní, 0–100 km/h za 4,4 s, 5 míst, od 9 990 Kč za den, kauce 100 000 Kč

@@ -36,8 +36,8 @@ URL: https://aurorarent.cz/auta/bmw-m5/
 - Rok: 2025
 - Výkon: 727 koní, 0–100 km/h za 3,5 s
 - 5 míst, převodovka automat, palivo hybrid
-- Cena: od 9 990 Kč za den, půjčujeme nejméně na celý den, víkend 19 980 Kč
-- Cena za den podle délky: 1–3 dny 9 990 Kč, 4–10 dní 9 790 Kč, 11–21 dní 9 490 Kč, 22–30 dní 8 492 Kč, 31 a více dní 7 992 Kč
+- Cena: od 5 990 Kč za den (akční, běžně 9 990 Kč), půjčujeme nejméně na celý den, víkend 11 980 Kč
+- Cena za den podle délky: 1–3 dny 5 990 Kč, 4–10 dní 5 870 Kč, 11–21 dní 5 690 Kč, 22–30 dní 5 092 Kč, 31 a více dní 4 792 Kč
 - Kauce: 35 000 Kč
 - V ceně 100 km na den, kilometr navíc 62 Kč
 - Hodí se na: firemní akci, ples nebo maturák, narozeniny, svatbu
@@ -104,8 +104,8 @@ URL: https://aurorarent.cz/auta/audi-rs6-avant/
 - Rok: 2025
 - Výkon: 630 koní, 0–100 km/h za 3,4 s
 - 5 míst, převodovka automat, palivo benzín
-- Cena: od 10 990 Kč za den, 12 hodin 10 440 Kč, víkend 21 980 Kč
-- Cena za den podle délky: 1–3 dny 10 990 Kč, 4–10 dní 10 441 Kč, 11–21 dní 9 891 Kč, 22–30 dní 9 342 Kč, 31 a více dní 8 792 Kč
+- Cena: od 4 990 Kč za den (akční, běžně 10 990 Kč), 12 hodin 4 740 Kč, víkend 9 980 Kč
+- Cena za den podle délky: 1–3 dny 4 990 Kč, 4–10 dní 4 741 Kč, 11–21 dní 4 491 Kč, 22–30 dní 4 242 Kč, 31 a více dní 3 992 Kč
 - Kauce: 35 000 Kč
 - V ceně 100 km na den, kilometr navíc 75 Kč
 - Hodí se na: rozlučku, firemní akci, narozeniny
@@ -424,7 +424,7 @@ BMW X6 30d k pronájmu je dobrá volba, když jedete na firemní akci nebo svatb
 ### Pronájem sportovních aut v Praze
 URL: https://aurorarent.cz/pronajem-sportovnich-aut/
 Od Dodge Challengeru po BMW M5 se 727 koňmi. Dvoumístná Audi R8 a Porsche GT4, sedany AMG pro čtyři i kombík RS6. Na den, víkend i na měsíc.
-Auta: BMW M5 (od 9 990 Kč), Mercedes-AMG C63 S E Performance (od 6 490 Kč), Mercedes-AMG GT 63 S (od 6 490 Kč), Audi RS6 Avant (od 10 990 Kč), Audi R8 (od 3 990 Kč), BMW M3 Competition (od 6 990 Kč), Mercedes-AMG C63 (od 4 990 Kč), BMW M2 (od 3 990 Kč), Porsche Cayman GT4 MR (od 7 990 Kč), Audi RS3 (od 6 490 Kč), Dodge Challenger (od 3 490 Kč), Volkswagen Golf R (od 3 990 Kč), Mercedes-AMG A35 (od 5 990 Kč)
+Auta: BMW M5 (od 5 990 Kč), Mercedes-AMG C63 S E Performance (od 6 490 Kč), Mercedes-AMG GT 63 S (od 6 490 Kč), Audi RS6 Avant (od 4 990 Kč), Audi R8 (od 3 990 Kč), BMW M3 Competition (od 6 990 Kč), Mercedes-AMG C63 (od 4 990 Kč), BMW M2 (od 3 990 Kč), Porsche Cayman GT4 MR (od 7 990 Kč), Audi RS3 (od 6 490 Kč), Dodge Challenger (od 3 490 Kč), Volkswagen Golf R (od 3 990 Kč), Mercedes-AMG A35 (od 5 990 Kč)
 
 Dvě místa, nebo pět: Audi R8 a Porsche Cayman GT4 MR mají dvě sedadla, jsou to auta pro řidiče. Když jedete ve čtyřech nebo v pěti, ber BMW M3, M5, Mercedes-AMG C63 nebo GT 63 S.
 
@@ -530,7 +530,7 @@ Odpověď: Čistě elektrický je zatím jen Cybertruck. Mezi sporťáky ale naj
 ### Půjčovna supersportů v Praze
 URL: https://aurorarent.cz/pujcovna-supersportu-praha/
 Audi R8 V10, okruhové Porsche Cayman GT4 MR a rychlá auta pro pět lidí. Půjčíš si je na 12 hodin, den i víkend.
-Auta: Audi R8 (od 3 990 Kč), Porsche Cayman GT4 MR (od 7 990 Kč), Lamborghini Urus (od 12 990 Kč), BMW M5 (od 9 990 Kč), Mercedes-AMG GT 63 S (od 6 490 Kč), Audi RS6 Avant (od 10 990 Kč)
+Auta: Audi R8 (od 3 990 Kč), Porsche Cayman GT4 MR (od 7 990 Kč), Lamborghini Urus (od 12 990 Kč), BMW M5 (od 5 990 Kč), Mercedes-AMG GT 63 S (od 6 490 Kč), Audi RS6 Avant (od 4 990 Kč)
 
 Opravdový supersport: Audi R8 má desetiválec za sedadly, 570 koní a dvě místa. Stojí 3 990 Kč na den a 7 980 Kč na víkend.
 
@@ -539,7 +539,7 @@ Porsche na zatáčky: Cayman GT4 s úpravou Manthey má atmosférický šestivá
 Stejně rychle v pěti: BMW M5 má 727 koní a Lamborghini Urus je na stovce za 3,6 s. Papírově to nejsou supersporty, ale svezeš v nich celou partu.
 
 Otázka: Kolik stojí půjčení supersportu na den?
-Odpověď: Audi R8 3 990 Kč, Porsche Cayman GT4 MR 7 990 Kč, BMW M5 9 990 Kč a Lamborghini Urus 12 990 Kč. Víkend počítáme jako dva dny.
+Odpověď: Audi R8 3 990 Kč, Porsche Cayman GT4 MR 7 990 Kč, BMW M5 5 990 Kč a Lamborghini Urus 12 990 Kč. Víkend počítáme jako dva dny.
 
 Otázka: Půjčíte Ferrari nebo Lamborghini Huracán?
 Odpověď: Ve flotile je nemáme. Z Lamborghini u nás stojí Urus. Exotická auta sháníme na vyžádání: napiš termín a model a řekneme ti, jestli a za kolik to jde.
@@ -556,7 +556,7 @@ Odpověď: Ano, povinné ručení i havarijní pojištění jsou v ceně. Při �
 ### Pronájem luxusních aut v Praze
 URL: https://aurorarent.cz/pronajem-luxusnich-aut/
 Lamborghini Urus, Mercedes-AMG G63, třída S, Audi R8 a další. Řídíš sám, nebo pošleme řidiče.
-Auta: Lamborghini Urus (od 12 990 Kč), Mercedes-AMG G63 (od 9 990 Kč), Mercedes S 350d (od 5 999 Kč), Mercedes CLS 400d (od 4 990 Kč), Mercedes-AMG GT 63 S (od 6 490 Kč), Mercedes-AMG SL43 (od 5 590 Kč), Audi R8 (od 3 990 Kč), BMW M5 (od 9 990 Kč), Audi RS6 Avant (od 10 990 Kč)
+Auta: Lamborghini Urus (od 12 990 Kč), Mercedes-AMG G63 (od 9 990 Kč), Mercedes S 350d (od 5 999 Kč), Mercedes CLS 400d (od 4 990 Kč), Mercedes-AMG GT 63 S (od 6 490 Kč), Mercedes-AMG SL43 (od 5 590 Kč), Audi R8 (od 3 990 Kč), BMW M5 (od 5 990 Kč), Audi RS6 Avant (od 4 990 Kč)
 
 Nechat se odvézt: Na svatbu, večeři nebo za obchodním partnerem ber Mercedes třídy S nebo CLS 400d. Řidiče pošleme k jakémukoli autu, na svatbu jezdí v obleku a stuhy, palivo i přistavení po Praze jsou v ceně.
 
@@ -599,7 +599,7 @@ Odpověď: Ano. Řidiče pošleme k jakémukoli autu, cenu ti řekneme předem p
 ### Pronájem BMW v Praze
 URL: https://aurorarent.cz/pronajem-bmw/
 Půjč si BMW M2, M3 Competition, M4 Cabrio, M5, X5 M nebo X6. Od malého kupé na zadní pohon po hybridní sedan se 727 koňmi.
-Auta: BMW M2 (od 3 990 Kč), BMW X5 M Competition (od 5 590 Kč), BMW M4 Cabrio (od 5 990 Kč), BMW X6 (od 5 990 Kč), BMW X6 30d (od 5 990 Kč), BMW M3 Competition (od 6 990 Kč), BMW M5 (od 9 990 Kč)
+Auta: BMW M2 (od 3 990 Kč), BMW X5 M Competition (od 5 590 Kč), BMW M5 (od 5 990 Kč), BMW M4 Cabrio (od 5 990 Kč), BMW X6 (od 5 990 Kč), BMW X6 30d (od 5 990 Kč), BMW M3 Competition (od 6 990 Kč)
 
 M2, nebo M3: M2 je menší, má 460 koní a hraje si se zadními koly. M3 Competition má 530 koní, výfuk Akrapovič a dospělí se do ní vzadu posadí pohodlněji. M2 je z celé nabídky BMW nejlevnější, od 3 990 Kč na den.
 
@@ -639,7 +639,7 @@ Odpověď: Ano. S řidičem jezdí CLS od 5 500 Kč, SL43 a GT 63 S od 5 900 Kč
 ### Pronájem Audi v Praze
 URL: https://aurorarent.cz/pronajem-audi/
 Půjč si Audi R8 s desetiválcem, RS3 s pětiválcem nebo rodinný kombík RS6 Avant, který jede jako supersport.
-Auta: Audi R8 (od 3 990 Kč), Audi RS3 (od 6 490 Kč), Audi RS6 Avant (od 10 990 Kč)
+Auta: Audi R8 (od 3 990 Kč), Audi RS6 Avant (od 4 990 Kč), Audi RS3 (od 6 490 Kč)
 
 R8: ve dvou a nahlas: Desetiválec 5,2 litru bez turba, 570 koní a zadní pohon. Motor máš hned za zády. Druhé takové auto v nabídce nemáme.
 
@@ -659,7 +659,7 @@ Odpověď: RS6 Avant. Má pět míst, velký kufr a po dálnici jede v klidu.
 ### Autopůjčovna Praha
 URL: https://aurorarent.cz/autopujcovna-praha/
 Půjčovna sportovních a luxusních aut v centru Prahy. 23 aut na den, víkend i měsíc, s řidičem i bez.
-Auta: BMW M5 (od 9 990 Kč), Mercedes-AMG C63 S E Performance (od 6 490 Kč), Lamborghini Urus (od 12 990 Kč), Mercedes-AMG GT 63 S (od 6 490 Kč), Audi RS6 Avant (od 10 990 Kč), BMW X5 M Competition (od 5 590 Kč), Tesla Cybertruck (od 10 990 Kč), Mercedes-AMG G63 (od 9 990 Kč), Audi R8 (od 3 990 Kč), BMW M3 Competition (od 6 990 Kč), BMW M4 Cabrio (od 5 990 Kč), Mercedes-AMG C63 (od 4 990 Kč), BMW M2 (od 3 990 Kč), Porsche Cayman GT4 MR (od 7 990 Kč), Audi RS3 (od 6 490 Kč), Mercedes-AMG SL43 (od 5 590 Kč), Dodge Challenger (od 3 490 Kč), Mercedes CLS 400d (od 4 990 Kč), Volkswagen Golf R (od 3 990 Kč), Mercedes S 350d (od 5 999 Kč), Mercedes-AMG A35 (od 5 990 Kč), BMW X6 (od 5 990 Kč), BMW X6 30d (od 5 990 Kč)
+Auta: BMW M5 (od 5 990 Kč), Mercedes-AMG C63 S E Performance (od 6 490 Kč), Lamborghini Urus (od 12 990 Kč), Mercedes-AMG GT 63 S (od 6 490 Kč), Audi RS6 Avant (od 4 990 Kč), BMW X5 M Competition (od 5 590 Kč), Tesla Cybertruck (od 10 990 Kč), Mercedes-AMG G63 (od 9 990 Kč), Audi R8 (od 3 990 Kč), BMW M3 Competition (od 6 990 Kč), BMW M4 Cabrio (od 5 990 Kč), Mercedes-AMG C63 (od 4 990 Kč), BMW M2 (od 3 990 Kč), Porsche Cayman GT4 MR (od 7 990 Kč), Audi RS3 (od 6 490 Kč), Mercedes-AMG SL43 (od 5 590 Kč), Dodge Challenger (od 3 490 Kč), Mercedes CLS 400d (od 4 990 Kč), Volkswagen Golf R (od 3 990 Kč), Mercedes S 350d (od 5 999 Kč), Mercedes-AMG A35 (od 5 990 Kč), BMW X6 (od 5 990 Kč), BMW X6 30d (od 5 990 Kč)
 
 Co u nás najdeš: Sporťáky, kabriolety, SUV, limuzíny a jednu Teslu Cybertruck. Půjčíš si je na oslavu, svatbu, víkend i služební cestu.
 
