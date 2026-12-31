@@ -38,7 +38,7 @@ English version for foreign clients: https://aurorarent.cz/en/llms.txt
 - [BMW X5 M Competition](https://aurorarent.cz/auta/bmw-x5-m-competition/) (hledá se i jako X5M, X5 M, BMW X5M): SUV, 2020, 625 koní, 0–100 km/h za 3,8 s, 5 míst, od 5 590 Kč za den, kauce 35 000 Kč
 - [Tesla Cybertruck](https://aurorarent.cz/auta/tesla-cybertruck/) (hledá se i jako Cybertruck): elektromobil, 2024, 603 koní, 0–100 km/h za 3,8 s, 5 míst, od 10 990 Kč za den, kauce 35 000 Kč
 - [Mercedes-AMG G63](https://aurorarent.cz/auta/mercedes-amg-g63/) (hledá se i jako G63, G63 AMG, Mercedes G63, Mercedes třídy G, G-Wagon, géčko): SUV, 2025, 585 koní, 0–100 km/h za 4,4 s, 5 míst, od 9 990 Kč za den, kauce 100 000 Kč
-- [Audi R8](https://aurorarent.cz/auta/audi-r8/) (hledá se i jako R8, Audi R8 V10): sportovní, 2024, 570 koní, 0–100 km/h za 3,7 s, 2 místa, od 7 990 Kč za den, kauce 35 000 Kč
+- [Audi R8](https://aurorarent.cz/auta/audi-r8/) (hledá se i jako R8, Audi R8 V10): sportovní, 2024, 570 koní, 0–100 km/h za 3,7 s, 2 místa, od 3 990 Kč za den, kauce 35 000 Kč
 - [BMW M3 Competition](https://aurorarent.cz/auta/bmw-m3-competition/) (hledá se i jako M3, BMW M3, M3 Competition): sportovní, 2024, 530 koní, 0–100 km/h za 3,5 s, 4 místa, od 6 990 Kč za den, kauce 35 000 Kč
 - [BMW M4 Cabrio](https://aurorarent.cz/auta/bmw-m4-cabrio/) (hledá se i jako M4, BMW M4, M4 Cabrio, BMW M4 Convertible): kabriolet, 2025, 510 koní, 0–100 km/h za 3,7 s, 4 místa, od 5 990 Kč za den, kauce 35 000 Kč
 - [Mercedes-AMG C63](https://aurorarent.cz/auta/mercedes-amg-c63/) (hledá se i jako C63, C63 AMG, Mercedes C63 AMG): sportovní, 2017, 476 koní, 0–100 km/h za 4,1 s, 5 míst, od 4 990 Kč za den, kauce 35 000 Kč
@@ -60,12 +60,12 @@ English version for foreign clients: https://aurorarent.cz/en/llms.txt
 - [SUV](https://aurorarent.cz/pronajem-suv/): Urus, G63 a BMW pro pět lidí, 5 aut, od 5 590 Kč za den
 - [Limuzíny](https://aurorarent.cz/pronajem-limuziny/): Klidný odvoz s řidičem, 2 auta, od 4 990 Kč za den
 - [Elektro](https://aurorarent.cz/pronajem-elektroauta/): Cybertruck, nerez a 603 koní, 1 auto, od 10 990 Kč za den
-- [Supersporty](https://aurorarent.cz/pujcovna-supersportu-praha/): R8 V10, GT4 MR, Urus a M5, 6 aut, od 6 490 Kč za den
-- [Luxusní auta](https://aurorarent.cz/pronajem-luxusnich-aut/): Urus, G63, třída S a další, 9 aut, od 4 990 Kč za den
+- [Supersporty](https://aurorarent.cz/pujcovna-supersportu-praha/): R8 V10, GT4 MR, Urus a M5, 6 aut, od 3 990 Kč za den
+- [Luxusní auta](https://aurorarent.cz/pronajem-luxusnich-aut/): Urus, G63, třída S a další, 9 aut, od 3 990 Kč za den
 - [Americká auta](https://aurorarent.cz/pronajem-americkych-aut/): Dodge Challenger a Cybertruck, 2 auta, od 3 490 Kč za den
 - [BMW](https://aurorarent.cz/pronajem-bmw/): M2, M3, M4, M5 a velká SUV, 7 aut, od 3 990 Kč za den
 - [Mercedes](https://aurorarent.cz/pronajem-mercedes/): AMG, G63, třída S a CLS, 8 aut, od 4 990 Kč za den
-- [Audi](https://aurorarent.cz/pronajem-audi/): R8, RS3 a RS6 Avant, 3 auta, od 6 490 Kč za den
+- [Audi](https://aurorarent.cz/pronajem-audi/): R8, RS3 a RS6 Avant, 3 auta, od 3 990 Kč za den
 - [Autopůjčovna Praha](https://aurorarent.cz/autopujcovna-praha/): Všechna auta na jednom místě, 23 aut, od 3 490 Kč za den
 
 ## Auto na akci
