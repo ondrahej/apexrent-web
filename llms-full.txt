@@ -855,22 +855,6 @@ Přistavení po Praze včetně letiště stojí 1 000 Kč, mimo Prahu navíc 30 
 - [Español](https://aurorarent.cz/es/)
 
 ## Magazín
-### Kam vyrazit sporťákem z Prahy: 4 trasy s kilometry a cenou
-URL: https://aurorarent.cz/blog/trasy-sportovnim-autem-z-prahy/ (2026-12-04)
-Čtyři vyzkoušené okruhy z Prahy pro sportovní auto: Křivoklátsko, Vltava, Kokořínsko a Český ráj. Kolik mají kilometrů, kolik stojí navíc a které auto vzít.
-
-Otázka: Jaká je nejhezčí trasa na projížďku sportovním autem kousek od Prahy?
-Odpověď: Na jeden den nejvíc nabídne okruh Křivoklátskem: z Prahy do Berouna, údolím Berounky přes Nižbor k hradu Křivoklát a lesy přes Lány zpátky. Má asi 120 km a za volantem strávíš přes dvě hodiny.
-
-Otázka: Vejde se celodenní výlet do kilometrů v ceně?
-Odpověď: Okruh kolem Vltavy přes Štěchovice a Slapy (asi 90 km) se vejde u všech aut. Křivoklátsko a Kokořínsko mají 120 až 125 km, takže se celé vejdou u aut se 130 km na den, u ostatních doplatíš pár desítek kilometrů. Český ráj (asi 200 km) se vyplatí jako víkend.
-
-Otázka: Kolik stojí kilometry navíc?
-Odpověď: Podle auta 30 Kč až 95 Kč za kilometr. Na okruhu Křivoklátskem to u BMW M4 Cabrio dělá 1 000 Kč, kilometry si můžeš přikoupit předem ve formuláři poptávky.
-
-Otázka: Můžu se sportovním autem jet do zahraničí, třeba do Saska?
-Odpověď: Po domluvě ano. Napiš do poptávky, kam a na jak dlouho jedeš, a řekneme ti podmínky.
-
 ### Půjčuješ si sporťák poprvé? Co čekat od převzetí po vrácení
 URL: https://aurorarent.cz/blog/prvni-pujceni-sportovniho-auta/ (2026-12-04)
 Praktický návod pro první půjčení sporťáku: jaké doklady, co zkontrolovat při převzetí, jak jezdit se 400+ koňmi, studené pneumatiky, nízká auta, palivo a vrácení.
@@ -889,6 +873,22 @@ Odpověď: Auto vracíš se stejným stavem nádrže, s jakým jsi ho převzal. 
 
 Otázka: Můžu si vzít sporťák i s řidičem?
 Odpověď: Ano, řidiče pošleme k jakémukoli autu. Hodí se, když nechceš řídit sám, jedeš na oslavu nebo prostě chceš sedět vzadu.
+
+### Kam vyrazit sporťákem z Prahy: 4 trasy s kilometry a cenou
+URL: https://aurorarent.cz/blog/trasy-sportovnim-autem-z-prahy/ (2026-12-04)
+Čtyři vyzkoušené okruhy z Prahy pro sportovní auto: Křivoklátsko, Vltava, Kokořínsko a Český ráj. Kolik mají kilometrů, kolik stojí navíc a které auto vzít.
+
+Otázka: Jaká je nejhezčí trasa na projížďku sportovním autem kousek od Prahy?
+Odpověď: Na jeden den nejvíc nabídne okruh Křivoklátskem: z Prahy do Berouna, údolím Berounky přes Nižbor k hradu Křivoklát a lesy přes Lány zpátky. Má asi 120 km a za volantem strávíš přes dvě hodiny.
+
+Otázka: Vejde se celodenní výlet do kilometrů v ceně?
+Odpověď: Okruh kolem Vltavy přes Štěchovice a Slapy (asi 90 km) se vejde u všech aut. Křivoklátsko a Kokořínsko mají 120 až 125 km, takže se celé vejdou u aut se 130 km na den, u ostatních doplatíš pár desítek kilometrů. Český ráj (asi 200 km) se vyplatí jako víkend.
+
+Otázka: Kolik stojí kilometry navíc?
+Odpověď: Podle auta 30 Kč až 95 Kč za kilometr. Na okruhu Křivoklátskem to u BMW M4 Cabrio dělá 1 000 Kč, kilometry si můžeš přikoupit předem ve formuláři poptávky.
+
+Otázka: Můžu se sportovním autem jet do zahraničí, třeba do Saska?
+Odpověď: Po domluvě ano. Napiš do poptávky, kam a na jak dlouho jedeš, a řekneme ti podmínky.
 
 ### Auto na maturitní ples: jak to zařídit, aby to stálo za to
 URL: https://aurorarent.cz/blog/auto-na-maturitni-ples/ (2026-11-10)
