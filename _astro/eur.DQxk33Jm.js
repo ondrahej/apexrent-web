@@ -1,0 +1,1 @@
+var e=(e,t)=>{let n=e/t;return n<10?Math.round(n*100)/100:Math.round(n)},t=(e,t=`en`)=>{let n=/^(de|pl|sk|it|fr|es)$/.test(t),r=e.toLocaleString(n?t:`en-US`,{minimumFractionDigits:e%1?2:0,maximumFractionDigits:2,useGrouping:`always`});return n?r.replace(/[\s\u202f]/g,`\xA0`)+`\xA0€`:`€`+r},n=(n,r)=>t(e(n,r),globalThis.document?.documentElement.lang);export{n as t};

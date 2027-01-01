@@ -701,7 +701,7 @@ Cars: Audi R8 (from 3,990 CZK (≈ €163)), Audi RS6 Avant (from 4,990 CZK (≈
 
 R8: two seats, ten cylinders: A naturally aspirated 5.2-litre V10, 570 hp and rear-wheel drive, with the engine right behind your back. Nothing else we rent sounds like it.
 
-RS3: small and sharp: Five cylinders, 400 hp and quattro in a car you can still park in the centre. It seats five and is the cheapest of the three.
+RS3: small and sharp: Five cylinders, 400 hp and quattro in a car you can still park in the centre. It seats five.
 
 RS6: for the whole group: An estate with 630 hp. It takes five people and their weekend bags, which makes it a natural choice for a stag weekend.
 
@@ -859,7 +859,7 @@ Verdict: For a birthday surprise and photos, the R8. For an enthusiast who wants
 URL: https://aurorarent.cz/en/compare/bmw-m5-vs-mercedes-amg-gt-63-s/
 Two powerful saloons for a group Both cars fit a group, both have over 600 hp and both reach 100 km/h in around 3.5 seconds. The M5 is newer and more powerful; the GT 63 S is lower, wider and looks more like a coupé.
 Choose the BMW M5: You want the most powerful car we have. The new M5 has a 727 hp hybrid V8 and is a comfortable five-seat saloon, ideal for a corporate event or a long trip.
-Choose the Mercedes-AMG GT 63 S: Looks and price matter to you. The GT 63 S looks more aggressive, does 0–100 km/h in 3.2 seconds and costs from €265, noticeably less than the M5. With a wedding chauffeur, from €241.
+Choose the Mercedes-AMG GT 63 S: Looks matter to you. The GT 63 S looks more aggressive, does 0–100 km/h in 3.2 seconds and costs from €265. With a wedding chauffeur, from €241.
 Verdict: For a prom or a wedding, the GT 63 S. For business and the feel of the latest tech, the M5.
 
 ### BMW M4 Cabrio vs Mercedes-AMG SL43
@@ -880,7 +880,7 @@ Verdict: The G63 as the main wedding car; the X6 as the second car or for a sens
 URL: https://aurorarent.cz/en/compare/audi-rs6-avant-vs-bmw-m3-competition/
 A fast car for a group weekend The RS6 is an estate for five with 630 hp; the M3 Competition is a saloon for four with 530 hp. Both handle a trip out of Prague or a bachelor party.
 Choose the Audi RS6 Avant: There are five of you and you have luggage. The RS6 is the most practical fast car we have.
-Choose the BMW M3 Competition: There are four of you and you want a car that is more about driving and sound. The M3 is -40% cheaper, and the exhaust note is made for a reel.
+Choose the BMW M3 Competition: There are four of you and you want a car that is more about driving and sound. The exhaust note is made for a reel.
 Verdict: For a weekend with suitcases, the RS6. For a day in and around Prague, the M3.
 
 ### Dodge Challenger vs Mercedes-AMG C63
